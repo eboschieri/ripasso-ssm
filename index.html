@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 /* VOICE: calm, clinical, focused — a study tool, no noise
-   IDEA: the answer-sheet bubble comes alive: "Bolla", a mascot with faces, plus die-cut meme stickers and post-it notes
+   IDEA: a quokka sticker mascot with faces (happy when right, sad when wrong), plus die-cut meme stickers and post-it notes
    PICTURE: the live question card; stickers pop on it after each answer
    COLOUR and TYPE: warm paper, sheet blue, sunny yellow and bubblegum pink accents; green/red only for right/wrong. Fredoka titles, Atkinson Hyperlegible body
    LAYOUT: blue top band with nav; one centred column for study, two columns for overview */
@@ -74,7 +74,7 @@ nav a:hover{opacity:1;background:#ffffff1a}nav a.on{opacity:1;background:#ffffff
 .opt.right{border-color:var(--ok);background:var(--oks)}.opt.right .bub{background:var(--ok);border-color:var(--ok);color:#fff}
 .opt.wrong{border-color:var(--ko);background:var(--kos)}.opt.wrong .bub{background:var(--ko);border-color:var(--ko);color:#fff}
 .opt.dim{opacity:.6}.opts.done .opt{cursor:default}
-.expl{margin-top:22px;padding-top:34px;border-top:2px dashed var(--line)}
+.expl{margin-top:22px;padding-top:18px;border-top:2px dashed var(--line)}
 .verdict{font:700 20px Fredoka,sans-serif}.verdict.ok{color:var(--ok)}.verdict.ko{color:var(--ko)}
 .xt{white-space:pre-wrap;margin:8px 0 0}
 .rate{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:20px}
@@ -156,8 +156,8 @@ a>button:not(.primary){color:var(--ink)}
 .say{position:relative;background:var(--bg);border-radius:18px;padding:10px 14px;font:600 17px/1.3 Fredoka,sans-serif;box-shadow:var(--sh)}
 .say::before{content:"";position:absolute;left:-8px;top:50%;margin-top:-8px;border:8px solid transparent;border-right-color:var(--bg);border-left:0}
 .chipf{display:inline-flex;gap:6px;align-items:center;font:600 15px Fredoka,sans-serif;background:var(--suns);color:var(--ink);border-radius:99px;padding:4px 12px;white-space:nowrap}
-.sticker{position:absolute;right:-6px;top:-44px;display:flex;align-items:center;gap:8px;background:#fff;color:#13202b;border:4px solid #fff;border-radius:18px;padding:4px 12px 4px 4px;box-shadow:0 6px 16px #0003;transform:rotate(4deg);font:500 14px/1.15 Fredoka,sans-serif;max-width:min(270px,80%);z-index:2}
-.sticker.ko{transform:rotate(-4deg)}.sticker b{display:block;text-transform:uppercase;font-weight:700;font-size:16px}
+.sticker{position:relative;width:fit-content;margin:0 0 14px auto;display:flex;align-items:center;gap:8px;background:#fff;color:#13202b;border:4px solid #fff;border-radius:18px;padding:4px 12px 4px 4px;box-shadow:0 6px 16px #0003;transform:rotate(4deg);font:500 14px/1.15 Fredoka,sans-serif;max-width:min(270px,80%);z-index:2}
+.sticker.ko{transform:rotate(-4deg)}.sticker b{display:block;text-transform:uppercase;font-weight:700;font-size:17px}
 .sticker.pop{animation:pop .45s cubic-bezier(.2,1.6,.4,1) both}
 @keyframes pop{from{transform:scale(.2) rotate(-20deg);opacity:0}to{opacity:1}}
 .xbox{background:var(--suns);border-radius:4px 18px 18px 18px;padding:14px 16px;margin-top:14px;transform:rotate(-.5deg);box-shadow:0 2px 0 light-dark(#e8cf74,#00000040)}
@@ -171,17 +171,49 @@ a>button:not(.primary){color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.sticker.pop,.opt.right,.opt.wrong{animation:none}.confetti{display:none}}
 @media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.nums{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nums div{padding:10px}.qi{grid-template-columns:minmax(0,1fr) auto}.qi .n{display:none}.stem{font-size:17px}.bar{grid-template-columns:5.5em minmax(0,1fr) 3em}}
-@media(max-width:700px){.top .wrap{min-height:52px;flex-wrap:nowrap}nav{position:fixed;left:0;right:0;bottom:0;z-index:8;margin:0;background:var(--band);display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 #ffffff22}
-nav a{text-align:center;padding:12px 4px;font-size:15px}body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}.sync{margin-inline-start:auto}.toast{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media(max-width:700px){.top .wrap{min-height:52px;flex-wrap:nowrap}nav{position:fixed;left:0;right:0;bottom:0;z-index:8;margin:0;background:var(--band);display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 #ffffff22}
+nav a{text-align:center;padding:12px 1px;font-size:12.5px}body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}.sync{margin-inline-start:auto}.toast{bottom:calc(84px + env(safe-area-inset-bottom))}}
 @media(pointer:coarse){kbd,.khint{display:none}}
+/* v2: modes, goal, achievements, settings */
+.gear{min-height:40px;padding:0 10px;background:transparent;border-color:#ffffff55;color:#fff;font-size:18px}
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mchip{min-height:42px;padding:0 14px;border-radius:99px;font:600 15px Fredoka,sans-serif;background:var(--bg)}
+.mchip.on{background:var(--omr);border-color:var(--omr);color:#fff}.mchip.part{border-style:dashed;border-color:var(--omr);color:var(--omr)}
+.mchip.all.on{background:var(--pink);border-color:var(--pink)}
+.lab2{font:700 15px Fredoka,sans-serif;color:var(--ink);margin-top:20px;display:block}
+.selinfo{font-size:14px;color:var(--mut);margin:8px 0 0}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.mode{display:grid;gap:4px;align-content:start;text-align:start;min-height:104px;padding:14px 16px;border-radius:18px;border:2px solid var(--line);background:var(--bg);box-shadow:var(--sh)}
+.mode b{font:700 19px Fredoka,sans-serif}.mode small{color:var(--mut);font-size:14px;line-height:1.35}.mode .cnt{font:700 15px Fredoka,sans-serif;color:var(--omr)}
+.mode.s{border-color:var(--omr)}.mode.sr{border-color:var(--pink)}.mode.sr .cnt{color:var(--pink)}
+.tcard{margin-top:16px;background:var(--bg);border-radius:18px;padding:14px 16px;box-shadow:var(--sh);border:2px solid var(--sun)}
+.tcard .row{margin-top:8px}
+.today{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.ring{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),var(--omr2) 0)}
+.ring>div{width:92px;height:92px;border-radius:50%;background:var(--paper);display:grid;place-content:center;text-align:center;line-height:1.05}
+.ring b{font:700 28px Fredoka,sans-serif}.ring span{font-size:12px;color:var(--mut)}
+.lvl{margin-top:6px}.lvl .track{display:block;height:12px;border-radius:6px;overflow:hidden}.lvl .track i{display:block;height:100%;background:linear-gradient(90deg,var(--sun),var(--pink))}
+.lvln{font:700 18px Fredoka,sans-serif}
+.cols{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;align-items:end;height:170px;position:relative;margin-top:16px;padding-top:6px}
+.col{display:grid;align-content:end;justify-items:center;gap:4px;height:100%;font-size:11px;color:var(--mut)}.col i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--omr);min-height:3px}.col i.met{background:var(--ok)}.col em{font-style:normal;font-weight:700;color:var(--ink);font-size:12px}
+.gline{position:absolute;left:0;right:0;border-top:2px dashed var(--pink);pointer-events:none}.gline span{position:absolute;right:0;top:-20px;font-size:12px;color:var(--pink);font-weight:700}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.bdg{background:var(--bg);border-radius:16px;padding:12px;display:grid;gap:4px;justify-items:center;text-align:center;box-shadow:var(--sh);border:2px solid var(--sun)}
+.bdg .ic{font-size:34px;line-height:1}.bdg b{font:700 15px Fredoka,sans-serif}.bdg small{font-size:12.5px;color:var(--mut);line-height:1.25}
+.bdg.lock{border-color:var(--line);opacity:.75}.bdg.lock .ic{filter:grayscale(1);opacity:.45}
+.bdg .track{display:block;width:100%;height:6px;border-radius:3px;overflow:hidden}.bdg .track i{display:block;height:100%;background:var(--omr)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.pre{display:flex;gap:8px;flex-wrap:wrap}.pre button.on{background:var(--omr);border-color:var(--omr);color:#fff}
+.ex{background:var(--paper);border-radius:12px;padding:10px 14px;font-size:15px}
+@media(max-width:700px){.ring{width:100px;height:100px}.ring>div{width:78px;height:78px}.cols{gap:3px}}
 @media(prefers-reduced-motion:reduce){.prog i{transition:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <div class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="13" cy="13" r="6" fill="#fff"/></svg>Ripasso SSM</div>
-  <nav id="nav"><a href="#studia">Studia</a><a href="#mazzi">Mazzi</a><a href="#test">Test</a><a href="#domande">Domande</a><a href="#importa">Importa</a></nav>
-  <span id="sync" class="sync">Caricamento…</span>
+  <nav id="nav"><a href="#studia">Studia</a><a href="#test">Test</a><a href="#traguardi">Traguardi</a><a href="#mazzi">Mazzi</a><a href="#domande">Domande</a><a href="#importa">Importa</a></nav>
+  <span id="sync" class="sync">Caricamento…</span><button id="gear" class="gear" aria-label="Impostazioni" title="Impostazioni">⚙️</button>
 </div></header>
 <main id="view"></main>
 <div id="modal" class="modal" hidden></div>
@@ -217,7 +249,7 @@ const selIds=()=>{const ids=S.settings.sel.filter(id=>S.docs.has(id));return ids
 function selLabel(){const sel=selIds();const tg=S.settings.tags;let out=[];
   if(!sel)out=['Tutti i mazzi'];else{const walk=n=>{const ds=decksOf(n);if(n.path&&ds.length&&ds.every(d=>sel.has(d._id))){out.push(n.path.split('/').join(' › '));return}n.decks.forEach(d=>{if(sel.has(d._id))out.push(deckPath(d))});n.kids.forEach(walk)};walk(buildTree())}
   return {where:out.length>3?out.slice(0,3).join(', ')+' e altri '+(out.length-3):out.join(', ')||'Nessun mazzo',tags:tg.length?(tg.length>3?tg.slice(0,3).join(', ')+'…':tg.join(', ')):''}}
-const normSet=d=>({newPerDay:Number.isFinite(+d.newPerDay)?+d.newPerDay:20,shuffle:d.shuffle!==false,sel:Array.isArray(d.sel)?d.sel:[],tags:Array.isArray(d.tags)?d.tags:[],which:d.which||'all',mix:d.mix!==false,days:d.days&&typeof d.days==='object'?{...d.days}:{},intro:d.intro&&typeof d.intro==='object'?{...d.intro}:{}});
+const normSet=d=>({...d,newPerDay:Number.isFinite(+d.newPerDay)?+d.newPerDay:20,shuffle:d.shuffle!==false,sel:Array.isArray(d.sel)?d.sel:[],tags:Array.isArray(d.tags)?d.tags:[],which:d.which||'all',mix:d.mix!==false,days:d.days&&typeof d.days==='object'?{...d.days}:{},intro:d.intro&&typeof d.intro==='object'?{...d.intro}:{}});
 let BE=null,active=0;const waiters=[],chains=new Map();
 const acq=()=>active<4?(active++,Promise.resolve()):new Promise(r=>waiters.push(r));
 const rel=()=>{const w=waiters.shift();if(w)w();else active--};
@@ -246,31 +278,48 @@ async function init(){useLocal();try{navigator.storage&&navigator.storage.persis
 function sync(){const el=$('#sync');el.textContent=S.pending?'Salvataggio… '+S.pending:{loading:'Caricamento…',local:'● Offline'}[S.mode]}
 let tT=0;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tT);tT=setTimeout(()=>t.hidden=true,4200)}
 
-/* ---------- Bolla, the mascot ---------- */
-function bolla(mood='happy',size=64){
-  const L='stroke="#13202b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"';
-  const star=x=>`<path transform="translate(${x-38} 0)" d="M38 35l2.8 5.6 6.2.9-4.5 4.4 1.1 6.1-5.6-2.9-5.6 2.9 1.1-6.1-4.5-4.4 6.2-.9z" fill="#ffb800" stroke="#13202b" stroke-width="1.5"/>`;
-  const eyes={happy:'<circle cx="38" cy="44" r="5"/><circle cx="62" cy="44" r="5"/>',
-    wow:star(38)+star(62),
-    oops:`<path d="M33 39l8 5-8 5" ${L}/><path d="M67 39l-8 5 8 5" ${L}/>`,
-    think:'<circle cx="40" cy="41" r="5"/><circle cx="64" cy="41" r="5"/><circle cx="41.5" cy="39.5" r="1.6" fill="#fff"/><circle cx="65.5" cy="39.5" r="1.6" fill="#fff"/>',
-    sleep:`<path d="M31 45q7 6 14 0M55 45q7 6 14 0" ${L}/>`,
-    party:`<path d="M32 46q6-8 12 0M56 46q6-8 12 0" ${L}/>`}[mood];
-  const mouth={happy:`<path d="M38 60q12 12 24 0" ${L}/>`,
-    wow:'<path d="M36 58q14 20 28 0z" fill="#13202b"/><path d="M43 66q7 5 14 0" fill="#ff5c8a"/>',
-    oops:`<path d="M37 66q4-5 8 0t8 0 8 0" ${L}/><path d="M78 24q5 8 0 11-5-3 0-11z" fill="#7cc7ff"/>`,
-    think:'<circle cx="54" cy="64" r="5" fill="#13202b"/>',
-    sleep:'<path d="M44 64h12" stroke="#13202b" stroke-width="4" stroke-linecap="round"/><text x="74" y="22" font-family="Fredoka,sans-serif" font-weight="700" font-size="16" fill="#1d64c9">z</text><text x="85" y="10" font-family="Fredoka,sans-serif" font-weight="700" font-size="11" fill="#1d64c9">z</text>',
-    party:'<path d="M34 58q16 20 32 0z" fill="#13202b"/><path d="M42 66q8 6 16 0" fill="#ff5c8a"/>'}[mood];
-  const hat=mood==='party'?'<path d="M37 16L50 -8 63 16z" fill="#ff5c8a"/><path d="M42 6h16" stroke="#ffd23f" stroke-width="4"/><circle cx="50" cy="-8" r="5" fill="#ffd23f"/>':'';
-  return `<svg width="${size}" height="${size}" viewBox="0 -14 100 114" aria-hidden="true"><ellipse cx="50" cy="96" rx="26" ry="4" fill="#13202b22"/>
-  <circle cx="50" cy="52" r="40" fill="#1d64c9"/><circle cx="50" cy="52" r="32" fill="#fffdf7"/>
-  <ellipse cx="30" cy="27" rx="8" ry="4.5" fill="#ffffffaa" transform="rotate(-35 30 27)"/>
-  <g fill="#13202b">${eyes}</g><circle cx="29" cy="57" r="5" fill="#ff5c8a66"/><circle cx="71" cy="57" r="5" fill="#ff5c8a66"/>${mouth}${hat}</svg>`;
+/* ---------- the quokka mascot ---------- */
+/* Quokka sticker mascot. moods: happy, wow, oops (sad), think, sleep, party */
+function quokka(mood='happy',size=64){
+  const D='#3b2a1e',L=`stroke="${D}" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"`;
+  const fur='#b08562',furD='#8f6646',belly='#f0d5b2',pinkE='#f4a3a8';
+  const star=(x,y)=>`<path transform="translate(${x} ${y})" d="M0-8l2.4 4.9 5.4.8-3.9 3.8.9 5.4L0 4.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z" fill="#ffc21a" stroke="${D}" stroke-width="1.4" stroke-linejoin="round"/>`;
+  // silhouette (die-cut white border)
+  const head='M50 20C73 20 85 36 87 54l5 3-5 3 4 5-6 2C81 84 67 92 50 92S19 84 15 67l-6-2 4-5-5-3 5-3C15 36 27 20 50 20z';
+  const shape=`<circle cx="27" cy="23" r="11.5"/><circle cx="73" cy="23" r="11.5"/><path d="${head}"/><ellipse cx="37" cy="93" rx="9" ry="6.5"/><ellipse cx="63" cy="93" rx="9" ry="6.5"/>`;
+  const eyes={
+    happy:`<circle cx="36" cy="49" r="5" fill="${D}"/><circle cx="64" cy="49" r="5" fill="${D}"/><circle cx="37.8" cy="47" r="1.7" fill="#fff"/><circle cx="65.8" cy="47" r="1.7" fill="#fff"/>`,
+    wow:star(36,48)+star(64,48),
+    oops:`<circle cx="36" cy="52" r="4.6" fill="${D}"/><circle cx="64" cy="52" r="4.6" fill="${D}"/><circle cx="37.4" cy="50.4" r="1.5" fill="#fff"/><circle cx="65.4" cy="50.4" r="1.5" fill="#fff"/><path d="M28 42l12-4M72 42l-12-4" ${L}/>`,
+    think:`<circle cx="37" cy="47" r="4.8" fill="${D}"/><circle cx="65" cy="47" r="4.8" fill="${D}"/><circle cx="38.5" cy="45" r="1.6" fill="#fff"/><circle cx="66.5" cy="45" r="1.6" fill="#fff"/><path d="M58 37l12 2" ${L}/>`,
+    sleep:`<path d="M30 50q6 5 12 0M58 50q6 5 12 0" ${L}/>`,
+    party:`<path d="M30 52q6-8 12 0M58 52q6-8 12 0" ${L}/>`}[mood]||'';
+  const nose=`<path d="M44 59.5q6-3.5 12 0q-1 6-6 7q-5-1-6-7z" fill="${D}"/><ellipse cx="48" cy="60.3" rx="2" ry="1" fill="#fff" opacity=".6"/>`;
+  const mouth={
+    happy:`<path d="M50 66v3" ${L}/><path d="M36 67q14 15 28 0" ${L}/>`,
+    wow:`<path d="M38 67q12 18 24 0z" fill="${D}" stroke="${D}" stroke-width="2" stroke-linejoin="round"/><path d="M44 75q6 4 12 0q-6-4-12 0z" fill="#ff7b93"/>`,
+    oops:`<path d="M50 66v3" ${L}/><path d="M41 77q9-8 18 0" ${L}/><path d="M73 57q4 7 0 9.5q-4-2.5 0-9.5z" fill="#6cc4ff" stroke="${D}" stroke-width="1.3"/>`,
+    think:`<path d="M50 66v3" ${L}/><path d="M44 72q6 2 12-1" ${L}/><text x="80" y="10" font-family="Fredoka,sans-serif" font-weight="700" font-size="20" fill="#1d64c9">?</text>`,
+    sleep:`<path d="M45 71h10" ${L}/><text x="78" y="14" font-family="Fredoka,sans-serif" font-weight="700" font-size="16" fill="#1d64c9">z</text><text x="89" y="2" font-family="Fredoka,sans-serif" font-weight="700" font-size="11" fill="#1d64c9">z</text>`,
+    party:`<path d="M37 67q13 18 26 0z" fill="${D}" stroke="${D}" stroke-width="2" stroke-linejoin="round"/><path d="M43 74q7 5 14 0q-7-4-14 0z" fill="#ff7b93"/>`}[mood]||'';
+  const cheeks=`<ellipse cx="25" cy="63" rx="6" ry="4" fill="#ff8fa3" opacity="${mood==='oops'?.35:.6}"/><ellipse cx="75" cy="63" rx="6" ry="4" fill="#ff8fa3" opacity="${mood==='oops'?.35:.6}"/>`;
+  const hat=mood==='party'?`<g transform="rotate(-12 50 14)"><path d="M38 20L50 -10 62 20z" fill="#ff5c8a" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M44 5l12 3M41 13l16 3" stroke="#ffd23f" stroke-width="3"/><circle cx="50" cy="-10" r="5" fill="#ffd23f" stroke="#fff" stroke-width="2"/></g>`:'';
+  return `<svg width="${size}" height="${size}" viewBox="-4 -16 108 120" aria-hidden="true">
+  <ellipse cx="50" cy="102" rx="30" ry="3.5" fill="#13202b22"/>
+  <g fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round" style="filter:drop-shadow(0 2px 2px #0003)">${shape}</g>
+  <circle cx="27" cy="23" r="11.5" fill="${furD}"/><circle cx="73" cy="23" r="11.5" fill="${furD}"/>
+  <circle cx="27.5" cy="24" r="6" fill="${pinkE}"/><circle cx="72.5" cy="24" r="6" fill="${pinkE}"/>
+  <path d="${head}" fill="${fur}"/>
+  <path d="M38 24q12-6 24 0M42 30q8-4 16 0" stroke="${furD}" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".55"/>
+  <path d="M33 70c0-10 8-13 17-13s17 3 17 13c0 10-8 17-17 17s-17-7-17-17z" fill="${belly}"/>
+  <ellipse cx="37" cy="93" rx="9" ry="6.5" fill="${furD}"/><ellipse cx="63" cy="93" rx="9" ry="6.5" fill="${furD}"/>
+  <path d="M34 91v4M38 91v4M60 91v4M64 91v4" stroke="${D}" stroke-width="1.6" stroke-linecap="round" opacity=".6"/>
+  ${cheeks}${eyes}${nose}${mouth}${hat}</svg>`;
 }
+const bolla=quokka;
 const pickOne=a=>a[Math.floor(Math.random()*a.length)];
 const STK={
-  ok:[['Primario in arrivo','questa la sai 🩺'],['Diagnosi corretta','il paziente ringrazia'],['Easy','come un ECG normale'],['Dritto in specialità','avanti così'],['Approvato','firmato: il primario'],['Ma che bravo','lo dico io, Bolla']],
+  ok:[['Primario in arrivo','questa la sai 🩺'],['Diagnosi corretta','il paziente ringrazia'],['Easy','come un ECG normale'],['Dritto in specialità','avanti così'],['Approvato','firmato: il primario'],['Ma che bravo','parola di quokka 🦘']],
   combo:[['Combo x{n} 🔥','sei in fiamme'],['{n} di fila','modalità concorso: ON'],['{n} su {n}','il reparto ti applaude 👏']],
   ko:[['Ahia','leggi il post-it qui sotto 👇'],['Plot twist','era un’altra'],['Capita anche ai primari','ma tu rileggila'],['Ci rivediamo tra 1 minuto','😏'],['Nota mentale','questa torna presto 📌']],
   idk:[['Onestà premiata','ora la impari davvero'],['Zero ansia','guarda e memorizza 👀'],['Tirare a caso? Mai','bravo, studiala']]};
@@ -281,13 +330,18 @@ function dayStreak(){const d=S.settings.days||{};let n=0;const t=new Date();
   for(let i=0;i<400;i++){const k=t.getFullYear()+'-'+(t.getMonth()+1)+'-'+t.getDate();if(d[k])n++;else if(i>0)break;t.setDate(t.getDate()-1)}return n}
 
 /* ---------- scheduling (SM-2 style) ---------- */
-function sched(s,r){
+const IVD={f1:1,f2:3,m:2.5,e1:4,eb:1.3,hd:1.2,max:365,r1:5,r2:10,ag:4};
+const PRESETS={intensivo:{f1:1,f2:2,m:1.8,e1:2,eb:1.2,hd:1.1,max:30,r1:3,r2:8,ag:3},standard:{...IVD},rilassato:{f1:2,f2:5,m:2.8,e1:6,eb:1.4,hd:1.2,max:365,r1:10,r2:20,ag:6}};
+const IV=()=>({...IVD,...(S.settings.iv||{})});
+function sched(s,r,P0){
+  const P=P0||IV(),g=P.m/2.5;
   const n={...s},now=Date.now(),ef=n.ef||2.5;
   if(r===0){if(n.reps>0)n.lap=(n.lap||0)+1;n.reps=0;n.ivl=0;n.ef=Math.max(1.3,ef-.2);n.due=now+6e4;n.last=now;return n}
   let iv;
-  if(r===1){iv=n.reps===0?1:Math.max(1,Math.round(n.ivl*1.2));n.ef=Math.max(1.3,ef-.15)}
-  else if(r===2){iv=n.reps===0?1:n.reps===1?3:Math.max(n.ivl+1,Math.round(n.ivl*ef))}
-  else{iv=n.reps===0?4:Math.max(n.ivl+2,Math.round(n.ivl*ef*1.3));n.ef=ef+.15}
+  if(r===1){iv=n.reps===0?P.f1:Math.max(1,Math.round(n.ivl*P.hd));n.ef=Math.max(1.3,ef-.15)}
+  else if(r===2){iv=n.reps===0?P.f1:n.reps===1?P.f2:Math.max(n.ivl+1,Math.round(n.ivl*ef*g))}
+  else{iv=n.reps===0?P.e1:Math.max(n.ivl+2,Math.round(n.ivl*ef*g*P.eb));n.ef=ef+.15}
+  iv=Math.max(1,Math.min(P.max,Math.round(iv)));
   n.reps++;n.ivl=iv;n.due=sod(now)+iv*DAY;n.last=now;return n;
 }
 const fmtIv=d=>d<1?'1 min':d===1?'1 giorno':d<31?d+' giorni':d<365?Math.round(d/30)+' mesi':(d/365).toFixed(1).replace('.0','')+' anni';
@@ -296,11 +350,30 @@ const catMat=c=>{const d=S.docs.get(c.deck);if(!d)return 'Senza materia';const f
 const catArg=c=>c.t||(()=>{const d=S.docs.get(c.deck);if(!d)return 'Senza argomento';const f=fparts(d.folder);return f.length>1?f.slice(1).join(' › ')+' › '+d.name:d.name})();
 function isDue(c,e){return (c.s.last&&c.s.due<=e)||(!!c.s.wb&&c.a>=0&&c.s.hold!==tkey())}
 const introToday=()=>S.settings.intro[tkey()]||0;
+/* ---------- goals, points, levels ---------- */
+const GOAL=()=>+S.settings.goal||10;
+const okToday=()=>(S.settings.dok||{})[tkey()]||0;
+const totOk=()=>cards().reduce((a,c)=>a+(c.s.ok||0),0);
+const xpNow=()=>Number.isFinite(+S.settings.xp)&&S.settings.xp!=null?+S.settings.xp:totOk()*10;
+const LVN=['Matricola','Studente','Tirocinante','Laureando','Neo-medico','Guardia medica','Specializzando','Specializzando senior','Strutturato','Aiuto primario','Primario','Luminare','Quokka leggendario'];
+const lvlOf=x=>Math.floor(Math.sqrt(Math.max(0,x)/250))+1, lvlXP=L=>250*(L-1)*(L-1);
+const lvlName=L=>LVN[Math.min(L,LVN.length)-1]+(L>LVN.length?' '+(L-LVN.length+1):'');
+const dkey=k=>{const [y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d).getTime()};
+const keyOf=t=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+function goalStreak(){const d=S.settings.dok||{},g=GOAL();let n=0;const t=new Date();
+  for(let i=0;i<400;i++){const k=keyOf(t);if((d[k]||0)>=g)n++;else if(i>0)break;t.setDate(t.getDate()-1)}return n}
+function bestRun(map,min=1){const ks=Object.keys(map||{}).filter(k=>map[k]>=min).map(dkey).sort((a,b)=>a-b);let best=0,run=0,prev=null;
+  for(const t of ks){run=prev!=null&&Math.round((t-prev)/DAY)===1?run+1:1;best=Math.max(best,run);prev=t}return best}
+function bump(ns,nOk,xpAdd,combo){const tk=tkey(),dok={...(ns.dok||{})},b=dok[tk]||0;dok[tk]=b+nOk;for(const kk of Object.keys(dok).slice(0,-400))delete dok[kk];
+  const x0=xpNow();ns.dok=dok;ns.xp=x0+xpAdd;if(combo)ns.best=Math.max(ns.best||0,combo);
+  const fx=[];if(b<GOAL()&&dok[tk]>=GOAL())fx.push('goal');if(lvlOf(ns.xp)>lvlOf(x0))fx.push('lvl');return fx}
+function celebrate(fx,xp){if(fx.includes('goal')){confetti();setTimeout(()=>toast('🎯 Obiettivo di oggi raggiunto: '+GOAL()+' giuste! Il quokka è fiero di te'),60)}
+  if(fx.includes('lvl')){if(!fx.includes('goal'))confetti();setTimeout(()=>toast('⭐ Livello '+lvlOf(xp)+': '+lvlName(lvlOf(xp))+'!'),fx.includes('goal')?4400:60)}}
 
 /* ---------- routing / render ---------- */
 const UI={deck:'',tag:'',n:'20',q:'',qdeck:'',qst:'',lim:150,imp:null,target:'new'};
 let S_=null; // session
-const route=()=>{const h=location.hash.slice(1);return ['studia','mazzi','test','domande','importa'].includes(h)?h:'studia'};
+const route=()=>{const h=location.hash.slice(1);return ['studia','mazzi','test','traguardi','domande','importa'].includes(h)?h:'studia'};
 let dirty=false;
 function refresh(){sync();if(!$('#modal').hidden){dirty=true;return}const r=route();
   if(r==='importa'||r==='test'||(r==='studia'&&S_)){return}
@@ -310,7 +383,7 @@ document.addEventListener('focusout',()=>setTimeout(()=>{if(dirty&&$('#modal').h
 function render(){dirty=false;const r=route();
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+r));
   if(!S.ready){V().innerHTML='<section class="band"><div class="wrap mut">Caricamento dei tuoi quiz…</div></section>';return}
-  ({studia:vStudia,mazzi:vMazzi,test:vTest,domande:vDomande,importa:vImporta})[r]();
+  ({studia:vStudia,mazzi:vMazzi,test:vTest,traguardi:vTraguardi,domande:vDomande,importa:vImporta})[r]();
 }
 addEventListener('hashchange',render);
 
@@ -322,40 +395,64 @@ const whichF=c=>({all:1,unseen:!c.s.last&&!(c.s.ok||c.s.ko),seen:c.s.last||c.s.o
 
 function emptyState(){V().innerHTML=`<section class="band"><div class="empty">
 ${bolla('happy',130)}
-<h1>Ciao! Sono Bolla 👋<br>Carichiamo i primi quiz?</h1><p class="mut">Importa un file Word, Markdown, testo, CSV o JSON con le tue domande a 5 opzioni. Le ripasserai con la ripetizione spaziata: le domande che sbagli tornano presto, quelle che sai si allontanano.</p>
+<h1>Ciao! Sono il tuo quokka 👋<br>Carichiamo i primi quiz?</h1><p class="mut">Importa un file Word, Markdown, testo, CSV o JSON con le tue domande a 5 opzioni. Le ripasserai con la ripetizione spaziata: le domande che sbagli tornano presto, quelle che sai si allontanano.</p>
 <div class="acts" style="justify-content:center"><a href="#importa"><button class="primary">Importa quiz</button></a></div></div></section>`}
 
 function dueAll(){const p=pool(true),e=eod();return p.filter(c=>isDue(c,e)).length+Math.min(p.filter(c=>!c.s.last).length,Math.max(0,S.settings.newPerDay-introToday()))}
+const SW=[['unseen','Nuove (mai viste)'],['all','Tutte'],['seen','Già viste'],['wrong','Sbagliate almeno una volta'],['weak','Più sbagliate che giuste']];
+const swF=c=>({all:1,unseen:!c.s.last&&!(c.s.ok||c.s.ko),seen:c.s.last||c.s.ok||c.s.ko,wrong:(c.s.ko||0)>0,weak:(c.s.ko||0)>(c.s.ok||0)})[S.settings.sw||'unseen'];
+const studyN=()=>+(S.settings.sn||20);
+function plan(){const p=pool(),e=eod(),due=p.filter(c=>isDue(c,e)),dset=new Set(due.map(c=>c._id)),cand=p.filter(swF);
+  return {p,due,cand,candNew:cand.filter(c=>!dset.has(c._id)),n:studyN()}}
+function topGroups(){const t=buildTree();return [...t.kids.values()].map(k=>({name:k.name,ids:decksOf(k).map(d=>d._id)})).concat(t.decks.map(d=>({name:d.name,ids:[d._id]})))}
 function vStudia(){
   if(S_)return vSess();
   const all=cards();if(!all.length)return emptyState();
-  const p=pool(),e=eod(),due=p.filter(c=>isDue(c,e)).length,fresh=p.filter(c=>!c.s.last).length;
-  const left=Math.max(0,S.settings.newPerDay-introToday()),nw=Math.min(fresh,left),seen=p.length-fresh;
+  const {p,due,cand,candNew,n}=plan(),kS=Math.min(cand.length,n),kN=Math.min(candNew.length,n),D=due.length;
   const t0=sod(Date.now()),fc=Array.from({length:7},(_,d)=>p.filter(c=>c.s.last&&(d===0?c.s.due<t0+DAY:c.s.due>=t0+d*DAY&&c.s.due<t0+(d+1)*DAY)).length);
   const mx=Math.max(1,...fc),gg=['Oggi','Domani'].concat([2,3,4,5,6].map(d=>new Date(t0+d*DAY).toLocaleDateString('it-IT',{weekday:'short',day:'numeric'})));
-  const ds=decks(),lb=selLabel(),filt=selIds()||S.settings.tags.length,fp=p.filter(whichF).length;
-  const noAns=all.filter(c=>c.a<0).length;
+  const lb=selLabel(),sel=selIds(),groups=topGroups(),tagsOn=S.settings.tags.length,isAll=!sel&&!tagsOn;
+  const noAns=all.filter(c=>c.a<0).length,wb=wbIds().length;
+  const ok=okToday(),G=GOAL(),pc=Math.min(100,Math.round(ok/G*100)),xp=xpNow(),L=lvlOf(xp),lp=Math.round((xp-lvlXP(L))/(lvlXP(L+1)-lvlXP(L))*100),st=dayStreak();
+  const msg=ok>=G?pickOne(['Obiettivo fatto! Ora è tutto bonus 🎉','Quokka felicissimo: obiettivo raggiunto 🥳']):D?(D>40?'Giornata piena: '+D+' da ripassare. Un caffè e via ☕':pickOne(['Pronto? Oggi '+D+' da ripassare 💪','Un ripassino e sei a posto 😎','Il quokka crede in te 🦘'])):pickOne(['Niente da ripassare: studiamo qualcosa di nuovo? 📖','Scegli la materia e partiamo 🦘']);
+  const qOpts=[['10','10'],['20','20'],['30','30'],['50','50'],['100','100'],['9999','Tutte']];
   V().innerHTML=`<section class="band"><div class="wrap grid2">
-  <div class="panel"><div class="hello">${bolla(due+nw?(due+nw>40?'think':'happy'):'sleep',76)}<div class="say">${esc(due+nw?(due+nw>40?'Giornata piena: '+(due+nw)+' domande. Un caffè e via ☕':pickOne(['Pronto? Oggi ce ne sono '+(due+nw)+' 💪','Un ripassino e sei a posto 😎','Andiamo, futuro specializzando!'])):'Per oggi hai finito. Riposati, te lo meriti 😴')}</div></div>
-   <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px"><h1 style="margin-inline-end:auto">Ripasso di oggi</h1>${dayStreak()?`<span class="chipf">🔥 ${dayStreak()} ${dayStreak()===1?'giorno':'giorni di fila'}</span>`:''}</div>
-   <div class="nums"><div><b>${due}</b><span>da ripassare</span></div><div><b>${nw}</b><span>nuove${fresh>nw?' (su '+fresh+')':''}</span></div><div><b>${seen}</b><span>già viste</span></div></div>
-   <button class="primary arb" id="qar"${dueAll()?'':' disabled'}><span>🧠 Active recall · ${dueAll()}</span><small>Nuove + sbagliate + da ripassare, mescolate. Se sbagli torna dopo 5 min, poi ogni 10; se la azzecchi va a domani.</small></button>
-   <div class="quick"><button id="qall">📚 Ripassa tutto · ${dueAll()}</button><button id="qmix">🎲 Mix a caso da tutto</button></div>
-   <p class="mut" style="font-size:14px;margin:8px 0 18px">Tutte le materie insieme, mescolate. Oppure scegli tu cosa:</p>
-   <div class="pick"><div><span class="mut" style="font-size:14px">Cosa ripassare</span><div><b>${esc(lb.where)}</b>${lb.tags?`<div class="mut" style="font-size:15px">Argomenti: ${esc(lb.tags)}</div>`:''}</div></div><button id="fSel">Scegli…</button></div>
-   <div class="acts"><button class="primary" id="go"${due+nw?'':' disabled'}>Ripassa la selezione · ${due+nw}</button>${due+nw?`<button id="gar">🧠 Active recall sulla selezione</button>`:''}${wbIds().length?`<button id="gow">❌ Ripassa le sbagliate · ${wbIds().length}</button>`:''}</div>
-   ${due+nw?'':`<p class="mut">Per oggi hai finito${fresh?': hai raggiunto il limite di '+S.settings.newPerDay+' nuove al giorno (lo cambi in Mazzi)':''}. Puoi comunque fare un’esercitazione libera.</p>`}
-   <h3 style="margin-top:26px">Esercitazione libera</h3><div class="acts" style="margin-top:8px"><label style="flex:1 1 170px">Quante<select id="fN">${opts([['10','10 domande'],['20','20 domande'],['50','50 domande'],['100','100 domande'],['140','140 · come il concorso'],['9999','Tutte']],UI.n)}</select></label><label style="flex:1 1 200px">Quali<select id="fW">${opts(WHICH,S.settings.which||'all')}</select></label><button id="free"${fp?'':' disabled'}>Avvia · ${Math.min(fp,+UI.n)}</button></div>
-   <p class="mut" style="font-size:14px;margin-bottom:0">L’esercitazione pesca a caso. Le domande che sbagli finiscono nelle Sbagliate e tornano anche nel ripasso della loro cartella.${noAns?` ${noAns} domande senza risposta indicata sono escluse: le sistemi in <a href="#domande">Domande</a>.`:''}</p>
+  <div class="panel"><div class="hello">${quokka(ok>=G?'party':D>40?'think':'happy',76)}<div class="say">${esc(msg)}</div></div>
+   <h1 style="margin-top:18px">Cosa studi?</h1>
+   <span class="lab2">1 · Materie <span class="mut" style="font-weight:400;font-size:14px">· una, più di una, o tutto</span></span>
+   <div class="mchips"><button class="mchip all${isAll?' on':''}" id="mAll">🎲 Tutto, mescolato</button>${groups.map((g,i)=>{const on=sel?g.ids.filter(id=>sel.has(id)).length:0;return `<button class="mchip${on&&on===g.ids.length?' on':on?' part':''}" data-g="${i}">${esc(g.name)}</button>`}).join('')}</div>
+   <div class="acts" style="margin-top:10px"><button class="small" id="fSel">📂 Sottomaterie e argomenti…</button></div>
+   <p class="selinfo">Selezione: <b style="color:var(--ink)">${esc(lb.where)}</b>${lb.tags?' · argomenti: '+esc(lb.tags):''} · ${p.length} domande</p>
+   <span class="lab2">2 · Quante e quali</span>
+   <div class="row" style="margin-top:6px"><label style="flex:1 1 110px">Quante<select id="sN">${opts(qOpts,String(n))}</select></label><label style="flex:2 1 170px">Quali<select id="sW">${opts(SW,S.settings.sw||'unseen')}</select></label></div>
+   <span class="lab2">3 · Come</span>
+   <div class="modes">
+    <button class="mode s" id="mS"${kS?'':' disabled'}><b>📖 Studio</b><small>Solo le domande scelte qui sopra, mescolate. Entrano nel ripasso.</small><span class="cnt">${kS} domande</span></button>
+    <button class="mode sr" id="mSR"${kN+D?'':' disabled'}><b>🔁 Studio + ripasso</b><small>Come Studio, più le domande da ripassare oggi e le sbagliate della selezione.</small><span class="cnt">${D} da ripassare + ${kN} nuove</span></button>
+   </div>
+   <div class="tcard"><b style="font:700 19px Fredoka,sans-serif">⏱ Test</b><span class="mut" style="font-size:14px"> · domande a caso da tutte le materie, 1:30 l’una, punteggio da concorso</span>
+    <div class="row"><label>Quante domande<select id="hTn">${opts([['10','10'],['20','20'],['30','30'],['50','50'],['70','70'],['100','100'],['140','140 · come il concorso']],['10','20','30','50','70','100','140'].includes(UI.tn)?UI.tn:'20')}</select></label><button class="primary" id="hTgo">▶ Inizia il test</button></div></div>
+   <details style="margin-top:18px"><summary class="mut" style="font-weight:400">Altre modalità</summary><div class="acts" style="margin-top:8px">${wb?`<button class="small" id="gow">❌ Ripassa le sbagliate · ${wb}</button>`:''}<button class="small" id="gar">🧠 Active recall sulla selezione</button></div>
+    <p class="mut" style="font-size:14px">Active recall: se sbagli, la domanda torna dopo ${IV().r1} min, poi ogni ${IV().r2} min, finché non la azzecchi.</p></details>
+   ${noAns?`<p class="mut" style="font-size:14px;margin-bottom:0">${noAns} domande senza risposta indicata sono escluse: le sistemi in <a href="#domande">Domande</a>.</p>`:''}
   </div>
-  <div><h2>Prossimi 7 giorni</h2><p class="mut" style="margin:6px 0 0">Ripassi in scadenza${filt?' nella selezione':''}</p>
+  <div><a href="#traguardi" style="color:inherit;text-decoration:none"><div class="panel today"><div class="ring" style="--p:${pc}"><div><b>${ok}</b><span>di ${G} giuste</span></div></div>
+   <div><h2>Oggi</h2><p style="margin:4px 0 0">${ok>=G?'🎯 Obiettivo raggiunto!':'Ancora <b>'+(G-ok)+'</b> giuste per l’obiettivo'}</p>${st?`<p style="margin:6px 0 0"><span class="chipf">🔥 ${st} ${st===1?'giorno':'giorni di fila'}</span></p>`:''}
+   <div class="lvl"><span class="lvln">Liv. ${L} · ${esc(lvlName(L))}</span><span class="track"><i style="width:${lp}%"></i></span><span class="mut" style="font-size:13px">${xp.toLocaleString('it-IT')} punti · ${(lvlXP(L+1)-xp).toLocaleString('it-IT')} al prossimo livello</span></div></div></div></a>
+   <h2 style="margin-top:28px">Prossimi 7 giorni</h2><p class="mut" style="margin:6px 0 0">Ripassi in scadenza${sel||tagsOn?' nella selezione':''}</p>
    <div class="bars">${fc.map((n,i)=>`<div class="bar"><span>${esc(gg[i])}</span><span class="track"><i style="width:${n?Math.max(2,n/mx*100):0}%"></i></span><em>${n}</em></div>`).join('')}</div>
-   <h2 style="margin-top:30px">Mazzi</h2><div class="bars">${ds.slice().sort((a,b)=>byName(deckPath(a),deckPath(b))).map(d=>{const cs=all.filter(c=>c.deck===d._id),ok=cs.reduce((a,c)=>a+(c.s.ok||0),0),ko=cs.reduce((a,c)=>a+(c.s.ko||0),0);const pc=ok+ko?Math.round(ok/(ok+ko)*100):null;return `<div class="bar"><span title="${esc(deckPath(d))}" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(d.name)}</span><span class="track"><i style="width:${pc??0}%;background:var(--ok)"></i></span><em>${pc==null?'—':pc+'%'}</em></div>`}).join('')}</div>
-   <p class="mut" style="font-size:14px">Percentuale di risposte giuste per mazzo.</p>
+   <p class="mut" style="font-size:14px">Gli intervalli di ripasso li cambi da ⚙️ Impostazioni.</p>
   </div></div></section>`;
+  const setSel=ids=>{const dset=new Set(ids),tot=decks().length;write('settings',{...S.settings,sel:dset.size&&dset.size<tot?[...dset]:[],tags:[]});render()};
+  $('#mAll').onclick=()=>setSel([]);
+  V().querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{const g=groups[+b.dataset.g],cur=new Set(selIds()||[]),full=g.ids.every(id=>cur.has(id));
+    if(!selIds()){setSel(g.ids);return}g.ids.forEach(id=>full?cur.delete(id):cur.add(id));setSel([...cur])});
   $('#fSel').onclick=chooser;
-  $('#fN').onchange=e=>{UI.n=e.target.value;render()};$('#fW').onchange=e=>{write('settings',{...S.settings,which:e.target.value});render()};
-  $('#go').onclick=()=>start('srs');$('#qall').onclick=()=>start('srs',null,true);$('#qar').onclick=()=>start('ar',null,true);$('#gar')&&($('#gar').onclick=()=>start('ar'));$('#qmix').onclick=()=>start('free',null,true);$('#gow')&&($('#gow').onclick=()=>start('wrong'));$('#free').onclick=()=>start('free');
+  $('#sN').onchange=e=>{write('settings',{...S.settings,sn:+e.target.value});render()};
+  $('#sW').onchange=e=>{write('settings',{...S.settings,sw:e.target.value});render()};
+  $('#mS').onclick=()=>start('study');$('#mSR').onclick=()=>start('sr');
+  $('#hTgo').onclick=()=>{UI.tn=$('#hTn').value;UI.tsrc='all';UI.tw='all';R=null;location.hash='#test';render();$('#tgo')&&$('#tgo').click()};
+  $('#gar').onclick=()=>start('ar');$('#gow')&&($('#gow').onclick=()=>start('wrong'));
 }
 
 function chooser(){
@@ -387,8 +484,11 @@ const inWB=c=>!!(c.s&&c.s.wb)&&c.a>=0;
 const folderOf=c=>{const d=S.docs.get(c.deck);return d?fparts(d.folder):[]};
 function wbIds(path){return cards().filter(c=>inWB(c)&&(path==null||(path===''?!folderOf(c).length:folderOf(c).join('/')===path||folderOf(c).join('/').startsWith(path+'/')))).map(c=>c._id)}
 function start(mode,ids,all){
-  const p=pool(all),mix=S.settings.mix!==false;let q;
-  if(mode==='wrong')q=shuffle(ids&&ids.length?ids.slice():wbIds());
+  const p=pool(all),mix=S.settings.mix!==false;let q,label='';
+  if(mode==='study'){const {cand,n}=plan();q=shuffle(cand.map(c=>c._id)).slice(0,n);mode='srs';label='📖 Studio'}
+  else if(mode==='sr'){const {due,candNew,n}=plan();let d=due.sort((a,b)=>a.s.due-b.s.due).map(c=>c._id);if(mix)d=shuffle(d);const fr=shuffle(candNew.map(c=>c._id)).slice(0,n);
+    q=[];let i=0,j=0;while(i<d.length||j<fr.length){for(let k=0;k<3&&i<d.length;k++)q.push(d[i++]);if(j<fr.length)q.push(fr[j++])}mode='srs';label='🔁 Studio + ripasso'}
+  else if(mode==='wrong')q=shuffle(ids&&ids.length?ids.slice():wbIds());
   else if(mode==='ar'&&ids&&ids.length)q=shuffle(ids.slice());
   else if(mode==='ar'){const e=eod(),rev=shuffle(p.filter(c=>isDue(c,e)).map(c=>c._id)),left=Math.max(0,S.settings.newPerDay-introToday()),fr=shuffle(p.filter(c=>!c.s.last)).slice(0,left).map(c=>c._id);
     q=[];let i=0,j=0;while(i<rev.length||j<fr.length){if(i<rev.length)q.push(rev[i++]);if(j<fr.length)q.push(fr[j++])}}
@@ -399,7 +499,7 @@ function start(mode,ids,all){
     const fp0=p.filter(c=>!c.s.last),fresh=(mix?shuffle(fp0):fp0.sort(ord)).slice(0,left).map(c=>c._id);
     q=[];let i=0,j=0;while(i<due.length||j<fresh.length){for(let k=0;k<3&&i<due.length;k++)q.push(due[i++]);if(j<fresh.length)q.push(fresh[j++])}}
   if(!q.length)return toast('Nessuna domanda disponibile con questi filtri.');
-  S_={pend:[],tries:{},cleared:0,all:!!all,mode,q,i:0,ok:0,ko:0,done:0,total:q.length,cur:null,undo:null,streak:0,best:0};next();
+  S_={label,pend:[],tries:{},cleared:0,all:!!all,mode,q,i:0,ok:0,ko:0,done:0,total:q.length,cur:null,undo:null,streak:0,best:0};next();
 }
 let waitT=0;
 function next(){clearInterval(waitT);S_.wait=false;
@@ -418,7 +518,7 @@ function vWait(){
   <p><span class="chipf">✅ ${S_.cleared} imparate · ⏳ ${n} in attesa</span></p>
   <div class="acts" style="justify-content:center"><button class="primary" id="wnow">Riprova adesso</button><button id="wq">Termina</button></div></div></section>`;
   const cd=$('#cd'),tick=()=>{if(!S_||!S_.wait||route()!=='studia'||!cd.isConnected){clearInterval(waitT);return}const ms=nx.at-Date.now();if(ms<=0){next();return}const t=Math.ceil(ms/1000);cd.textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
-  tick();clearInterval(waitT);waitmT=setInterval(tick,500);
+  tick();clearInterval(waitT);waitT=setInterval(tick,500);
   $('#wnow').onclick=()=>{S_.pend.forEach(p=>p.at=0);next()};
   $('#wq').onclick=()=>{clearInterval(waitT);S_.wait=false;S_.pend=[];S_.q=S_.q.slice(0,S_.i);S_.cur=null;vSess()};
 }
@@ -432,17 +532,17 @@ function vSess(){
     $('#end').onclick=()=>{S_=null;render()};if(tot&&pc>=70&&!S_.fx){S_.fx=1;confetti()}return}
   const cu=S_.cur,c=S.docs.get(cu.id);if(!c){S_.i++;return next()}
   const answered=cu.picked!=null,cor=cu.perm.indexOf(c.a),right=answered&&cu.picked===cor;
-  const badge=S_.mode==='ar'?(S_.tries[cu.id]?'🔁 Riprova':cu.wasNew?'🧠 Nuova':inWB(c)?'🧠 Sbagliata':'🧠 Ripasso'):S_.mode==='wrong'?'❌ Sbagliate':S_.mode==='free'?(S_.all?'🎲 Mix':'Esercitazione'):S_.all&&!cu.again?'📚 Tutto':cu.again?'Di nuovo':cu.wasNew?'Nuova':'Ripasso';
+  const badge=S_.label?(cu.again?'↩︎ Di nuovo':S_.label+(cu.wasNew?' · nuova':' · ripasso')):S_.mode==='ar'?(S_.tries[cu.id]?'🔁 Riprova':cu.wasNew?'🧠 Nuova':inWB(c)?'🧠 Sbagliata':'🧠 Ripasso'):S_.mode==='wrong'?'❌ Sbagliate':S_.mode==='free'?(S_.all?'🎲 Mix':'Esercitazione'):S_.all&&!cu.again?'📚 Tutto':cu.again?'Di nuovo':cu.wasNew?'Nuova':'Ripasso';
   let after='';
   if(answered){
     const rb=(r,cls,l,k)=>`<button class="${cls}" data-r="${r}"><span>${l}</span><small>${r===0?'1 min':fmtIv(sched(c.s,r).ivl)}<kbd style="margin-left:6px">${k}</kbd></small></button>`;
     const st=cu.stk;
-    after=`<div class="expl" style="position:relative">${st?`<div class="sticker pop ${st.ok?'':'ko'}">${bolla(st.mood,52)}<span><b>${esc(st.b)}</b>${esc(st.t)}</span></div>`:''}
+    after=`<div class="expl" style="position:relative">${st?`<div class="sticker pop ${st.ok?'':'ko'}">${quokka(st.mood,84)}<span><b>${esc(st.b)}</b>${esc(st.t)}</span></div>`:''}
     <div class="verdict ${right?'ok':'ko'}">${right?'Giusta!':cu.picked<0?'Ecco la soluzione':'Sbagliata'} · ${LET[cor]}</div><p style="margin:4px 0 0;font-weight:700">${esc(c.o[c.a])}</p>
     ${c.x?`<div class="xbox"><span class="lab">📌 Spiegazione</span><p class="xt">${esc(c.x)}</p></div>`:'<p class="mut">Nessuna spiegazione per questa domanda: puoi aggiungerla con “Modifica domanda”.</p>'}
     ${c.m?`<div class="mnem"><span class="lab">🧠 Trucco per ricordare</span><p class="xt">${esc(c.m)}</p></div>`:''}
     ${cmHTML(c)}
-    <div class="rate">${S_.mode==='ar'?`<button class="primary" data-r="9"><span>Avanti</span><small>${right?'prossimo ripasso: '+(S_.tries[c._id]||cu.wasNew?'domani':'tra '+fmtIv(sched(c.s,2).ivl)):'torna tra '+((S_.tries[c._id]||0)?10:5)+' minuti'}</small></button>`:S_.mode!=='srs'?'<button class="primary" data-r="9">Avanti</button>':right?rb(0,'again','Di nuovo',1)+rb(1,'','Difficile',2)+rb(2,'good primary','Buono',3)+rb(3,'','Facile',4):rb(0,'again primary','Di nuovo','Invio')}</div></div>`;
+    <div class="rate">${S_.mode==='ar'?`<button class="primary" data-r="9"><span>Avanti</span><small>${right?'prossimo ripasso: '+(S_.tries[c._id]||cu.wasNew?'domani':'tra '+fmtIv(sched(c.s,2).ivl)):'torna tra '+((S_.tries[c._id]||0)?IV().r2:IV().r1)+' minuti'}</small></button>`:S_.mode!=='srs'?'<button class="primary" data-r="9">Avanti</button>':right?rb(0,'again','Di nuovo',1)+rb(1,'','Difficile',2)+rb(2,'good primary','Buono',3)+rb(3,'','Facile',4):rb(0,'again primary','Di nuovo','Invio')}</div></div>`;
   }
   V().innerHTML=`<section class="band"><div class="sess">
   <div class="sbar"><span class="badge">${badge}</span>${S_.streak>=2?`<span class="chipf">🔥 ${S_.streak}</span>`:''}<span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(deckName(c.deck))}${c.t?' · '+esc(c.t):''}</span><span>${S_.mode==='ar'?'✅ '+S_.cleared+' / '+S_.total+(S_.pend.length?' · ⏳ '+S_.pend.length:''):(S_.done+1)+' / '+Math.max(S_.total,S_.q.length)}</span><button class="small" id="quit">Termina</button></div>
@@ -475,26 +575,27 @@ function pick(k){const cu=S_.cur;if(cu.picked!=null)return;cu.picked=k;const c=S
 function rate(r){
   const cu=S_.cur,c=S.docs.get(cu.id);if(!c||cu.picked==null)return;
   const right=cu.picked===cu.perm.indexOf(c.a);
-  S_.undo={id:c._id,s:c.s,i:S_.i,q:S_.q.slice(),ok:S_.ok,ko:S_.ko,done:S_.done,intro:{...S.settings.intro},days:{...(S.settings.days||{})},sb:cu.sb};
+  S_.undo={id:c._id,s:c.s,i:S_.i,q:S_.q.slice(),ok:S_.ok,ko:S_.ko,done:S_.done,intro:{...S.settings.intro},days:{...(S.settings.days||{})},sb:cu.sb,g:{dok:{...(S.settings.dok||{})},xp:S.settings.xp,best:S.settings.best,wbOut:S.settings.wbOut}};
   const dy={...(S.settings.days||{})},tk=tkey();dy[tk]=(dy[tk]||0)+1;for(const kk of Object.keys(dy).slice(0,-400))delete dy[kk];let ns={...S.settings,days:dy};
   let s={...c.s,ok:(c.s.ok||0)+(right?1:0),ko:(c.s.ko||0)+(right?0:1)};
-  if(!right){s.wb=1;s.fx=0;s.hold=0;if(S_.mode!=='srs'){s={...s,lap:s.last?(s.lap||0)+1:(s.lap||0),reps:0,ivl:0,ef:Math.max(1.3,(s.ef||2.5)-.2),due:Date.now(),last:s.last||Date.now()}}}else if(s.wb){s.fx=(s.fx||0)+1;if(s.fx>=2){s.wb=0;s.fx=0;setTimeout(()=>toast('🎉 Una domanda è uscita dalle Sbagliate!'),50)}}
+  if(!right){s.wb=1;s.fx=0;s.hold=0;if(S_.mode!=='srs'){s={...s,lap:s.last?(s.lap||0)+1:(s.lap||0),reps:0,ivl:0,ef:Math.max(1.3,(s.ef||2.5)-.2),due:Date.now(),last:s.last||Date.now()}}}else if(s.wb){s.fx=(s.fx||0)+1;if(s.fx>=2){s.wb=0;s.fx=0;ns.wbOut=(ns.wbOut||0)+1;setTimeout(()=>toast('🎉 Una domanda è uscita dalle Sbagliate!'),50)}}
+  const fx=bump(ns,right?1:0,right?10+(S_.streak>=3?5:0):2,S_.streak);
   if(S_.mode==='srs'){
     if(cu.wasNew&&!cu.again){const it={...S.settings.intro},k=tkey();it[k]=(it[k]||0)+1;for(const kk of Object.keys(it).slice(0,-7))delete it[kk];ns.intro=it}
     s={...sched(s,r),ok:s.ok,ko:s.ko,wb:s.wb,fx:s.fx};
-    if(r===0)S_.q.splice(Math.min(S_.q.length,S_.i+4),0,c._id);
+    if(r===0)S_.q.splice(Math.min(S_.q.length,S_.i+IV().ag),0,c._id);
   }
   if(S_.mode==='ar'){const tr=S_.tries[c._id]||0;
     if(cu.wasNew&&!tr){const it={...S.settings.intro},k=tkey();it[k]=(it[k]||0)+1;for(const kk of Object.keys(it).slice(0,-7))delete it[kk];ns.intro=it}
-    if(!right){const d=(tr?10:5)*6e4;S_.tries[c._id]=tr+1;s={...sched(s,0),ok:s.ok,ko:s.ko,wb:1,fx:0,hold:0};s.due=Date.now()+d;S_.pend.push({id:c._id,at:Date.now()+d})}
+    if(!right){const d=(tr?IV().r2:IV().r1)*6e4;S_.tries[c._id]=tr+1;s={...sched(s,0),ok:s.ok,ko:s.ko,wb:1,fx:0,hold:0};s.due=Date.now()+d;S_.pend.push({id:c._id,at:Date.now()+d})}
     else{const base=tr||cu.wasNew||!c.s.reps?{...s,reps:0}:s;s={...sched(base,2),ok:s.ok,ko:s.ko,wb:s.wb,fx:s.fx};if(tr)s.hold=tkey();S_.cleared++}
     S_.undo=null;
   }
   right?S_.ok++:S_.ko++;S_.done++;
-  write('settings',ns);write(c._id,{...c,s});S_.i++;next();
+  write('settings',ns);write(c._id,{...c,s});S_.i++;next();celebrate(fx,ns.xp);
 }
 function undo(){const u=S_.undo;if(!u)return;const c=S.docs.get(u.id);if(c)write(u.id,{...c,s:u.s});
-  write('settings',{...S.settings,intro:u.intro,days:u.days});
+  write('settings',{...S.settings,intro:u.intro,days:u.days,...u.g});
   Object.assign(S_,{i:u.i,q:u.q,ok:u.ok,ko:u.ko,done:u.done,undo:null,streak:u.sb});next()}
 document.addEventListener('keydown',e=>{
   if(!S_||!S_.cur||route()!=='studia'||!$('#modal').hidden||e.metaKey||e.ctrlKey||e.altKey)return;
@@ -586,12 +687,12 @@ function tSubmit(auto){
   const items=T.ids.map(id=>{const c=S.docs.get(id);if(!c)return null;const pk=T.ans[id];return {id,pick:pk==null?-1:pk,ok:pk!=null&&pk===c.a,ms:T.time[id]||0,flag:!!T.flag[id],perm:T.perm[id],mat:catMat(c),arg:catArg(c)}}).filter(Boolean);
   const right=items.filter(x=>x.ok).length,blank=items.filter(x=>x.pick<0).length,wrong=items.length-right-blank;
   const res={kind:'test',date:Date.now(),items,right,wrong,blank,score:right-0.25*wrong,used:Math.min(Date.now(),T.endAt)-T.start,avail:T.endAt-T.start,auto:!!auto};
-  const rid0='t-'+rid();write(rid0,res);
+  const rid0='t-'+rid();write(rid0,res);let wo=0;
   items.forEach(x=>{const c=S.docs.get(x.id);if(!c)return;let s={...c.s,ok:(c.s.ok||0)+(x.ok?1:0),ko:(c.s.ko||0)+(x.ok?0:1)};
     if(!x.ok){s={...s,wb:1,fx:0,hold:0,lap:s.last?(s.lap||0)+1:(s.lap||0),reps:0,ivl:0,ef:Math.max(1.3,(s.ef||2.5)-.2),due:Date.now(),last:s.last||Date.now()}}
-    else if(s.wb){s.fx=(s.fx||0)+1;if(s.fx>=2){s.wb=0;s.fx=0}}
+    else if(s.wb){s.fx=(s.fx||0)+1;if(s.fx>=2){s.wb=0;s.fx=0;wo++}}
     write(x.id,{...c,s})});
-  const dy={...(S.settings.days||{})},tk=tkey();dy[tk]=(dy[tk]||0)+items.length;write('settings',{...S.settings,days:dy});
+  const dy={...(S.settings.days||{})},tk=tkey();dy[tk]=(dy[tk]||0)+items.length;const ns={...S.settings,days:dy,wbOut:(S.settings.wbOut||0)+wo},fx=bump(ns,right,right*10,0);write('settings',ns);setTimeout(()=>celebrate(fx,ns.xp),300);
   T=null;saveT();R=S.docs.get(rid0);UI.rf='all';if(auto)toast('⏰ Tempo scaduto: test consegnato.');
   if(route()!=='test')location.hash='#test';vTest();scrollTo({top:0});
   if(items.length&&right/items.length>=.7)confetti();
@@ -640,6 +741,63 @@ function vRes(r){
 }
 addEventListener('hashchange',()=>{if(route()!=='test')clearInterval(tmT)});
 
+/* ---------- traguardi ---------- */
+function badgeList(){const dok=S.settings.dok||{},tot=totOk(),maxDay=Math.max(0,...Object.values(dok)),ts=tests(),G=GOAL();
+  const bestPc=Math.max(0,...ts.map(t=>t.items.length>=10?Math.round(t.right/t.items.length*100):0)),bigT=Math.max(0,...ts.map(t=>t.items.length));
+  const run=bestRun(S.settings.days||{}),gd=Object.values(dok).filter(v=>v>=G).length,best=S.settings.best||0,wo=S.settings.wbOut||0;
+  return [['🌱','Primo passo','La prima risposta giusta',tot,1],['💯','Cento','100 giuste in totale',tot,100],['🏅','Cinquecento','500 giuste in totale',tot,500],['🥇','Mille','1000 giuste in totale',tot,1000],['👑','Enciclopedia','5000 giuste in totale',tot,5000],
+    ['🔟','Doppia cifra','10 giuste in un giorno',maxDay,10],['🏃','Maratoneta','50 giuste in un giorno',maxDay,50],['🚀','Centurione','100 giuste in un giorno',maxDay,100],
+    ['🔥','Si accende','3 giorni di studio di fila',run,3],['📆','Una settimana','7 giorni di fila',run,7],['🌋','Inarrestabile','30 giorni di fila',run,30],['🎯','Costante','Obiettivo raggiunto in 7 giorni',gd,7],
+    ['⚡','Combo 5','5 giuste di fila',best,5],['🌩️','Combo 10','10 giuste di fila',best,10],['🌪️','Combo 20','20 giuste di fila',best,20],
+    ['📝','Primo test','Completa un test',ts.length,1],['🎓','Promosso','Un test (10+ domande) sopra il 70%',bestPc,70],['🏛️','Concorso completo','Un test da 140 domande',bigT,140],['🩹','Sbagliate domate','10 domande uscite dalle Sbagliate',wo,10]]}
+function vTraguardi(){
+  const all=cards();if(!all.length)return emptyState();
+  const dok=S.settings.dok||{},days=S.settings.days||{},G=GOAL(),ok=okToday(),xp=xpNow(),L=lvlOf(xp),lp=Math.round((xp-lvlXP(L))/(lvlXP(L+1)-lvlXP(L))*100);
+  const t0=sod(Date.now()),last=Array.from({length:14},(_,i)=>{const t=t0-(13-i)*DAY,k=keyOf(t);return {t,ok:dok[k]||0,n:days[k]||0}});
+  const mx=Math.max(G,...last.map(x=>x.ok))*1.1,sum=a=>a.reduce((s,x)=>s+x,0);
+  const w1=last.slice(7),w0=last.slice(0,7),acc=w=>{const n=sum(w.map(x=>x.n)),o=sum(w.map(x=>x.ok));return n?Math.round(o/n*100):null},a1=acc(w1),a0=acc(w0),o1=sum(w1.map(x=>x.ok)),o0=sum(w0.map(x=>x.ok));
+  const bl=badgeList(),got=bl.filter(b=>b[3]>=b[4]).length,gs=goalStreak(),st=dayStreak(),run=bestRun(days);
+  V().innerHTML=`<section class="band"><div class="wrap">
+  <div class="panel rhero"><div class="endart">${quokka(ok>=G?'party':ok?'happy':'think',110)}</div>
+   <div><span class="mut">Livello ${L}</span><h1>${esc(lvlName(L))}</h1>
+   <div class="lvl" style="max-width:520px"><span class="track"><i style="width:${lp}%"></i></span><span class="mut" style="font-size:14px">${xp.toLocaleString('it-IT')} punti · ancora ${(lvlXP(L+1)-xp).toLocaleString('it-IT')} per diventare <b>${esc(lvlName(L+1))}</b></span></div>
+   <p class="mut" style="font-size:14px;margin:8px 0 0">+10 punti per ogni giusta, +5 bonus se sei in combo (3+ di fila), +2 anche quando sbagli: l’impegno conta.</p></div></div>
+  <div class="nums" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"><div><b>${ok}<span style="font-size:.5em;color:var(--mut)">/${G}</span></b><span>giuste oggi</span></div><div><b>🔥 ${st}</b><span>giorni di studio di fila · record ${Math.max(run,st)}</span></div><div><b>🎯 ${gs}</b><span>giorni di fila con l’obiettivo</span></div><div><b>⚡ ${S.settings.best||0}</b><span>combo record</span></div></div>
+  <div class="grid2"><div class="panel"><div class="dhead"><h2>Ultimi 14 giorni</h2><label style="flex:0 1 220px">Obiettivo giornaliero<select id="gG">${opts([5,10,15,20,30,50,80,100].map(v=>[String(v),v+' giuste al giorno']),String(G))}</select></label></div>
+   <div class="cols">${last.map(x=>`<div class="col"><em>${x.ok||''}</em><i class="${x.ok>=G?'met':''}" style="height:${x.ok/mx*120}px"></i><span>${new Date(x.t).toLocaleDateString('it-IT',{day:'numeric'})}</span></div>`).join('')}<div class="gline" style="bottom:${G/mx*120+22}px"><span>obiettivo ${G}</span></div></div>
+   <p class="mut" style="font-size:14px">Risposte giuste al giorno; in verde i giorni con l’obiettivo raggiunto.</p></div>
+   <div class="panel"><h2>Questa settimana</h2>
+   <div class="nums" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div><b>${o1}</b><span>giuste (settimana prima: ${o0}) ${o1>o0?'📈':o1<o0?'📉':''}</span></div><div><b>${a1==null?'—':a1+'%'}</b><span>precisione${a0!=null&&a1!=null?' ('+(a1>=a0?'+':'')+(a1-a0)+' punti)':''}</span></div></div>
+   <p style="margin:0">${a1==null?'Rispondi a qualche domanda e qui vedrai come stai andando.':a0==null?'Prima settimana registrata: dalla prossima vedrai il confronto.':a1>a0?'Stai migliorando: il quokka è al settimo cielo 🦘':a1===a0?'Stabile: continua così.':'Un po’ sotto la settimana scorsa: punta sulle Sbagliate e sull’Active recall.'}</p></div></div>
+  <h2 style="margin-top:30px">Medaglie <span class="mut" style="font-size:16px;font-weight:400">· ${got} di ${bl.length}</span></h2>
+  <div class="badges">${bl.map(([ic,t,d,v,tg])=>{const done=v>=tg;return `<div class="bdg${done?'':' lock'}"><span class="ic">${ic}</span><b>${esc(t)}</b><small>${esc(d)}</small>${done?'<small style="color:var(--ok);font-weight:700">Ottenuta ✓</small>':`<span class="track"><i style="width:${Math.min(100,v/tg*100)}%"></i></span><small>${Math.min(v,tg)} / ${tg}</small>`}</div>`}).join('')}</div>
+  </div></section>`;
+  $('#gG').onchange=e=>{write('settings',{...S.settings,goal:+e.target.value});vTraguardi()};
+}
+
+/* ---------- settings ---------- */
+function openSettings(){
+  const m=$('#modal');let P=IV(),g=GOAL(),npd=S.settings.newPerDay,shf=!!S.settings.shuffle,mix=S.settings.mix!==false;
+  const F=[['f1','1° ripasso dopo','giorni (risposta “Buono”)',1,60,1],['f2','2° ripasso dopo','giorni',1,120,1],['m','Poi ogni intervallo ×','es. 2,5: 3 → 8 → 19 giorni',1.1,5,.1],['e1','1° ripasso se “Facile”','giorni',1,90,1],['eb','Bonus “Facile” ×','in più sul moltiplicatore',1,3,.05],['hd','“Difficile” ×','intervallo precedente ×',1,3,.05],['max','Intervallo massimo','giorni',3,3650,1],['ag','Se sbagli in Studio','la rivedi dopo N domande',1,50,1],['r1','Active recall: 1° riprova','minuti dopo l’errore',1,120,1],['r2','Active recall: riprove successive','ogni N minuti',1,240,1]];
+  const ex=()=>{let st=newS(),out=[];for(let i=0;i<6;i++){st=sched(st,2,P);out.push(fmtIv(st.ivl))}return out.join(' → ')};
+  const draw=()=>{const pr=Object.entries(PRESETS).find(([,v])=>Object.keys(IVD).every(k=>+v[k]===+P[k]));
+    m.innerHTML=`<div class="mbox" role="dialog" aria-modal="true"><h2>⚙️ Impostazioni</h2>
+    <h3>Intervalli di ripasso</h3><div class="pre"><span class="mut" style="align-self:center;font-size:15px">Preset:</span>${[['intensivo','🔥 Intensivo (concorso vicino)'],['standard','Standard'],['rilassato','🌿 Rilassato']].map(([k,l])=>`<button class="small${pr&&pr[0]===k?' on':''}" data-p="${k}">${l}</button>`).join('')}</div>
+    <div class="sgrid">${F.map(([k,l,h,mn,mx,stp])=>`<label>${l}<input type="number" data-k="${k}" min="${mn}" max="${mx}" step="${stp}" value="${P[k]}"><span style="font-size:13px">${h}</span></label>`).join('')}</div>
+    <div class="ex">Esempio, rispondendo sempre “Buono”: <b id="exv">${ex()}</b></div>
+    <h3>Obiettivi e studio</h3><div class="sgrid"><label>Obiettivo giornaliero<input type="number" id="sg" min="1" max="500" value="${g}"><span style="font-size:13px">risposte giuste al giorno</span></label><label>Nuove al giorno<input type="number" id="snp" min="0" max="500" value="${npd}"><span style="font-size:13px">solo per Active recall</span></label></div>
+    <div class="radio"><label><input type="checkbox" id="sshf"${shf?' checked':''}> Mescola l’ordine delle opzioni</label><label><input type="checkbox" id="smix"${mix?' checked':''}> Nel ripasso alterna materie diverse</label></div>
+    <div class="acts" style="justify-content:flex-end"><button id="mc">Annulla</button><button id="mo" class="primary">Salva</button></div></div>`;
+    m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{P={...PRESETS[b.dataset.p]};draw()});
+    m.querySelectorAll('[data-k]').forEach(i=>i.oninput=()=>{const v=+i.value;if(Number.isFinite(v)&&v>0){P={...P,[i.dataset.k]:v};$('#exv').textContent=ex();m.querySelectorAll('[data-p]').forEach(b=>b.classList.toggle('on',Object.keys(IVD).every(k=>+PRESETS[b.dataset.p][k]===+P[k])))}});
+    $('#sg').oninput=e=>g=+e.target.value;$('#snp').oninput=e=>npd=+e.target.value;$('#sshf').onchange=e=>shf=e.target.checked;$('#smix').onchange=e=>mix=e.target.checked;
+    $('#mc').onclick=close;
+    $('#mo').onclick=()=>{const iv={};F.forEach(([k,,,mn,mx])=>iv[k]=Math.max(mn,Math.min(mx,+P[k]||IVD[k])));
+      write('settings',{...S.settings,iv,goal:Math.max(1,Math.min(500,Math.round(g)||10)),newPerDay:Math.max(0,Math.min(500,Math.round(npd)||0)),shuffle:shf,mix});close();render();toast('Impostazioni salvate.')};
+  };m.hidden=false;draw();
+}
+$('#gear').onclick=openSettings;
+
 /* ---------- decks ---------- */
 function dStats(cs){const e=eod();return {n:cs.length,nw:cs.filter(c=>!c.s.last).length,due:cs.filter(c=>isDue(c,e)).length,na:cs.filter(c=>c.a<0).length,ok:cs.reduce((a,c)=>a+(c.s.ok||0),0),ko:cs.reduce((a,c)=>a+(c.s.ko||0),0)}}
 function deckHTML(d,all){const cs=all.filter(c=>c.deck===d._id),{n,nw,due,na,ok,ko}=dStats(cs);
@@ -666,16 +824,13 @@ function vMazzi(){
   <div class="dhead"><h1>Mazzi</h1><a href="#importa"><button class="primary">Importa quiz</button></a></div>
   ${wbHTML()}
   <div class="panel" style="margin:20px 0"><h3>Impostazioni</h3><div class="row" style="margin-top:10px">
-   <label style="flex:0 1 200px">Nuove domande al giorno<input id="npd" type="number" min="0" max="500" value="${S.settings.newPerDay}"></label>
-   <label class="radio" style="flex:1 1 260px;align-self:center"><label><input type="checkbox" id="shf"${S.settings.shuffle?' checked':''}> Mescola l’ordine delle opzioni a ogni domanda</label><label><input type="checkbox" id="mixs"${S.settings.mix!==false?' checked':''}> Nel ripasso alterna a caso materie e mazzi diversi</label></label>
+   <button id="opset">⚙️ Intervalli di ripasso e obiettivi</button>
    <button id="bk">Esporta backup</button></div></div>
   <div class="decks" id="dtree">${ds.length?treeHTML(buildTree(),all):'<p class="mut">Nessun mazzo. Importa i tuoi quiz per iniziare.</p>'}</div>
   <p class="mut" style="font-size:15px">Per creare cartelle e sottocartelle usa “Sposta” su un mazzo e scrivi il percorso con la barra, per esempio <b>Pneumologia/Pleura</b>.</p></div></section>`;
   V().querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const k=b.dataset.w;location.hash='#studia';start('wrong',k==='*'?wbIds():wbIds(k))});
   $('#wbl')&&($('#wbl').onclick=()=>{UI.qst='wb';UI.qdeck=''});
-  $('#npd').onchange=e=>{const v=Math.max(0,Math.min(500,Math.round(+e.target.value||0)));write('settings',{...S.settings,newPerDay:v});toast('Nuove al giorno: '+v)};
-  $('#shf').onchange=e=>write('settings',{...S.settings,shuffle:e.target.checked});
-  $('#mixs').onchange=e=>write('settings',{...S.settings,mix:e.target.checked});
+  $('#opset').onclick=openSettings;
   $('#bk').onclick=()=>{const data={app:'ripasso-ssm',v:1,decks:decks().map(d=>({name:d.name,folder:d.folder||'',cards:cards().filter(c=>c.deck===d._id).sort((a,b)=>(a.n||0)-(b.n||0)).map(({n,q,o,a,x,m,t,s,cm})=>({n,q,o,a,x,m,t,s,cm:cm||[]}))}))};
     const txt=JSON.stringify(data),f=new File([txt],'ripasso-ssm-backup-'+new Date().toISOString().slice(0,10)+'.json',{type:'application/json'});
     if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'Backup Ripasso SSM'}).catch(()=>{});return}
