@@ -172,7 +172,7 @@ a>button:not(.primary){color:var(--ink)}
 @media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.nums{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.nums div{padding:10px}.qi{grid-template-columns:minmax(0,1fr) auto}.qi .n{display:none}.stem{font-size:17px}.bar{grid-template-columns:5.5em minmax(0,1fr) 3em}}
 @media(max-width:700px){.top .wrap{min-height:52px;flex-wrap:nowrap}nav{position:fixed;left:0;right:0;bottom:0;z-index:8;margin:0;background:var(--band);display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 #ffffff22}
-nav a{text-align:center;padding:12px 1px;font-size:12.5px}body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}.sync{margin-inline-start:auto}.toast{bottom:calc(84px + env(safe-area-inset-bottom))}}
+nav a{text-align:center;padding:12px 1px;font-size:12.5px}nav a[href="#importa"]{display:none}body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}.sync{margin-inline-start:auto}.toast{bottom:calc(84px + env(safe-area-inset-bottom))}}
 @media(pointer:coarse){kbd,.khint{display:none}}
 /* v2: modes, goal, achievements, settings */
 .gear{min-height:40px;padding:0 10px;background:transparent;border-color:#ffffff55;color:#fff;font-size:18px}
@@ -207,12 +207,28 @@ nav a{text-align:center;padding:12px 1px;font-size:12.5px}body{padding-bottom:ca
 .ex{background:var(--paper);border-radius:12px;padding:10px 14px;font-size:15px}
 @media(max-width:700px){.ring{width:100px;height:100px}.ring>div{width:78px;height:78px}.cols{gap:3px}}
 @media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+.mfil{display:flex;gap:8px;flex-wrap:wrap}
+.mats{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+.mat{display:flex;align-items:center;gap:8px;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:6px 10px 6px 6px;box-shadow:var(--sh)}
+.mopen{flex:1;display:flex;gap:12px;align-items:center;text-align:start;border:0;background:none;padding:6px 8px;min-height:60px}
+.mopen b{display:block;font:600 17px/1.2 Fredoka,sans-serif}.mopen small{display:block;color:var(--mut);font-size:13.5px;line-height:1.3;margin-top:2px}
+.mic{font-size:28px;line-height:1}.pkg{margin-top:10px;background:var(--bg);border-radius:14px;padding:10px 14px}.pkg summary{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;cursor:pointer}.pkg summary .mut{font-size:14px}.mopen small.msub{margin:0 0 2px;color:var(--omr);font-weight:700;font-size:12.5px}.moff.on{background:var(--oks);border-color:var(--ok);color:var(--ok);font-weight:700}
+.mdoc{max-width:820px;margin:0 auto;font-size:17px}.mdoc h2,.mdoc h3,.mdoc h4{margin:1.3em 0 .4em}.mdoc img{max-width:100%;height:auto;border-radius:12px}
+.mdoc ul,.mdoc ol{padding-inline-start:1.4em}.mdoc li{margin:.25em 0}.mdoc hr{border:0;border-top:2px dashed var(--line);margin:1.6em 0}
+.tblw{overflow-x:auto;margin:1em 0}.mdoc table{border-collapse:collapse;width:100%;font-size:15.5px}.mdoc th,.mdoc td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}.mdoc th{background:var(--paper)}
+.mdoc blockquote{margin:1em 0;padding:4px 16px;border-inline-start:4px solid var(--sun);background:var(--suns);border-radius:8px}
+.mdoc pre{background:var(--paper);padding:12px;border-radius:10px;overflow:auto}.mdoc code{background:var(--paper);padding:1px 5px;border-radius:5px}.mdoc mark{background:var(--suns);color:inherit;padding:0 3px;border-radius:3px}
+.mframe{width:100%;height:78vh;border:0;border-radius:14px;background:#fff;box-shadow:var(--sh)}
+.upd{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:11;background:var(--omr);color:#fff;padding:8px 8px 8px 18px;border-radius:14px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px #0005;width:max-content;max-width:94vw}
+.upd button{min-height:38px;border:0}.upd .go{background:#fff;color:#1d64c9;font-weight:700}.upd .x{background:transparent;color:#fff;padding:0 10px}
+.sync.off{color:#ffd0c8}
+@media(max-width:700px){.upd{bottom:calc(84px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <div class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="13" cy="13" r="6" fill="#fff"/></svg>Ripasso SSM</div>
-  <nav id="nav"><a href="#studia">Studia</a><a href="#test">Test</a><a href="#traguardi">Traguardi</a><a href="#mazzi">Mazzi</a><a href="#domande">Domande</a><a href="#importa">Importa</a></nav>
+  <nav id="nav"><a href="#studia">Studia</a><a href="#test">Test</a><a href="#materiale">Materiale</a><a href="#traguardi">Traguardi</a><a href="#mazzi">Mazzi</a><a href="#domande">Domande</a><a href="#importa">Importa</a></nav>
   <span id="sync" class="sync">Caricamento…</span><button id="gear" class="gear" aria-label="Impostazioni" title="Impostazioni">⚙️</button>
 </div></header>
 <main id="view"></main>
@@ -267,15 +283,36 @@ async function doWrite(id,obj){
 }
 let werrShown=0;
 function werr(e){if(Date.now()-werrShown<4000)return;werrShown=Date.now();const c=e&&e.code;
-  toast('Non sono riuscito a salvare una modifica.')}
+  toast(c==='quota'?'Memoria del telefono piena: libera spazio o elimina qualche mazzo.':'Non sono riuscito a salvare una modifica.')}
 let lsT=0;
 function useLocal(){
   S.mode='local';try{const raw=JSON.parse(localStorage.getItem(LK)||'null');if(raw)for(const [id,o] of Object.entries(raw)){o._id=id;S.docs.set(id,o);if(id==='settings')S.settings=normSet(o)}}catch(e){}
   const save=()=>{clearTimeout(lsT);lsT=setTimeout(()=>{try{const o={};for(const [id,d] of S.docs){const {_id,...b}=d;o[id]=b}localStorage.setItem(LK,JSON.stringify(o))}catch(e){toast('Memoria piena: elimina qualche mazzo o esporta un backup.')}},250)};
   BE={put:async()=>save(),del:async()=>save()};S.ready=true;refresh();
 }
-async function init(){useLocal();try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}}
-function sync(){const el=$('#sync');el.textContent=S.pending?'Salvataggio… '+S.pending:{loading:'Caricamento…',local:'● Offline'}[S.mode]}
+/* IndexedDB: molto più spazio di localStorage (che si ferma a ~5 MB) */
+const IDB={open:()=>new Promise((res,rej)=>{const r=indexedDB.open('ripasso-ssm',1);r.onupgradeneeded=()=>r.result.createObjectStore('docs');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);r.onblocked=()=>rej(new Error('blocked'))}),
+  all:db=>new Promise((res,rej)=>{const out=[],c=db.transaction('docs').objectStore('docs').openCursor();c.onsuccess=()=>{const k=c.result;if(k){out.push([k.key,k.value]);k.continue()}else res(out)};c.onerror=()=>rej(c.error)}),
+  putMany:(db,rows)=>new Promise((res,rej)=>{const tx=db.transaction('docs','readwrite'),st=tx.objectStore('docs');rows.forEach(([k,v])=>v===null?st.delete(k):st.put(v,k));tx.oncomplete=()=>res();tx.onerror=tx.onabort=()=>rej(tx.error||new Error('idb'))})};
+function idbBE(db){let q=new Map(),t=0,ws=[];
+  const flush=()=>{t=0;const b=q,w=ws;q=new Map();ws=[];IDB.putMany(db,[...b]).then(()=>w.forEach(x=>x.res()),e=>{const er={code:e&&e.name==='QuotaExceededError'?'quota':'idb',e};w.forEach(x=>x.rej(er))})};
+  const enq=(id,v)=>new Promise((res,rej)=>{q.set(id,v);ws.push({res,rej});if(!t)t=setTimeout(flush,120)});
+  return {put:(id,b)=>enq(id,b),del:id=>enq(id,null)}}
+async function init(){
+  try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+  let db=null;try{if(window.indexedDB)db=await IDB.open()}catch(e){}
+  if(!db){useLocal();setTimeout(()=>checkCatalog(false),400);return}
+  try{let rows=await IDB.all(db);
+    const raw=localStorage.getItem(LK);
+    if(!rows.length&&raw&&!localStorage.getItem(LK+'-idb')){rows=Object.entries(JSON.parse(raw)||{});await IDB.putMany(db,rows)}
+    try{localStorage.setItem(LK+'-idb','1')}catch(e){}
+    for(const [id,o] of rows){o._id=id;S.docs.set(id,o);if(id==='settings')S.settings=normSet(o)}
+    S.mode='idb';BE=idbBE(db);S.ready=true;refresh();
+  }catch(e){S.docs.clear();useLocal()}
+  setTimeout(()=>checkCatalog(false),400);
+}
+addEventListener('online',()=>{sync();if(Date.now()-C.checked>5*60e3)checkCatalog(false)});addEventListener('offline',sync);
+function sync(){const el=$('#sync');el.textContent=S.pending?'Salvataggio… '+S.pending:S.mode==='loading'?'Caricamento…':navigator.onLine?'● Online':'● Offline';el.classList.toggle('off',!navigator.onLine)}
 let tT=0;function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(tT);tT=setTimeout(()=>t.hidden=true,4200)}
 
 /* ---------- the quokka mascot ---------- */
@@ -371,21 +408,21 @@ function celebrate(fx,xp){if(fx.includes('goal')){confetti();setTimeout(()=>toas
   if(fx.includes('lvl')){if(!fx.includes('goal'))confetti();setTimeout(()=>toast('⭐ Livello '+lvlOf(xp)+': '+lvlName(lvlOf(xp))+'!'),fx.includes('goal')?4400:60)}}
 
 /* ---------- routing / render ---------- */
-const UI={deck:'',tag:'',n:'20',q:'',qdeck:'',qst:'',lim:150,imp:null,target:'new'};
+const UI={mat:null,mq:'',mf:'',deck:'',tag:'',n:'20',q:'',qdeck:'',qst:'',lim:150,imp:null,target:'new'};
 let S_=null; // session
-const route=()=>{const h=location.hash.slice(1);return ['studia','mazzi','test','traguardi','domande','importa'].includes(h)?h:'studia'};
+const route=()=>{const h=location.hash.slice(1);return ['studia','mazzi','test','materiale','traguardi','domande','importa'].includes(h)?h:'studia'};
 let dirty=false;
 function refresh(){sync();if(!$('#modal').hidden){dirty=true;return}const r=route();
-  if(r==='importa'||r==='test'||(r==='studia'&&S_)){return}
+  if(r==='importa'||r==='test'||(r==='studia'&&S_)||(r==='materiale'&&UI.mat)){return}
   const a=document.activeElement;if(a&&V().contains(a)&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)){if(r==='domande')return renderList();dirty=true;return}
   render()}
 document.addEventListener('focusout',()=>setTimeout(()=>{if(dirty&&$('#modal').hidden){dirty=false;refresh()}},0));
 function render(){dirty=false;const r=route();
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+r));
   if(!S.ready){V().innerHTML='<section class="band"><div class="wrap mut">Caricamento dei tuoi quiz…</div></section>';return}
-  ({studia:vStudia,mazzi:vMazzi,test:vTest,traguardi:vTraguardi,domande:vDomande,importa:vImporta})[r]();
+  ({studia:vStudia,mazzi:vMazzi,test:vTest,materiale:vMateriale,traguardi:vTraguardi,domande:vDomande,importa:vImporta})[r]();
 }
-addEventListener('hashchange',render);
+addEventListener('hashchange',()=>{if(route()!=='materiale')UI.mat=null;render()});
 
 const tagsOf=list=>[...new Set(list.map(c=>c.t).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'it'));
 const opts=(arr,sel,all)=>(all?`<option value="">${all}</option>`:'')+arr.map(([v,l])=>`<option value="${esc(v)}"${v===sel?' selected':''}>${esc(l)}</option>`).join('');
@@ -777,7 +814,7 @@ function vTraguardi(){
 
 /* ---------- settings ---------- */
 function openSettings(){
-  const m=$('#modal');let P=IV(),g=GOAL(),npd=S.settings.newPerDay,shf=!!S.settings.shuffle,mix=S.settings.mix!==false;
+  const m=$('#modal');let P=IV(),g=GOAL(),npd=S.settings.newPerDay,shf=!!S.settings.shuffle,mix=S.settings.mix!==false,apk=S.settings.autoPacks!==false,mof=!!S.settings.matOffline;const wasMof=mof,wasApk=apk;
   const F=[['f1','1° ripasso dopo','giorni (risposta “Buono”)',1,60,1],['f2','2° ripasso dopo','giorni',1,120,1],['m','Poi ogni intervallo ×','es. 2,5: 3 → 8 → 19 giorni',1.1,5,.1],['e1','1° ripasso se “Facile”','giorni',1,90,1],['eb','Bonus “Facile” ×','in più sul moltiplicatore',1,3,.05],['hd','“Difficile” ×','intervallo precedente ×',1,3,.05],['max','Intervallo massimo','giorni',3,3650,1],['ag','Se sbagli in Studio','la rivedi dopo N domande',1,50,1],['r1','Active recall: 1° riprova','minuti dopo l’errore',1,120,1],['r2','Active recall: riprove successive','ogni N minuti',1,240,1]];
   const ex=()=>{let st=newS(),out=[];for(let i=0;i<6;i++){st=sched(st,2,P);out.push(fmtIv(st.ivl))}return out.join(' → ')};
   const draw=()=>{const pr=Object.entries(PRESETS).find(([,v])=>Object.keys(IVD).every(k=>+v[k]===+P[k]));
@@ -787,13 +824,18 @@ function openSettings(){
     <div class="ex">Esempio, rispondendo sempre “Buono”: <b id="exv">${ex()}</b></div>
     <h3>Obiettivi e studio</h3><div class="sgrid"><label>Obiettivo giornaliero<input type="number" id="sg" min="1" max="500" value="${g}"><span style="font-size:13px">risposte giuste al giorno</span></label><label>Nuove al giorno<input type="number" id="snp" min="0" max="500" value="${npd}"><span style="font-size:13px">solo per Active recall</span></label></div>
     <div class="radio"><label><input type="checkbox" id="sshf"${shf?' checked':''}> Mescola l’ordine delle opzioni</label><label><input type="checkbox" id="smix"${mix?' checked':''}> Nel ripasso alterna materie diverse</label></div>
+    <h3>Contenuti e aggiornamenti</h3><div class="radio"><label><input type="checkbox" id="sapk"${apk?' checked':''}> Aggiungi in automatico i nuovi quiz condivisi</label><label><input type="checkbox" id="smof"${mof?' checked':''}> Scarica tutto il materiale sul telefono (funziona offline)</label></div>
+    <p class="mut" style="margin:0;font-size:14px">Spento: il materiale si legge online e occupa meno spazio (puoi salvare offline i singoli file con 📥). I quiz restano comunque sul telefono, perché servono per i tuoi progressi.</p>
+    <p class="mut" id="sinfo" style="margin:0;font-size:14px"></p>
     <div class="acts" style="justify-content:flex-end"><button id="mc">Annulla</button><button id="mo" class="primary">Salva</button></div></div>`;
     m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{P={...PRESETS[b.dataset.p]};draw()});
     m.querySelectorAll('[data-k]').forEach(i=>i.oninput=()=>{const v=+i.value;if(Number.isFinite(v)&&v>0){P={...P,[i.dataset.k]:v};$('#exv').textContent=ex();m.querySelectorAll('[data-p]').forEach(b=>b.classList.toggle('on',Object.keys(IVD).every(k=>+PRESETS[b.dataset.p][k]===+P[k])))}});
-    $('#sg').oninput=e=>g=+e.target.value;$('#snp').oninput=e=>npd=+e.target.value;$('#sshf').onchange=e=>shf=e.target.checked;$('#smix').onchange=e=>mix=e.target.checked;
+    $('#sg').oninput=e=>g=+e.target.value;$('#snp').oninput=e=>npd=+e.target.value;$('#sshf').onchange=e=>shf=e.target.checked;$('#smix').onchange=e=>mix=e.target.checked;$('#sapk').onchange=e=>apk=e.target.checked;$('#smof').onchange=e=>mof=e.target.checked;
+    (async()=>{let t='Versione dell’app: '+new Date(document.lastModified).toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});try{const e=await navigator.storage.estimate();t+=' · Spazio usato: '+(e.usage/1048576).toFixed(1)+' MB'}catch(x){}const el=$('#sinfo');if(el)el.textContent=t})();
     $('#mc').onclick=close;
     $('#mo').onclick=()=>{const iv={};F.forEach(([k,,,mn,mx])=>iv[k]=Math.max(mn,Math.min(mx,+P[k]||IVD[k])));
-      write('settings',{...S.settings,iv,goal:Math.max(1,Math.min(500,Math.round(g)||10)),newPerDay:Math.max(0,Math.min(500,Math.round(npd)||0)),shuffle:shf,mix});close();render();toast('Impostazioni salvate.')};
+      write('settings',{...S.settings,iv,goal:Math.max(1,Math.min(500,Math.round(g)||10)),newPerDay:Math.max(0,Math.min(500,Math.round(npd)||0)),shuffle:shf,mix,autoPacks:apk,matOffline:mof});close();render();toast('Impostazioni salvate.');
+      if(mof&&!wasMof)syncMat().then(()=>toast('Materiale salvato sul telefono ✓'));if(!mof&&wasMof)dropAutoMat();if(apk&&!wasApk)checkCatalog(false)};
   };m.hidden=false;draw();
 }
 $('#gear').onclick=openSettings;
@@ -823,6 +865,7 @@ function vMazzi(){
   V().innerHTML=`<section class="band"><div class="wrap">
   <div class="dhead"><h1>Mazzi</h1><a href="#importa"><button class="primary">Importa quiz</button></a></div>
   ${wbHTML()}
+  ${packPanel()}
   <div class="panel" style="margin:20px 0"><h3>Impostazioni</h3><div class="row" style="margin-top:10px">
    <button id="opset">⚙️ Intervalli di ripasso e obiettivi</button>
    <button id="bk">Esporta backup</button></div></div>
@@ -830,7 +873,7 @@ function vMazzi(){
   <p class="mut" style="font-size:15px">Per creare cartelle e sottocartelle usa “Sposta” su un mazzo e scrivi il percorso con la barra, per esempio <b>Pneumologia/Pleura</b>.</p></div></section>`;
   V().querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const k=b.dataset.w;location.hash='#studia';start('wrong',k==='*'?wbIds():wbIds(k))});
   $('#wbl')&&($('#wbl').onclick=()=>{UI.qst='wb';UI.qdeck=''});
-  $('#opset').onclick=openSettings;
+  $('#opset').onclick=openSettings;bindPacks();
   $('#bk').onclick=()=>{const data={app:'ripasso-ssm',v:1,decks:decks().map(d=>({name:d.name,folder:d.folder||'',cards:cards().filter(c=>c.deck===d._id).sort((a,b)=>(a.n||0)-(b.n||0)).map(({n,q,o,a,x,m,t,s,cm})=>({n,q,o,a,x,m,t,s,cm:cm||[]}))}))};
     const txt=JSON.stringify(data),f=new File([txt],'ripasso-ssm-backup-'+new Date().toISOString().slice(0,10)+'.json',{type:'application/json'});
     if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'Backup Ripasso SSM'}).catch(()=>{});return}
@@ -839,14 +882,14 @@ function vMazzi(){
   V().querySelectorAll('.fold [data-fa]').forEach(b=>b.onclick=e=>{e.preventDefault();const path=b.closest('.fold').dataset.f,a=b.dataset.fa,under=decks().filter(d=>{const f=fparts(d.folder).join('/');return f===path||f.startsWith(path+'/')});
     if(a==='study'||a==='free'||a==='ar')return go(under.map(d=>d._id),a==='study'?'srs':a);
     if(a==='ren')return ask('Rinomina cartella',`<label>Percorso<input id="mi" value="${esc(path)}"></label><p class="mut" style="margin:0;font-size:15px">Usa / per le sottocartelle. Sposta anche tutto quello che contiene.</p>`,'Salva',()=>{const v=fparts($('#mi').value).join('/');if(v)under.forEach(d=>{const f=fparts(d.folder).join('/');write(d._id,{...d,folder:v+f.slice(path.length)})});close();render()});
-    if(a==='del'){const n=cards().filter(c=>under.some(d=>d._id===c.deck));return ask('Eliminare la cartella?',`<p>“${esc(path.split('/').join(' › '))}” contiene ${under.length} mazzi e ${n.length} domande: verranno cancellati con i progressi. Conviene esportare prima un backup.</p>`,'Elimina',()=>{n.forEach(c=>write(c._id,null));under.forEach(d=>write(d._id,null));close();render()},true)}
+    if(a==='del'){const n=cards().filter(c=>under.some(d=>d._id===c.deck));return ask('Eliminare la cartella?',`<p>“${esc(path.split('/').join(' › '))}” contiene ${under.length} mazzi e ${n.length} domande: verranno cancellati con i progressi. Conviene esportare prima un backup.</p>`,'Elimina',()=>{n.forEach(c=>write(c._id,null));under.forEach(d=>{packSkip(d);write(d._id,null)});close();render()},true)}
   });
   V().querySelectorAll('.deck [data-a]').forEach(b=>b.onclick=()=>{const id=b.closest('.deck').dataset.d,d=S.docs.get(id),a=b.dataset.a,cs=cards().filter(c=>c.deck===id);
     if(a==='study'||a==='free'||a==='ar')return go([id],a==='study'?'srs':a);
     if(a==='mv')return ask('Sposta in una cartella',`<label>Cartella<input id="mi" list="fl" value="${esc(fparts(d.folder).join('/'))}" placeholder="es. Pneumologia/Pleura"></label><datalist id="fl">${allFolders().map(f=>`<option value="${esc(f)}">`).join('')}</datalist><p class="mut" style="margin:0;font-size:15px">Usa / per le sottocartelle. Lascia vuoto per toglierlo dalle cartelle.</p>`,'Sposta',()=>{write(id,{...d,folder:fparts($('#mi').value).join('/')});close();render()});
     if(a==='ren')return ask('Rinomina mazzo',`<label>Nome<input id="mi" value="${esc(d.name)}"></label>`,'Salva',()=>{const v=$('#mi').value.trim();if(v)write(id,{...d,name:v});close();render()});
     if(a==='reset')return ask('Azzerare i progressi?',`<p>Le ${cs.length} domande di “${esc(d.name)}” torneranno tutte nuove e le statistiche ripartiranno da zero.</p>`,'Azzera',()=>{cs.forEach(c=>write(c._id,{...c,s:newS()}));close();render()},true);
-    if(a==='del')return ask('Eliminare il mazzo?',`<p>“${esc(d.name)}” e le sue ${cs.length} domande verranno cancellati, insieme ai progressi. Conviene esportare prima un backup.</p>`,'Elimina',()=>{cs.forEach(c=>write(c._id,null));write(id,null);close();render()},true);
+    if(a==='del')return ask('Eliminare il mazzo?',`<p>“${esc(d.name)}” e le sue ${cs.length} domande verranno cancellati, insieme ai progressi. Conviene esportare prima un backup.</p>`,'Elimina',()=>{cs.forEach(c=>write(c._id,null));packSkip(d);write(id,null);close();render()},true);
   });
 }
 
@@ -971,7 +1014,7 @@ function normObj(o){if(!o||typeof o!=='object')return null;
   op=(op||[]).map(v=>String(v).trim()).filter(Boolean).slice(0,5);
   const a=normAns(o.corretta??o.risposta_corretta??o.risposta??o.answer??o.correct??o.a,op);
   const s=o.s&&typeof o.s==='object'&&Number.isFinite(o.s.due)?{...newS(),...o.s}:null;
-  return {n:+o.n||+o.numero||0,q,o:op,a,x:String(o.spiegazione??o.explanation??o.commento??o.x??'').trim(),m:String(o.mnemonica??o.trucco??o.m??'').trim(),cm:Array.isArray(o.cm)?o.cm.filter(z=>z&&z.t).map(z=>({t:String(z.t),d:+z.d||Date.now()})):[],t:String(o.argomento??o.tag??o.topic??o.materia??o.t??'').trim(),s}}
+  return {n:+o.n||+o.numero||0,q,o:op,a,x:String(o.spiegazione??o.explanation??o.commento??o.x??'').trim(),m:String(o.mnemonica??o.trucco??o.m??(o.memo&&typeof o.memo==='object'?[[o.memo.emoji,o.memo.title].filter(Boolean).join(' '),o.memo.text].filter(Boolean).join(': '):o.memo)??'').trim(),cm:Array.isArray(o.cm)?o.cm.filter(z=>z&&z.t).map(z=>({t:String(z.t),d:+z.d||Date.now()})):[],t:String(o.argomento??o.tag??o.topic??o.materia??o.t??'').trim(),s}}
 function parseCSV(txt){
   const first=txt.split(/\r?\n/)[0]||'',cnt=d=>first.split(d).length,del=[';','\t',','].sort((a,b)=>cnt(b)-cnt(a))[0];
   const rows=[];let row=[],f='',q=false;
@@ -1093,9 +1136,233 @@ async function doImport(){
   await Promise.all(ps);UI.imp=null;toast(`Importate ${tot} domande.`);location.hash='#studia';render();
 }
 
+/* ---------- contenuti condivisi da GitHub (cartella contenuti/) ---------- */
+/* Eli carica i file in contenuti/ e li elenca in contenuti/catalogo.json:
+   l'app li legge all'avvio e ogni volta che torna in primo piano. */
+const CATU='contenuti/catalogo.json',MATC='ripasso-ssm-materiale',MVK='ripasso-ssm-matv';
+const C={cat:null,checked:0,busy:false,err:''};
+try{C.cat=JSON.parse(localStorage.getItem('ripasso-ssm-cat')||'null')}catch(e){}
+const hashStr=s=>{let h=5381;for(let i=0;i<s.length;i++)h=(Math.imul(h,33)^s.charCodeAt(i))>>>0;return h.toString(36)};
+const curl=f=>'contenuti/'+String(f).replace(/^\.?\//,'').replace(/^contenuti\//,'').split('/').map(x=>encodeURIComponent(decodeURIComponent(x))).join('/');
+async function getJSON(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+const catQuiz=()=>(C.cat&&Array.isArray(C.cat.quiz)?C.cat.quiz:[]).filter(p=>p&&p.file).map(p=>p.id?p:{...p,id:String(p.file).replace(/\.[^.]+$/,'')});
+const matList=()=>(C.cat&&Array.isArray(C.cat.materiale)?C.cat.materiale:[]).filter(m=>m&&(m.file||m.url)).map(m=>m.id?m:{...m,id:m.file||m.url});
+const mtype=m=>m.url&&!m.file?'link':String(m.tipo||String(m.file).split('.').pop()).toLowerCase().replace('jpeg','jpg').replace('markdown','md').replace('htm','html').replace('htmll','html');
+
+/* Sul sito GitHub Pages l'app legge da sola l'elenco dei file in contenuti/ (API di GitHub):
+   basta caricare i file nelle cartelle, senza toccare catalogo.json. La "versione" di ogni file è il suo codice (sha) su GitHub. */
+const GH=(()=>{let t='';try{t=localStorage.getItem('ripasso-ssm-gh')||''}catch(e){}if(t.includes('/')){const [o,r]=t.split('/');return {o,r}}const h=location.hostname;if(!h.endsWith('.github.io'))return null;const o=h.split('.')[0],seg=location.pathname.split('/').filter(Boolean)[0];return {o,r:seg&&!seg.includes('.')?seg:h}})();
+async function ghTree(){
+  const K='ripasso-ssm-tree';let c=null;try{c=JSON.parse(localStorage.getItem(K)||'null')}catch(e){}
+  let last=null;
+  for(const ref of c&&c.ref?[c.ref]:['HEAD','main','master']){
+    const h={Accept:'application/vnd.github+json'};if(c&&c.etag&&c.ref===ref)h['If-None-Match']=c.etag;
+    const r=await fetch(`https://api.github.com/repos/${GH.o}/${GH.r}/git/trees/${ref}?recursive=1`,{headers:h,cache:'no-store'});
+    if(r.status===304&&c)return c.files;
+    if(r.ok){const j=await r.json(),files=(j.tree||[]).filter(t=>t.type==='blob'&&t.path.startsWith('contenuti/')).map(t=>({p:t.path,sha:t.sha}));
+      try{localStorage.setItem(K,JSON.stringify({ref,etag:r.headers.get('etag')||'',files}))}catch(e){}
+      return files}
+    last=r.status;if(r.status===403||r.status===429)break}
+  if(c)return c.files;throw new Error('GitHub '+last)}
+const QX=/\.(json|csv|tsv|md|txt|docx)$/i,MX=/\.(md|markdown|txt|pdf|png|jpe?g|webp|gif|svg|html?)$/i,SKIPD=/^(img|immagini|risorse|_.*)$/i;
+const pretty=n=>n.replace(/\.[^.]+$/,'').replace(/_+/g,' ').replace(/\s+/g,' ').trim();
+function fromTree(files,cat){
+  const over=new Map([...((cat&&cat.quiz)||[]),...((cat&&cat.materiale)||[])].filter(x=>x&&x.file).map(x=>[curl(x.file),x]));
+  const quiz=[],materiale=[];
+  for(const f of files){const parts=f.p.split('/'),name=parts[parts.length-1],dirs=parts.slice(2,-1),rel=f.p.slice(10),o=over.get(f.p)||{};
+    if(/^[._]/.test(name)||/^come-aggiungere/i.test(name)||dirs.some(d=>SKIPD.test(d)))continue;
+    if(parts[1]==='quiz'&&QX.test(name))quiz.push({id:o.id||rel.replace(/\.[^.]+$/,''),titolo:o.titolo||pretty(name),cartella:o.cartella??dirs.join('/'),file:rel,versione:f.sha,sha:f.sha});
+    else if(parts[1]==='materiale'&&MX.test(name))materiale.push({id:o.id||rel,titolo:o.titolo||pretty(name),materia:o.materia||dirs[0]||'Altro',sub:dirs.slice(1).join(' › '),descrizione:o.descrizione||'',file:rel,versione:f.sha,sha:f.sha});
+  }
+  for(const x of (cat&&cat.materiale)||[])if(x&&x.url&&!x.file)materiale.push(x);
+  const byT=(a,b)=>byName((a.cartella??a.materia??'')+'/'+(a.sub||'')+'/'+a.titolo,(b.cartella??b.materia??'')+'/'+(b.sub||'')+'/'+b.titolo);
+  return {quiz:quiz.sort(byT),materiale:materiale.sort(byT)}}
+/* codice git del file scaricato: se non coincide, GitHub Pages non ha ancora pubblicato la versione nuova */
+async function blobSha(buf){if(!(window.crypto&&crypto.subtle))return null;const hd=new TextEncoder().encode('blob '+buf.byteLength+'\0'),all=new Uint8Array(hd.length+buf.byteLength);all.set(hd);all.set(new Uint8Array(buf),hd.length);
+  return [...new Uint8Array(await crypto.subtle.digest('SHA-1',all))].map(b=>b.toString(16).padStart(2,'0')).join('')}
+async function fetchChecked(m){const r=await fetch(curl(m.file),{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);const buf=await r.arrayBuffer();
+  let fresh=true;if(m.sha){const h=await blobSha(buf);fresh=!h||h===m.sha}return {buf,fresh,type:r.headers.get('content-type')||''}}
+async function packItems(pk){const {buf,fresh}=await fetchChecked(pk);if(!fresh){const e=new Error('stale');e.stale=1;throw e}
+  const name=pk.file.split('/').pop();
+  if(/\.json$/i.test(name)){const j=JSON.parse(new TextDecoder().decode(buf).replace(/^﻿/,''));
+    if(j&&Array.isArray(j.decks))return {raws:j.decks.flatMap(d=>(d.cards||d.domande||[]).map(c=>({...c,folder:c.folder||[fparts(d.folder).join('/'),d.name].filter(Boolean).join('/')})))};
+    return {raws:Array.isArray(j)?j:(j.questions||j.domande||j.cards||[]),title:!Array.isArray(j)&&(j.title||j.titolo)||''}}
+  const res=await parseFile(new File([buf],name));
+  return {raws:res.items||[],norm:true}}
+
+async function checkCatalog(manual){
+  if(C.busy||!S.ready)return;C.busy=true;let msg='';
+  try{let cat=null;try{cat=await getJSON(CATU)}catch(e){if(!GH)throw e}
+    if(GH)cat=fromTree(await ghTree(),cat);
+    C.cat=cat;C.checked=Date.now();try{localStorage.setItem('ripasso-ssm-cat',JSON.stringify(cat))}catch(e){}
+    let add=0,upd=0,stale=0,gone=0;
+    for(const pk of catQuiz()){const st=S.docs.get('pack:'+pk.id);
+      if(st&&st.off)continue;
+      if(!st&&S.settings.autoPacks===false)continue;
+      if(st&&st.v===String(pk.versione??'')&&st.file===pk.file)continue;
+      try{const r=await installPack(pk);add+=r.add;upd+=r.upd}catch(e){if(e&&e.stale)stale++;else console.warn('Quiz condiviso non letto:',pk.id,e)}}
+    /* file tolti da GitHub: spariscono anche dall'app */
+    const live=new Set(catQuiz().map(p=>p.id));
+    if(live.size)for(const st of [...S.docs.values()].filter(d=>d.kind==='pack'&&!live.has(d.id))){gone+=cards().filter(c=>c.pk===st.id).length;removePack(st.id);write('pack:'+st.id,null)}
+    clearTimeout(C.retry);if(stale)C.retry=setTimeout(()=>checkCatalog(false),90e3);
+    await syncMat();
+    msg=add||upd||gone?'🦘 Novità: '+[add&&'+'+add+' domande nuove',upd&&upd+' aggiornate',gone&&gone+' tolte'].filter(Boolean).join(' · '):manual?(stale?'GitHub sta ancora pubblicando i file nuovi: riprovo tra poco.':'Tutto aggiornato ✓'):'';
+    C.err='';
+  }catch(e){C.err=String(e&&e.message||e);if(manual)msg=navigator.onLine?'Non riesco a leggere il catalogo.':'Sei offline: riprova quando hai connessione.'}
+  finally{C.busy=false}
+  if(msg)toast(msg);refresh();
+}
+
+/* Installa o aggiorna un pacchetto di quiz: le domande sono riconosciute dal loro id,
+   così testo, risposta e spiegazione si aggiornano ma i progressi restano. */
+async function installPack(pk){
+  const {raws:arr,norm,title}=await packItems(pk);
+  const old=S.docs.get('pack:'+pk.id)||{},skip=new Set(old.skip||[]);
+  const have=new Map(cards().filter(c=>c.pk===pk.id).map(c=>[c.pid,c]));
+  const root=fparts(pk.cartella),dk=new Map(),seen=new Set();let add=0,upd=0,k=0;
+  const ptitle=title||pk.titolo||pk.id;
+  for(const raw of arr){k++;const c=norm?raw:normObj(raw);if(!c||!c.q||c.o.length<2)continue;
+    const pid=String(raw.id??raw.codice??'#'+(c.n||k));if(seen.has(pid))continue;
+    let f=fparts(raw.folder??raw.cartella??'');
+    if(!f.length)f=root.concat(ptitle);else if(root.length&&f[0]!==root[0])f=root.concat(f);
+    const key=f.join('/');if(skip.has(key))continue;seen.add(pid);
+    let did=dk.get(key);
+    if(!did){did='dp-'+pk.id+'-'+key;dk.set(key,did);
+      if(!S.docs.has(did))write(did,{kind:'deck',name:f[f.length-1],folder:f.slice(0,-1).join('/'),created:Date.now()+dk.size,pk:pk.id,pkey:key})}
+    const body={deck:did,n:c.n||k,q:c.q,o:c.o,a:c.a,x:c.x||'',m:c.m||'',t:c.t||'',pk:pk.id,pid};
+    const o=have.get(pid);
+    if(o){if(['deck','n','q','a','x','m','t'].some(z=>o[z]!==body[z])||JSON.stringify(o.o)!==JSON.stringify(body.o)){write(o._id,{...o,...body});upd++}}
+    else{write('kp-'+pk.id+'-'+pid,{kind:'card',...body,cm:[],s:newS()});add++}
+  }
+  for(const [pid,c] of have)if(!seen.has(pid))write(c._id,null);
+  write('pack:'+pk.id,{kind:'pack',id:pk.id,title:ptitle,v:String(pk.versione??''),file:pk.file,n:seen.size,skip:[...skip],at:Date.now()});
+  const used=new Set(cards().map(c=>c.deck));
+  for(const d of decks())if(d.pk===pk.id&&!used.has(d._id))write(d._id,null);
+  return {add,upd};
+}
+/* se l'utente elimina un mazzo condiviso, non lo rimettiamo al prossimo aggiornamento */
+function packSkip(d){if(!d||!d.pk||!d.pkey)return;const st=S.docs.get('pack:'+d.pk);if(st)write(st._id,{...st,skip:[...new Set([...(st.skip||[]),d.pkey])]})}
+function removePack(id){cards().filter(c=>c.pk===id).forEach(c=>write(c._id,null));decks().filter(d=>d.pk===id).forEach(d=>write(d._id,null));write('pack:'+id,{kind:'pack',id,off:true})}
+function packPanel(){const L=catQuiz();if(!L.length&&!C.cat)return '';
+  return `<div class="panel" style="margin-top:20px"><div class="dhead"><h3>📚 Quiz condivisi</h3><button class="small" id="pref">${C.busy?'Controllo…':'🔄 Controlla aggiornamenti'}</button></div>
+  <p class="mut" style="margin:6px 0 0;font-size:14.5px">Si aggiornano da soli quando vengono pubblicate domande nuove o corrette, e i tuoi progressi restano.${C.checked?' Ultimo controllo alle '+new Date(C.checked).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})+'.':''}</p>
+  ${L.length?(()=>{const G={};L.forEach(pk=>(G[fparts(pk.cartella)[0]||'Altro']??=[]).push(pk));
+    return Object.keys(G).sort(byName).map(g=>{const n=G[g].reduce((a,pk)=>{const st=S.docs.get('pack:'+pk.id);return a+(st&&!st.off?st.n||0:0)},0);
+      return `<details class="pkg"><summary><b>${esc(g)}</b><span class="mut">${G[g].length} file · ${n} domande</span></summary><div class="bars" style="margin-top:8px">${G[g].map(pk=>{const st=S.docs.get('pack:'+pk.id),on=st&&!st.off,sub=fparts(pk.cartella).slice(1).join(' › ');
+    return `<div class="wrow"><span>${sub?`<span class="mut">${esc(sub)} › </span>`:''}<b>${esc(on&&st.title||pk.titolo||pk.id)}</b></span><span class="mut">${on?(st.n||0)+' dom.':''}</span>${on?`<button class="small" data-pk="${esc(pk.id)}" data-pa="rm">Rimuovi</button>`:`<button class="small primary" data-pk="${esc(pk.id)}" data-pa="add">Aggiungi</button>`}</div>`}).join('')}</div></details>`}).join('')})()
+  :'<p class="mut" style="font-size:15px">Ancora nessun quiz condiviso pubblicato.</p>'}</div>`}
+function bindPacks(){
+  $('#pref')&&($('#pref').onclick=()=>{$('#pref').textContent='Controllo…';checkCatalog(true)});
+  V().querySelectorAll('[data-pk]').forEach(b=>b.onclick=async()=>{const pk=catQuiz().find(x=>x.id===b.dataset.pk);if(!pk)return;
+    if(b.dataset.pa==='add'){b.disabled=true;b.textContent='Scarico…';write('pack:'+pk.id,{kind:'pack',id:pk.id,skip:[]});
+      try{const r=await installPack(pk);toast(`Aggiunte ${r.add} domande.`)}catch(e){toast(navigator.onLine?'Download non riuscito.':'Serve la connessione per scaricarlo.')}render()}
+    else ask('Rimuovere questo quiz?',`<p>Le domande di “${esc(pk.titolo||pk.id)}” e i relativi progressi verranno tolti da questo telefono e non si aggiorneranno più. Puoi riaggiungerlo quando vuoi.</p>`,'Rimuovi',()=>{removePack(pk.id);close();render()},true)});
+}
+
+/* ---------- materiale di ripasso: online oppure salvato sul telefono ---------- */
+const matV=()=>{try{return JSON.parse(localStorage.getItem(MVK)||'{}')||{}}catch(e){return {}}};
+const setMatV=o=>{try{localStorage.setItem(MVK,JSON.stringify(o))}catch(e){}};
+function mdRel(u,base){u=String(u).trim();if(/^(https?:|mailto:|data:image\/)/i.test(u))return u;if(/^[a-z][a-z0-9+.-]*:/i.test(u))return '#';try{return new URL(u,new URL(base,location.href)).href}catch(e){return '#'}}
+const mdAssets=(t,base)=>[...String(t).matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)].map(m=>mdRel(m[1],base)).filter(x=>x.startsWith(location.origin));
+async function saveMat(m,auto=false){if(!('caches' in window))throw new Error('nocache');
+  const c=await caches.open(MATC),u=curl(m.file),{buf,fresh,type}=await fetchChecked(m);
+  if(['md','txt'].includes(mtype(m))){const t=new TextDecoder().decode(buf);for(const x of mdAssets(t,u))try{await c.add(x)}catch(e){}}
+  await c.put(u,new Response(buf,{headers:{'Content-Type':type}}));const v=matV();v[m.id]={v:fresh?String(m.versione??''):'da-rifare',u,auto};setMatV(v)}
+async function dropMat(id){const v=matV(),e=v[id];if(e&&'caches' in window){try{const c=await caches.open(MATC);await c.delete(e.u)}catch(x){}}delete v[id];setMatV(v)}
+async function dropAutoMat(){const v=matV();for(const id of Object.keys(v))if(v[id].auto)await dropMat(id)}
+async function syncMat(){const list=matList().filter(m=>mtype(m)!=='link'),v=matV(),ids=new Set(list.map(m=>m.id));
+  for(const id of Object.keys(v))if(!ids.has(id))await dropMat(id);
+  for(const m of list){const e=v[m.id];if((e&&(e.v!==String(m.versione??'')||e.u!==curl(m.file)))||(!e&&S.settings.matOffline))await saveMat(m,e?!!e.auto:true).catch(()=>{})}}
+async function matFetch(u){try{const r=await fetch(u,{cache:'no-cache'});if(r.ok)return r}catch(e){}
+  if('caches' in window){const h=await caches.match(u);if(h)return h}throw new Error('offline')}
+
+/* Markdown semplice: titoli, grassetto, corsivo, ==evidenziato==, elenchi, tabelle, citazioni, immagini, link */
+function mdInline(s,base){const ph=[],keep=h=>'\u0001'+(ph.push(h)-1)+'\u0001';
+  s=String(s).replace(/`([^`]+)`/g,(m,c)=>keep('<code>'+esc(c)+'</code>'))
+   .replace(/!\[([^\]]*)\]\(([^)\s]+)[^)]*\)/g,(m,a,u)=>keep(`<img alt="${esc(a)}" src="${esc(mdRel(u,base))}" loading="lazy">`))
+   .replace(/\[([^\]]+)\]\(([^)\s]+)[^)]*\)/g,(m,t,u)=>keep(`<a href="${esc(mdRel(u,base))}" target="_blank" rel="noopener">`)+t+keep('</a>'));
+  s=esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/__(.+?)__/g,'<b>$1</b>')
+   .replace(/(^|[^\w*])\*(?!\s)(.+?)\*(?!\w)/g,'$1<i>$2</i>').replace(/(^|[^\w])_(?!\s)(.+?)_(?!\w)/g,'$1<i>$2</i>')
+   .replace(/==(.+?)==/g,'<mark>$1</mark>');
+  return s.replace(/\u0001(\d+)\u0001/g,(m,i)=>ph[+i])}
+function md(src,base){
+  const L=String(src).replace(/\r\n?/g,'\n').split('\n'),LI=/^\s*([-*+]|\d+[.)])\s+/,HR=/^\s*([-*_])(\s*\1){2,}\s*$/;let h='',i=0;
+  const isTbl=k=>/^\s*\|.*\|\s*$/.test(L[k]||'')&&/^\s*\|?\s*:?-{2,}/.test(L[k+1]||'');
+  const row=r=>r.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim());
+  while(i<L.length){const l=L[i];let m;
+    if(/^\s*```/.test(l)){const b=[];i++;while(i<L.length&&!/^\s*```/.test(L[i]))b.push(L[i++]);i++;h+=`<pre>${esc(b.join('\n'))}</pre>`;continue}
+    if(!l.trim()){i++;continue}
+    if(m=l.match(/^(#{1,6})\s+(.*)$/)){const n=Math.min(6,m[1].length+1);h+=`<h${n}>${mdInline(m[2],base)}</h${n}>`;i++;continue}
+    if(HR.test(l)){h+='<hr>';i++;continue}
+    if(isTbl(i)){const hd=row(l);i+=2;let b='';while(i<L.length&&/^\s*\|/.test(L[i]))b+='<tr>'+row(L[i++]).map(c=>`<td>${mdInline(c,base)}</td>`).join('')+'</tr>';
+      h+=`<div class="tblw"><table><thead><tr>${hd.map(c=>`<th>${mdInline(c,base)}</th>`).join('')}</tr></thead><tbody>${b}</tbody></table></div>`;continue}
+    if(/^\s*>/.test(l)){const b=[];while(i<L.length&&/^\s*>/.test(L[i]))b.push(L[i++].replace(/^\s*>\s?/,''));h+=`<blockquote>${md(b.join('\n'),base)}</blockquote>`;continue}
+    if(LI.test(l)){const ol=/^\s*\d/.test(l);let b='';
+      while(i<L.length&&LI.test(L[i])&&/^\s*\d/.test(L[i])===ol){let it=L[i++].replace(LI,'');while(i<L.length&&/^\s{2,}\S/.test(L[i])&&!LI.test(L[i]))it+=' '+L[i++].trim();b+=`<li>${mdInline(it,base)}</li>`}
+      h+=ol?`<ol>${b}</ol>`:`<ul>${b}</ul>`;continue}
+    const p=[L[i++].trim()];
+    while(i<L.length&&L[i].trim()&&!/^(#{1,6}\s|\s*```|\s*>)/.test(L[i])&&!LI.test(L[i])&&!HR.test(L[i])&&!isTbl(i))p.push(L[i++].trim());
+    h+=`<p>${p.map(x=>mdInline(x,base)).join('<br>')}</p>`}
+  return h}
+
+const MIC={md:'📝',txt:'📝',pdf:'📕',html:'🌐',png:'🖼️',jpg:'🖼️',webp:'🖼️',svg:'🖼️',gif:'🖼️',link:'🔗'};
+function vMateriale(){
+  if(UI.mat)return vMatDoc();
+  const all=matList(),v=matV(),q=UI.mq.trim().toLowerCase(),subs=[...new Set(all.map(m=>m.materia||'Altro'))].sort(byName);
+  if(UI.mf&&!subs.includes(UI.mf))UI.mf='';
+  const list=all.filter(m=>(!UI.mf||(m.materia||'Altro')===UI.mf)&&(!q||[m.titolo,m.materia,m.sub,m.descrizione,m.argomento].join(' ').toLowerCase().includes(q)));
+  const groups={};list.forEach(m=>(groups[m.materia||'Altro']??=[]).push(m));
+  V().innerHTML=`<section class="band"><div class="wrap">
+  <div class="dhead"><h1>Materiale di ripasso</h1><button id="mref" class="small">${C.busy?'Controllo…':'🔄 Controlla novità'}</button></div>
+  ${!all.length?`<div class="empty" style="margin-top:24px">${bolla('think',110)}<h2>${C.cat?'Il materiale arriverà presto':navigator.onLine?'Sto cercando il materiale…':'Collegati a internet per vedere il materiale'}</h2><p class="mut">Riassunti, schemi e immagini compariranno qui appena vengono pubblicati, senza reinstallare niente.</p></div>`:`
+  <div class="row" style="margin:16px 0 12px"><label style="flex:1 1 260px">Cerca<input id="mq" type="search" value="${esc(UI.mq)}" placeholder="es. preeclampsia"></label></div>
+  ${subs.length>1?`<div class="mfil">${['',...subs].map(x=>`<button class="mchip${UI.mf===x?' on':''}" data-mf="${esc(x)}">${x?esc(x):'Tutte'}</button>`).join('')}</div>`:''}
+  ${Object.keys(groups).sort(byName).map(g=>`<h2 style="margin-top:24px">${esc(g)}</h2><div class="mats">${groups[g].map(m=>{const t=mtype(m),off=!!v[m.id];
+    return `<article class="mat" data-m="${esc(m.id)}"><button class="mopen" data-o="1"><span class="mic">${MIC[t]||'📄'}</span><span>${m.sub?`<small class="msub">${esc(m.sub)}</small>`:''}<b>${esc(m.titolo||m.id)}</b>${m.descrizione?`<small>${esc(m.descrizione)}</small>`:''}</span></button>${t==='link'?'':`<button class="small moff${off?' on':''}" data-off="1" title="${off?'Salvato sul telefono: tocca per toglierlo':'Salva sul telefono per usarlo offline'}">${off?'✓ Offline':'📥 Offline'}</button>`}</article>`}).join('')}</div>`).join('')||'<p class="mut">Nessun risultato.</p>'}
+  <p class="mut" style="font-size:14px;margin-top:24px">${S.settings.matOffline?'Tutto il materiale viene salvato sul telefono e funziona anche senza connessione.':'Il materiale si legge online. Con 📥 salvi sul telefono solo quello che ti serve offline, oppure attiva “scarica tutto” nelle impostazioni ⚙️.'}</p>`}
+  </div></section>`;
+  $('#mref').onclick=()=>{$('#mref').textContent='Controllo…';checkCatalog(true)};
+  const mq=$('#mq');if(mq)mq.oninput=()=>{UI.mq=mq.value;clearTimeout(UI.mt);UI.mt=setTimeout(()=>{vMateriale();const n=$('#mq');if(n){n.focus();n.setSelectionRange(n.value.length,n.value.length)}},250)};
+  V().querySelectorAll('[data-mf]').forEach(b=>b.onclick=()=>{UI.mf=b.dataset.mf;vMateriale()});
+  V().querySelectorAll('.mat').forEach(a=>{const m=all.find(x=>x.id===a.dataset.m);if(!m)return;
+    a.querySelector('[data-o]').onclick=()=>{if(mtype(m)==='link'){window.open(m.url,'_blank','noopener');return}UI.mat=m.id;scrollTo(0,0);vMateriale()};
+    const ob=a.querySelector('[data-off]');if(ob)ob.onclick=async()=>{ob.disabled=true;
+      try{if(matV()[m.id])await dropMat(m.id);else{ob.textContent='Scarico…';await saveMat(m);toast('Salvato sul telefono ✓')}}
+      catch(e){toast(navigator.onLine?'Download non riuscito.':'Serve la connessione per scaricarlo.')}vMateriale()}});
+}
+async function vMatDoc(){
+  const m=matList().find(x=>x.id===UI.mat);if(!m){UI.mat=null;return vMateriale()}
+  const t=mtype(m),u=curl(m.file),id=m.id;
+  V().innerHTML=`<section class="band"><div class="wrap"><div class="acts" style="margin:0 0 16px"><button id="mb" class="small">← Materiale</button>${t==='pdf'||t==='html'?`<a href="${esc(u)}" target="_blank" rel="noopener"><button class="small">Apri a schermo intero ↗</button></a>`:''}</div>
+   <div class="mdoc">${m.materia?`<p class="mut" style="margin:0">${esc(m.materia)}</p>`:''}<h1 style="margin-bottom:18px">${esc(m.titolo||m.id)}</h1><div id="mbody"><p class="mut">Caricamento…</p></div></div></div></section>`;
+  $('#mb').onclick=()=>{UI.mat=null;vMateriale()};
+  const B=$('#mbody');
+  try{
+    if(t==='md'||t==='txt'){const txt=await (await matFetch(u)).text();if(UI.mat!==id)return;B.innerHTML=t==='md'?md(txt,u):`<pre style="white-space:pre-wrap">${esc(txt)}</pre>`}
+    else if(['png','jpg','webp','svg','gif'].includes(t))B.innerHTML=`<img src="${esc(u)}" alt="${esc(m.titolo||'')}" style="width:100%;height:auto">`;
+    else if(t==='pdf'||t==='html')B.innerHTML=`<iframe class="mframe" src="${esc(u)}" title="${esc(m.titolo||'')}"></iframe>`;
+    else B.innerHTML=`<p><a href="${esc(u)}" target="_blank" rel="noopener">Apri il file</a></p>`;
+  }catch(e){if(UI.mat===id)B.innerHTML=`<div class="empty">${bolla('oops',90)}<p>Non riesco ad aprirlo${navigator.onLine?'.':': sei offline e questo file non è salvato sul telefono.'}</p></div>`}
+}
+
+/* ---------- aggiornamento dell'app: avviso quando su GitHub c'è una versione nuova ---------- */
+const U={h:'',shown:false};
+async function checkApp(){if(!location.protocol.startsWith('http')||U.shown)return;
+  /* riferimento: la versione che sta girando ora (copia salvata dal service worker) */
+  if(!U.h&&'caches' in window){try{const c=await caches.match('./index.html');if(c)U.h=hashStr(await c.text())}catch(e){}}
+  if(!navigator.onLine)return;
+  try{const r=await fetch('index.html',{cache:'no-cache'});if(!r.ok)return;const h=hashStr(await r.text());
+    if(!U.h){U.h=h;return}if(h!==U.h)showUpd()}catch(e){}}
+function showUpd(){if(U.shown)return;U.shown=true;const d=document.createElement('div');d.className='upd';d.setAttribute('role','status');
+  d.innerHTML=`<span>✨ È arrivata una nuova versione dell’app</span><button class="go">Aggiorna</button><button class="x" aria-label="Più tardi">✕</button>`;
+  document.body.appendChild(d);d.querySelector('.go').onclick=()=>location.reload();d.querySelector('.x').onclick=()=>d.remove()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;checkApp();if(Date.now()-C.checked>15*60e3)checkCatalog(false)});
+setInterval(()=>{if(!document.hidden)checkApp()},20*60e3);
+
 {const bs=document.querySelector('.brand svg');if(bs)bs.outerHTML=bolla('happy',34)}
 init();render();
-if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{})})).catch(()=>{});
+setTimeout(checkApp,1500);
 }
 </script>
 </body>
