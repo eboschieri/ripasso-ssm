@@ -1,0 +1,2310 @@
+{
+ "format": "ripasso-ssm-quiz",
+ "version": 2,
+ "title": "Farmacologia – 100 quiz di ripasso serale",
+ "subject": "Farmacologia",
+ "source": "Farmacologia - 100 quiz di ripasso serale.docx",
+ "count": 100,
+ "questions": [
+  {
+   "id": "FAR-001",
+   "number": 1,
+   "question": "Biodisponibilità di un farmaco somministrato per via endovenosa:",
+   "options": [
+    "50%",
+    "75%",
+    "100%",
+    "Variabile in base al pH gastrico",
+    "Dipende dall'effetto di primo passaggio epatico"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "100%",
+   "explanation": "Per via ev tutto il farmaco arriva in circolo: la biodisponibilità è per definizione 100%.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-002",
+   "number": 2,
+   "question": "L'emivita plasmatica è:",
+   "options": [
+    "Il tempo per dimezzare la concentrazione plasmatica",
+    "Il tempo per raggiungere il picco",
+    "La durata dell'effetto clinico",
+    "Il tempo di assorbimento completo",
+    "Il tempo necessario per eliminare completamente il farmaco dall'organismo"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Il tempo per dimezzare la concentrazione plasmatica",
+   "explanation": "L'emivita è il tempo per dimezzare la concentrazione plasmatica; non coincide con la durata dell'effetto.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-003",
+   "number": 3,
+   "question": "Lo steady state si raggiunge dopo circa:",
+   "options": [
+    "1 emivita",
+    "2 emivite",
+    "3 emivite",
+    "10 emivite",
+    "4–5 emivite"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "4–5 emivite",
+   "explanation": "Dopo 4–5 emivite si raggiunge circa il 94–97% dello steady state (vale anche per l'eliminazione).",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-004",
+   "number": 4,
+   "question": "Quale è un induttore del CYP450?",
+   "options": [
+    "Ketoconazolo",
+    "Rifampicina",
+    "Claritromicina",
+    "Cimetidina",
+    "Succo di pompelmo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Rifampicina",
+   "explanation": "La rifampicina è il classico induttore enzimatico; gli altri sono inibitori. Micobatterio tubercolare e da altri micobatteri.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-005",
+   "number": 5,
+   "question": "Quale è un inibitore del CYP3A4?",
+   "options": [
+    "Rifampicina",
+    "Carbamazepina",
+    "Fenitoina",
+    "Claritromicina",
+    "Iperico"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Claritromicina",
+   "explanation": "Macrolidi (claritromicina, eritromicina) inibiscono il CYP3A4; gli altri sono induttori.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-006",
+   "number": 6,
+   "question": "Un agonista parziale:",
+   "options": [
+    "Ha efficacia massima inferiore all'agonista pieno",
+    "Non si lega al recettore",
+    "Ha sempre potenza minore dell'agonista pieno",
+    "È un antagonista irreversibile",
+    "Agisce solo su enzimi"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ha efficacia massima inferiore all'agonista pieno",
+   "explanation": "L'agonista parziale ha efficacia intrinseca inferiore: anche a recettori saturati non raggiunge l'Emax pieno.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-007",
+   "number": 7,
+   "question": "L'indice terapeutico è il rapporto:",
+   "options": [
+    "DE50/DL50",
+    "Potenza/efficacia",
+    "DL50/DE50",
+    "Cmax/Cmin",
+    "AUC orale/AUC endovenosa"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "DL50/DE50",
+   "explanation": "IT = DL50/DE50 (o DT50/DE50): più è alto, più il farmaco è sicuro.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-008",
+   "number": 8,
+   "question": "Quale sostanza segue tipicamente una cinetica di ordine zero?",
+   "options": [
+    "Amoxicillina",
+    "Paracetamolo a dosi terapeutiche",
+    "Digossina",
+    "Litio",
+    "Etanolo"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Etanolo",
+   "explanation": "L'alcol deidrogenasi si satura: l'etanolo viene eliminato a quantità costante nel tempo (anche fenitoina e aspirina ad alte dosi).",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-009",
+   "number": 9,
+   "question": "Un antagonista competitivo reversibile:",
+   "options": [
+    "Riduce l'effetto massimo dell'agonista in modo non sormontabile",
+    "Sposta la curva dose-risposta a sinistra",
+    "Si lega in modo covalente al recettore",
+    "Aumenta la EC50 senza ridurre l'Emax",
+    "Aumenta la potenza dell'agonista"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Aumenta la EC50 senza ridurre l'Emax",
+   "explanation": "Il competitivo è sormontabile: curva a destra (EC50 maggiore), Emax invariato.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-010",
+   "number": 10,
+   "question": "Il recettore muscarinico è un recettore:",
+   "options": [
+    "Canale ionico",
+    "Accoppiato a proteina G",
+    "Tirosin-chinasico",
+    "Nucleare",
+    "Della via JAK-STAT"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Accoppiato a proteina G",
+   "explanation": "I muscarinici (M1–M5) sono GPCR; il nicotinico invece è un canale ionico.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-011",
+   "number": 11,
+   "question": "Antidoto nell'intossicazione da organofosfati:",
+   "options": [
+    "Atropina + pralidossima",
+    "Naloxone",
+    "Flumazenil",
+    "N-acetilcisteina",
+    "Fisostigmina"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Atropina + pralidossima",
+   "explanation": "Atropina blocca gli effetti muscarinici, pralidossima riattiva l'acetilcolinesterasi se data presto.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-012",
+   "number": 12,
+   "question": "Farmaco per la terapia sintomatica della miastenia gravis:",
+   "options": [
+    "Atropina",
+    "Succinilcolina",
+    "Scopolamina",
+    "Tubocurarina",
+    "Piridostigmina"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Piridostigmina",
+   "explanation": "La piridostigmina inibisce l'AChE aumentando l'ACh alla placca.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-013",
+   "number": 13,
+   "question": "Effetto collaterale tipico degli anticolinergici:",
+   "options": [
+    "Miosi",
+    "Diarrea",
+    "Ritenzione urinaria",
+    "Bradicardia",
+    "Broncorrea"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Ritenzione urinaria",
+   "explanation": "Il blocco muscarinico dà ritenzione urinaria, midriasi, tachicardia, secchezza, stipsi.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-014",
+   "number": 14,
+   "question": "Beta-bloccante beta1-selettivo:",
+   "options": [
+    "Propranololo",
+    "Bisoprololo",
+    "Nadololo",
+    "Sotalolo",
+    "Timololo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Bisoprololo",
+   "explanation": "(come metoprololo, atenololo, nebivololo) è beta1-selettivo.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-015",
+   "number": 15,
+   "question": "Antipertensivo alfa2-agonista centrale di prima scelta in gravidanza:",
+   "options": [
+    "Clonidina",
+    "Doxazosina",
+    "Prazosina",
+    "Metildopa",
+    "Fenilefrina"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Metildopa",
+   "explanation": "alfa2-agonista centrale sicuro in gravidanza (con labetalolo e nifedipina).",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-016",
+   "number": 16,
+   "question": "Farmaco di prima scelta nello shock anafilattico:",
+   "options": [
+    "Antistaminico ev",
+    "Corticosteroide ev",
+    "Salbutamolo per aerosol",
+    "Dopamina in infusione",
+    "Adrenalina im"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Adrenalina im",
+   "explanation": "0,5 mg nell'adulto: è l'unico farmaco salvavita; antistaminici e steroidi sono di supporto.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-017",
+   "number": 17,
+   "question": "La dopamina a basse dosi agisce prevalentemente su:",
+   "options": [
+    "Recettori D1 renali",
+    "Recettori beta1",
+    "Recettori alfa1",
+    "Recettori H1",
+    "Recettori M2"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Recettori D1 renali",
+   "explanation": "A basse dosi la dopamina stimola i D1 (vasodilatazione renale/splancnica); a dosi crescenti beta1, poi alfa1.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-018",
+   "number": 18,
+   "question": "La succinilcolina è:",
+   "options": [
+    "Un bloccante non depolarizzante",
+    "Reversibile con neostigmina",
+    "Un bloccante neuromuscolare depolarizzante",
+    "A lunga durata d'azione",
+    "Antagonizzata dal sugammadex"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Un bloccante neuromuscolare depolarizzante",
+   "explanation": "Succinilcolina depolarizza la placca (fascicolazioni); la neostigmina ne prolunga il blocco in fase I.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-019",
+   "number": 19,
+   "question": "Il sugammadex antagonizza:",
+   "options": [
+    "Succinilcolina",
+    "Rocuronio",
+    "Midazolam",
+    "Morfina",
+    "Propofol"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Rocuronio",
+   "explanation": "Il sugammadex incapsula rocuronio e vecuronio (aminosteroidei).",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-020",
+   "number": 20,
+   "question": "Effetto della stimolazione beta2:",
+   "options": [
+    "Broncocostrizione",
+    "Bradicardia",
+    "Iperkaliemia",
+    "Broncodilatazione",
+    "Miosi"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Broncodilatazione",
+   "explanation": "Il beta2 rilassa la muscolatura liscia bronchiale; causa anche ipokaliemia e tremore.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-021",
+   "number": 21,
+   "question": "La pilocarpina si usa nel:",
+   "options": [
+    "Midriasi diagnostica",
+    "Glaucoma",
+    "Asma",
+    "Bradicardia sinusale",
+    "Ileo paralitico"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Glaucoma",
+   "explanation": "La pilocarpina, agonista muscarinico, contrae il muscolo ciliare e favorisce il deflusso dell'umor acqueo.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-022",
+   "number": 22,
+   "question": "Cosa favorisce il passaggio di un farmaco attraverso le membrane?",
+   "options": [
+    "Alta ionizzazione",
+    "Alto peso molecolare",
+    "Idrofilia",
+    "Forte legame proteico",
+    "Liposolubilità"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Liposolubilità",
+   "explanation": "Farmaci liposolubili e non ionizzati attraversano meglio le membrane per diffusione passiva.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-023",
+   "number": 23,
+   "question": "Farmaco a basso indice terapeutico che richiede monitoraggio dei livelli:",
+   "options": [
+    "Litio",
+    "Amoxicillina",
+    "Paracetamolo",
+    "Omeprazolo",
+    "Loratadina"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Litio",
+   "explanation": "Il litio ha range terapeutico ristretto (circa 0,6–1,2 mEq/L) e va monitorato.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-024",
+   "number": 24,
+   "question": "Un volume di distribuzione molto elevato indica:",
+   "options": [
+    "Farmaco confinato nel plasma",
+    "Alto legame all'albumina",
+    "Rapida escrezione renale",
+    "Ampia distribuzione tissutale",
+    "Bassa biodisponibilità orale"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Ampia distribuzione tissutale",
+   "explanation": "Un Vd grande (es. amiodarone, digossina) indica accumulo nei tessuti, non nel plasma.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-025",
+   "number": 25,
+   "question": "La tachifilassi è:",
+   "options": [
+    "Tolleranza che si sviluppa in settimane",
+    "Una reazione allergica",
+    "Rapida riduzione della risposta dopo dosi ripetute",
+    "Dipendenza fisica",
+    "Idiosincrasia genetica"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Rapida riduzione della risposta dopo dosi ripetute",
+   "explanation": "Tachifilassi = tolleranza acuta (minuti–ore), es. nitrati ed efedrina.",
+   "tags": [
+    "Farmacologia",
+    "Farmacocinetica, farmacodinamica, sistema nervoso autonomo"
+   ],
+   "folder": "Farmacologia/01 · Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic": "Farmacocinetica, farmacodinamica, sistema nervoso autonomo",
+   "topic_number": 1
+  },
+  {
+   "id": "FAR-026",
+   "number": 26,
+   "question": "Effetto collaterale tipico degli ACE-inibitori:",
+   "options": [
+    "Ipokaliemia",
+    "Tachicardia riflessa",
+    "Edemi malleolari",
+    "Tosse secca",
+    "Iperglicemia"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Tosse secca",
+   "explanation": "La tosse secca deriva dall'accumulo di bradichinina (ACE degrada la bradichinina); con i sartani è rara.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-027",
+   "number": 27,
+   "question": "Gli ACE-inibitori sono controindicati in:",
+   "options": [
+    "Diabete",
+    "Gravidanza",
+    "Scompenso cardiaco",
+    "Post-infarto",
+    "Nefropatia diabetica con proteinuria"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Gravidanza",
+   "explanation": "ACE-i e sartani sono teratogeni (fetopatia renale) e controindicati in gravidanza.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-028",
+   "number": 28,
+   "question": "Gli edemi malleolari sono tipici di:",
+   "options": [
+    "Ramipril",
+    "Furosemide",
+    "Bisoprololo",
+    "Losartan",
+    "Amlodipina"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Amlodipina",
+   "explanation": "I diidropiridinici dilatano le arteriole precapillari: aumenta la pressione capillare e compaiono edemi.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-029",
+   "number": 29,
+   "question": "Diuretico dell'ansa:",
+   "options": [
+    "Furosemide",
+    "Idroclorotiazide",
+    "Spironolattone",
+    "Acetazolamide",
+    "Mannitolo"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Furosemide",
+   "explanation": "La furosemide inibisce il cotrasportatore Na-K-2Cl nella branca ascendente dell'ansa di Henle.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-030",
+   "number": 30,
+   "question": "I diuretici tiazidici causano:",
+   "options": [
+    "Iperkaliemia",
+    "Ipercalciuria",
+    "Iperuricemia",
+    "Ipoglicemia",
+    "Acidosi metabolica"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Iperuricemia",
+   "explanation": "I tiazidici danno iperuricemia, ipokaliemia, iperglicemia e ipocalciuria (non ipercalciuria).",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-031",
+   "number": 31,
+   "question": "Antialdosteronico che causa ginecomastia:",
+   "options": [
+    "Eplerenone",
+    "Amiloride",
+    "Triamterene",
+    "Furosemide",
+    "Spironolattone"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Spironolattone",
+   "explanation": "Lo spironolattone blocca anche i recettori androgeni; l'eplerenone è più selettivo.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-032",
+   "number": 32,
+   "question": "La digossina inibisce:",
+   "options": [
+    "I canali del calcio di tipo L",
+    "I recettori beta1",
+    "La fosfodiesterasi 3",
+    "La Na+/K+-ATPasi",
+    "I canali del potassio"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "La Na+/K+-ATPasi",
+   "explanation": "Inibendo la Na+/K+-ATPasi aumenta il Ca2+ intracellulare: effetto inotropo positivo.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-033",
+   "number": 33,
+   "question": "L'ipokaliemia aumenta la tossicità di:",
+   "options": [
+    "Digossina",
+    "Lisinopril",
+    "Amlodipina",
+    "Atorvastatina",
+    "Clopidogrel"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Digossina",
+   "explanation": "e K+ competono per la Na+/K+-ATPasi: con poco potassio la digossina lega di più.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-034",
+   "number": 34,
+   "question": "Antidoto dell'eparina non frazionata:",
+   "options": [
+    "Vitamina K",
+    "Idarucizumab",
+    "Protamina solfato",
+    "Andexanet alfa",
+    "Acido tranexamico"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Protamina solfato",
+   "explanation": "La protamina neutralizza l'eparina non frazionata (solo parzialmente le EBPM).",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-035",
+   "number": 35,
+   "question": "Il warfarin si monitora con:",
+   "options": [
+    "aPTT",
+    "INR",
+    "Attività anti-Xa",
+    "Tempo di emorragia",
+    "Conta piastrinica"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "INR",
+   "explanation": "Il warfarin allunga il PT, espresso come INR; l'aPTT si usa per l'eparina non frazionata.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-036",
+   "number": 36,
+   "question": "L'idarucizumab antagonizza:",
+   "options": [
+    "Dabigatran",
+    "Rivaroxaban",
+    "Apixaban",
+    "Warfarin",
+    "Enoxaparina"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Dabigatran",
+   "explanation": "Idarucizumab è un frammento anticorpale contro dabigatran; per gli anti-Xa c'è andexanet.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-037",
+   "number": 37,
+   "question": "Meccanismo del clopidogrel:",
+   "options": [
+    "Inibizione della COX-1",
+    "Blocco della GP IIb/IIIa",
+    "Inibizione diretta della trombina",
+    "Inibizione del fattore Xa",
+    "Antagonismo P2Y12"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Antagonismo P2Y12",
+   "explanation": "Clopidogrel (profarmaco) blocca irreversibilmente il recettore ADP P2Y12.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-038",
+   "number": 38,
+   "question": "L'aspirina a basse dosi:",
+   "options": [
+    "Inibisce reversibilmente la COX-2",
+    "Inibisce irreversibilmente la COX-1 piastrinica",
+    "Blocca il recettore P2Y12",
+    "Attiva l'antitrombina",
+    "Inibisce la vitamina K epossido reduttasi"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Inibisce irreversibilmente la COX-1 piastrinica",
+   "explanation": "L'aspirina acetila irreversibilmente la COX-1: la piastrina, senza nucleo, non la risintetizza.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-039",
+   "number": 39,
+   "question": "Il rivaroxaban è:",
+   "options": [
+    "Un inibitore diretto della trombina",
+    "Un antagonista della vitamina K",
+    "Un'eparina a basso peso molecolare",
+    "Un inibitore diretto del fattore Xa",
+    "Un antiaggregante"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Un inibitore diretto del fattore Xa",
+   "explanation": "Rivaroxaban, apixaban ed edoxaban sono anti-Xa diretti; il dabigatran è anti-trombina.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-040",
+   "number": 40,
+   "question": "Le statine inibiscono:",
+   "options": [
+    "La lipoproteinlipasi",
+    "NPC1L1",
+    "HMG-CoA reduttasi",
+    "PCSK9",
+    "PPAR-alfa"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "HMG-CoA reduttasi",
+   "explanation": "Le statine inibiscono l'HMG-CoA reduttasi, enzima limitante della sintesi del colesterolo.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-041",
+   "number": 41,
+   "question": "Effetto avverso tipico delle statine:",
+   "options": [
+    "Tosse",
+    "Ipokaliemia",
+    "Miopatia",
+    "Gotta",
+    "Ginecomastia"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Miopatia",
+   "explanation": "Mialgie fino a rabdomiolisi; rischio maggiore con fibrati e inibitori CYP3A4.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-042",
+   "number": 42,
+   "question": "L'ezetimibe inibisce:",
+   "options": [
+    "NPC1L1",
+    "HMG-CoA reduttasi",
+    "PCSK9",
+    "CETP",
+    "La lipasi pancreatica"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "NPC1L1",
+   "explanation": "L'ezetimibe blocca NPC1L1 e riduce l'assorbimento intestinale del colesterolo.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-043",
+   "number": 43,
+   "question": "Effetto avverso dell'amiodarone:",
+   "options": [
+    "Iperkaliemia",
+    "Ototossicità",
+    "Ginecomastia",
+    "Disfunzione tiroidea",
+    "Gotta"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Disfunzione tiroidea",
+   "explanation": "Ricco di iodio, l'amiodarone può dare ipo- o ipertiroidismo; anche fibrosi polmonare e depositi corneali.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-044",
+   "number": 44,
+   "question": "I nitrati sono controindicati con:",
+   "options": [
+    "Beta-bloccanti",
+    "Aspirina",
+    "Statine",
+    "ACE-inibitori",
+    "Sildenafil"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Sildenafil",
+   "explanation": "Nitrati e inibitori PDE5 aumentano entrambi il cGMP: rischio di ipotensione grave.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-045",
+   "number": 45,
+   "question": "L'adenosina si usa nella:",
+   "options": [
+    "Fibrillazione atriale",
+    "Tachicardia parossistica sopraventricolare",
+    "Bradicardia sinusale",
+    "BAV di III grado",
+    "TV polimorfa"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Tachicardia parossistica sopraventricolare",
+   "explanation": "L'adenosina blocca transitoriamente il nodo AV e interrompe i rientri nodali.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-046",
+   "number": 46,
+   "question": "Quale farmaco riduce la mortalità nello scompenso a frazione d'eiezione ridotta?",
+   "options": [
+    "Digossina",
+    "Sacubitril/valsartan",
+    "Furosemide",
+    "Amlodipina",
+    "Verapamil"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Sacubitril/valsartan",
+   "explanation": "riduce la mortalità (PARADIGM-HF); digossina e diuretici migliorano solo sintomi o ricoveri.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-047",
+   "number": 47,
+   "question": "Inibitore di SGLT2:",
+   "options": [
+    "Metformina",
+    "Sitagliptin",
+    "Dapagliflozin",
+    "Liraglutide",
+    "Pioglitazone"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Dapagliflozin",
+   "explanation": "Le -gliflozine (dapagliflozin, empagliflozin) inibiscono SGLT2 nel tubulo prossimale.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-048",
+   "number": 48,
+   "question": "Il verapamil è controindicato in associazione a:",
+   "options": [
+    "ACE-inibitori",
+    "Diuretici tiazidici",
+    "Statine",
+    "Aspirina",
+    "Beta-bloccanti ev"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Beta-bloccanti ev",
+   "explanation": "Verapamil + beta-bloccante ev può dare bradicardia grave, BAV e asistolia.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-049",
+   "number": 49,
+   "question": "L'ivabradina inibisce:",
+   "options": [
+    "La corrente If del nodo del seno",
+    "I canali del calcio di tipo L",
+    "I recettori beta1",
+    "La Na+/K+-ATPasi",
+    "I canali hERG"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "La corrente If del nodo del seno",
+   "explanation": "L'ivabradina riduce la frequenza bloccando la corrente If (funny), senza effetto inotropo.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-050",
+   "number": 50,
+   "question": "Terapia della torsione di punta:",
+   "options": [
+    "Adenosina",
+    "Digossina",
+    "Verapamil",
+    "Magnesio solfato ev",
+    "Sotalolo"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Magnesio solfato ev",
+   "explanation": "Il magnesio ev è il trattamento di prima linea delle torsioni di punta; il sotalolo allunga il QT e le favorisce.",
+   "tags": [
+    "Farmacologia",
+    "Cardiovascolare, diuretici, antitrombotici"
+   ],
+   "folder": "Farmacologia/02 · Cardiovascolare, diuretici, antitrombotici",
+   "topic": "Cardiovascolare, diuretici, antitrombotici",
+   "topic_number": 2
+  },
+  {
+   "id": "FAR-051",
+   "number": 51,
+   "question": "Antidoto delle benzodiazepine:",
+   "options": [
+    "Naloxone",
+    "Flumazenil",
+    "Atropina",
+    "Fisostigmina",
+    "Glucagone"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Flumazenil",
+   "explanation": "Il flumazenil è antagonista al sito benzodiazepinico del GABA-A; attenzione al rischio di convulsioni.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-052",
+   "number": 52,
+   "question": "Antidoto degli oppioidi:",
+   "options": [
+    "Flumazenil",
+    "N-acetilcisteina",
+    "Fomepizolo",
+    "Atropina",
+    "Naloxone"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Naloxone",
+   "explanation": "Il naloxone è antagonista dei recettori oppioidi; ha emivita breve, quindi può servire ripeterlo.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-053",
+   "number": 53,
+   "question": "Segno tipico dell'intossicazione da oppioidi:",
+   "options": [
+    "Miosi",
+    "Midriasi",
+    "Diarrea",
+    "Tachipnea",
+    "Ipertermia"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Miosi",
+   "explanation": "Triade da oppioidi: miosi a punta di spillo, depressione respiratoria, coma.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-054",
+   "number": 54,
+   "question": "Antidoto nel sovradosaggio di paracetamolo:",
+   "options": [
+    "Naloxone",
+    "Vitamina K",
+    "Deferoxamina",
+    "N-acetilcisteina",
+    "Dimercaprolo"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "N-acetilcisteina",
+   "explanation": "L'N-acetilcisteina ricostituisce il glutatione che neutralizza il metabolita tossico NAPQI.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-055",
+   "number": 55,
+   "question": "Effetto avverso tipico dei FANS:",
+   "options": [
+    "Ipoglicemia",
+    "Ipokaliemia",
+    "Ulcera peptica",
+    "Bradicardia",
+    "Miosi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Ulcera peptica",
+   "explanation": "Inibendo la COX-1 calano le prostaglandine gastroprotettive: rischio di ulcera ed emorragia.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-056",
+   "number": 56,
+   "question": "Il celecoxib inibisce selettivamente:",
+   "options": [
+    "COX-1",
+    "5-lipossigenasi",
+    "COX-2",
+    "Fosfolipasi A2",
+    "Trombossano sintasi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "COX-2",
+   "explanation": "I coxib risparmiano la COX-1 gastrica ma aumentano il rischio trombotico cardiovascolare.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-057",
+   "number": 57,
+   "question": "Effetto avverso del litio:",
+   "options": [
+    "Diabete insipido nefrogenico",
+    "Ipertiroidismo",
+    "Iperkaliemia",
+    "Agranulocitosi",
+    "Epatite fulminante"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Diabete insipido nefrogenico",
+   "explanation": "Il litio riduce la risposta renale all'ADH; causa anche ipotiroidismo e tremore.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-058",
+   "number": 58,
+   "question": "Effetto avverso grave della clozapina:",
+   "options": [
+    "Sindrome serotoninergica",
+    "Agranulocitosi",
+    "Ototossicità",
+    "Fibrosi polmonare",
+    "Ipertensione maligna"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Agranulocitosi",
+   "explanation": "La clozapina può causare agranulocitosi: serve monitorare l'emocromo.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-059",
+   "number": 59,
+   "question": "Quale è un SSRI?",
+   "options": [
+    "Amitriptilina",
+    "Venlafaxina",
+    "Mirtazapina",
+    "Bupropione",
+    "Sertralina"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Sertralina",
+   "explanation": "è un SSRI; venlafaxina è SNRI, amitriptilina triciclico, mirtazapina NaSSA.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-060",
+   "number": 60,
+   "question": "Terapia della sindrome neurolettica maligna:",
+   "options": [
+    "Aloperidolo",
+    "Fisostigmina",
+    "Naloxone",
+    "Dantrolene",
+    "Flumazenil"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Dantrolene",
+   "explanation": "Il dantrolene riduce il rilascio di Ca2+ dal reticolo sarcoplasmatico (rigidità, ipertermia).",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-061",
+   "number": 61,
+   "question": "La levodopa si associa alla carbidopa per:",
+   "options": [
+    "Aumentare il passaggio della carbidopa nella BEE",
+    "Inibire le MAO-B",
+    "Stimolare i recettori D2",
+    "Ridurre le discinesie tardive",
+    "Inibire la decarbossilazione periferica"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Inibire la decarbossilazione periferica",
+   "explanation": "La carbidopa non passa la BEE: blocca la dopa-decarbossilasi periferica e lascia più levodopa al cervello.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-062",
+   "number": 62,
+   "question": "Antiepilettico più associato a difetti del tubo neurale:",
+   "options": [
+    "Levetiracetam",
+    "Acido valproico",
+    "Lamotrigina",
+    "Gabapentin",
+    "Lacosamide"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Acido valproico",
+   "explanation": "Il valproato è l'antiepilettico più teratogeno (spina bifida); da evitare nelle donne in età fertile.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-063",
+   "number": 63,
+   "question": "Effetto avverso tipico della carbamazepina:",
+   "options": [
+    "Iperkaliemia",
+    "Ipertricosi",
+    "Ipercalcemia",
+    "Iponatriemia",
+    "Tosse secca"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Iponatriemia",
+   "explanation": "La carbamazepina dà SIADH e iponatriemia; è anche induttore enzimatico.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-064",
+   "number": 64,
+   "question": "Effetto avverso tipico della fenitoina:",
+   "options": [
+    "Iperplasia gengivale",
+    "Ototossicità",
+    "Tosse",
+    "Ipoglicemia",
+    "Urine arancioni"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Iperplasia gengivale",
+   "explanation": ", irsutismo e nistagmo sono tipici della fenitoina.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-065",
+   "number": 65,
+   "question": "Prima linea nello stato epilettico:",
+   "options": [
+    "Fenitoina",
+    "Valproato",
+    "Benzodiazepine ev",
+    "Carbamazepina per os",
+    "Propofol"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Benzodiazepine ev",
+   "explanation": "Prima linea: lorazepam o diazepam ev (midazolam im/intranasale se non c'è accesso venoso).",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-066",
+   "number": 66,
+   "question": "Effetto avverso raro ma grave della metformina:",
+   "options": [
+    "Acidosi lattica",
+    "Ipoglicemia severa",
+    "Aumento di peso",
+    "Chetoacidosi",
+    "Pancreatite"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Acidosi lattica",
+   "explanation": "Rischio di acidosi lattica soprattutto con insufficienza renale o ipossia; la metformina da sola non dà ipoglicemia.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-067",
+   "number": 67,
+   "question": "Quale è una sulfanilurea?",
+   "options": [
+    "Metformina",
+    "Dapagliflozin",
+    "Acarbosio",
+    "Glibenclamide",
+    "Sitagliptin"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Glibenclamide",
+   "explanation": "(come gliclazide e glimepiride) stimola la secrezione di insulina: rischio di ipoglicemia.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-068",
+   "number": 68,
+   "question": "La levotiroxina va assunta:",
+   "options": [
+    "Durante i pasti",
+    "La sera con il latte",
+    "A digiuno al mattino",
+    "Insieme al calcio",
+    "Insieme agli IPP"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "A digiuno al mattino",
+   "explanation": "Si assume a digiuno, 30–60 minuti prima di colazione; calcio, ferro e IPP ne riducono l'assorbimento.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-069",
+   "number": 69,
+   "question": "Il metimazolo:",
+   "options": [
+    "Aumenta la produzione di T4",
+    "Inibisce la tireoperossidasi",
+    "Blocca i recettori beta",
+    "Inibisce il rilascio di TSH",
+    "Distrugge il tessuto tiroideo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Inibisce la tireoperossidasi",
+   "explanation": "Il metimazolo inibisce la tireoperossidasi e quindi la sintesi degli ormoni tiroidei.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-070",
+   "number": 70,
+   "question": "Effetto della terapia cronica con corticosteroidi:",
+   "options": [
+    "Ipoglicemia",
+    "Ipotensione",
+    "Iperkaliemia",
+    "Aumento della massa ossea",
+    "Osteoporosi"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Osteoporosi",
+   "explanation": "I glucocorticoidi riducono la formazione ossea e aumentano il riassorbimento: osteoporosi.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-071",
+   "number": 71,
+   "question": "Analogo dell'insulina ad azione rapida:",
+   "options": [
+    "Glargine",
+    "Degludec",
+    "NPH",
+    "Lispro",
+    "Detemir"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Lispro",
+   "explanation": ", aspart e glulisina sono rapide; glargine, degludec e detemir sono basali.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-072",
+   "number": 72,
+   "question": "Effetto avverso raro dei bifosfonati:",
+   "options": [
+    "Gotta",
+    "Tosse",
+    "Osteonecrosi della mandibola",
+    "Iperkaliemia",
+    "Ginecomastia"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Osteonecrosi della mandibola",
+   "explanation": "L'osteonecrosi della mandibola è rara, favorita da dosi alte ev e interventi dentali.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-073",
+   "number": 73,
+   "question": "Agonista del recettore GLP-1:",
+   "options": [
+    "Glimepiride",
+    "Pioglitazone",
+    "Acarbosio",
+    "Sitagliptin",
+    "Semaglutide"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Semaglutide",
+   "explanation": "e liraglutide sono GLP-1 agonisti; sitagliptin è un inibitore DPP-4.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-074",
+   "number": 74,
+   "question": "Il pioglitazone è controindicato in caso di:",
+   "options": [
+    "Scompenso cardiaco",
+    "Ipertensione",
+    "Dislipidemia",
+    "Steatosi epatica",
+    "Gotta"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Scompenso cardiaco",
+   "explanation": "I glitazoni causano ritenzione idrica e possono peggiorare lo scompenso.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-075",
+   "number": 75,
+   "question": "Il sildenafil inibisce:",
+   "options": [
+    "PDE3",
+    "PDE5",
+    "PDE4",
+    "COX-2",
+    "Guanilato ciclasi"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "PDE5",
+   "explanation": "Il sildenafil inibisce la PDE5 e aumenta il cGMP; si usa anche nell'ipertensione polmonare.",
+   "tags": [
+    "Farmacologia",
+    "SNC, analgesici, endocrino"
+   ],
+   "folder": "Farmacologia/03 · SNC, analgesici, endocrino",
+   "topic": "SNC, analgesici, endocrino",
+   "topic_number": 3
+  },
+  {
+   "id": "FAR-076",
+   "number": 76,
+   "question": "I beta-lattamici inibiscono:",
+   "options": [
+    "La sintesi proteica (30S)",
+    "La DNA girasi",
+    "La sintesi dei folati",
+    "La membrana citoplasmatica",
+    "La sintesi della parete batterica"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "La sintesi della parete batterica",
+   "explanation": "I beta-lattamici legano le PBP (transpeptidasi) e bloccano la sintesi del peptidoglicano.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-077",
+   "number": 77,
+   "question": "Effetti avversi tipici degli aminoglicosidi:",
+   "options": [
+    "Allungamento del QT",
+    "Tendinopatia",
+    "Ototossicità e nefrotossicità",
+    "Sindrome dell'uomo rosso",
+    "Discolorazione dei denti"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Ototossicità e nefrotossicità",
+   "explanation": "Gli aminoglicosidi sono oto- e nefrotossici (anche blocco neuromuscolare): vanno monitorati i livelli.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-078",
+   "number": 78,
+   "question": "L'infusione rapida di vancomicina causa:",
+   "options": [
+    "Sindrome dell'uomo rosso",
+    "Fotosensibilità",
+    "Tendinopatia",
+    "Reazione disulfiram-simile",
+    "Discolorazione dei denti"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Sindrome dell'uomo rosso",
+   "explanation": "L'infusione rapida di vancomicina libera istamina: arrossamento di volto e tronco. Si previene rallentando l'infusione.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-079",
+   "number": 79,
+   "question": "Effetto avverso caratteristico dei fluorochinoloni:",
+   "options": [
+    "Discolorazione dei denti",
+    "Sindrome dell'uomo rosso",
+    "Anemia aplastica",
+    "Tendinopatia e rottura tendinea",
+    "Sindrome grigia del neonato"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Tendinopatia e rottura tendinea",
+   "explanation": "I fluorochinoloni possono causare tendinopatia, soprattutto dell'Achille, specie negli anziani e con corticosteroidi.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-080",
+   "number": 80,
+   "question": "Le tetracicline sono controindicate sotto gli 8 anni per:",
+   "options": [
+    "Ototossicità",
+    "Discolorazione dei denti",
+    "Sindrome grigia",
+    "Kernittero",
+    "Tendinopatia"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Discolorazione dei denti",
+   "explanation": "Le tetracicline chelano il calcio e si depositano in denti e ossa in crescita.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-081",
+   "number": 81,
+   "question": "Reazione disulfiram-simile con l'alcol:",
+   "options": [
+    "Metronidazolo",
+    "Amoxicillina",
+    "Azitromicina",
+    "Vancomicina",
+    "Linezolid"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Metronidazolo",
+   "explanation": "Il metronidazolo inibisce l'aldeide deidrogenasi: con l'alcol compaiono flushing, nausea e tachicardia.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-082",
+   "number": 82,
+   "question": "Quale è un macrolide?",
+   "options": [
+    "Doxiciclina",
+    "Gentamicina",
+    "Ciprofloxacina",
+    "Claritromicina",
+    "Linezolid"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Claritromicina",
+   "explanation": ", azitromicina ed eritromicina sono macrolidi (legano la subunità 50S).",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-083",
+   "number": 83,
+   "question": "L'isoniazide causa tipicamente:",
+   "options": [
+    "Ototossicità",
+    "Urine arancioni",
+    "Neurite ottica",
+    "Iperuricemia",
+    "Neuropatia periferica"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Neuropatia periferica",
+   "explanation": "L'isoniazide esaurisce la vitamina B6: si associa piridossina per prevenire la neuropatia (è anche epatotossica).",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-084",
+   "number": 84,
+   "question": "La rifampicina causa:",
+   "options": [
+    "Neurite ottica",
+    "Colorazione arancione di urine e lacrime",
+    "Iperuricemia",
+    "Ototossicità",
+    "Iperplasia gengivale"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Colorazione arancione di urine e lacrime",
+   "explanation": "La rifampicina colora di arancione urine, lacrime e sudore; è anche un potente induttore enzimatico.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-085",
+   "number": 85,
+   "question": "L'etambutolo causa:",
+   "options": [
+    "Epatite",
+    "Urine arancioni",
+    "Neurite ottica",
+    "Neuropatia periferica",
+    "Iperuricemia"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Neurite ottica",
+   "explanation": "Etambutolo = Eye: neurite ottica retrobulbare con discromatopsia rosso-verde.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-086",
+   "number": 86,
+   "question": "Meccanismo dell'aciclovir:",
+   "options": [
+    "Inibizione della neuraminidasi",
+    "Inibizione dell'integrasi",
+    "Inibizione della proteasi",
+    "Inibizione della DNA polimerasi virale",
+    "Blocco del canale M2"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Inibizione della DNA polimerasi virale",
+   "explanation": "L'aciclovir, fosforilato dalla timidina chinasi virale, inibisce la DNA polimerasi di HSV e VZV.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-087",
+   "number": 87,
+   "question": "L'oseltamivir inibisce:",
+   "options": [
+    "La DNA polimerasi",
+    "La neuraminidasi",
+    "La trascrittasi inversa",
+    "La proteasi",
+    "La fusione virale"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "La neuraminidasi",
+   "explanation": "Oseltamivir e zanamivir bloccano la neuraminidasi e impediscono il rilascio dei virioni influenzali.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-088",
+   "number": 88,
+   "question": "Il fluconazolo inibisce:",
+   "options": [
+    "La sintesi del glucano",
+    "Il legame all'ergosterolo",
+    "La 14-alfa-demetilasi",
+    "I microtubuli",
+    "La sintesi della chitina"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "La 14-alfa-demetilasi",
+   "explanation": "Gli azoli inibiscono la 14-alfa-demetilasi (CYP) e bloccano la sintesi dell'ergosterolo.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-089",
+   "number": 89,
+   "question": "Principale effetto avverso dell'amfotericina B:",
+   "options": [
+    "Epatotossicità",
+    "Ginecomastia",
+    "Tendinopatia",
+    "Fotosensibilità",
+    "Nefrotossicità"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Nefrotossicità",
+   "explanation": "L'amfotericina B è nefrotossica (con ipokaliemia e ipomagnesiemia); le formulazioni liposomiali lo sono meno.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-090",
+   "number": 90,
+   "question": "Il metotrexato inibisce:",
+   "options": [
+    "La diidrofolato reduttasi",
+    "La timidilato sintasi",
+    "La topoisomerasi II",
+    "I microtubuli",
+    "La ribonucleotide reduttasi"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "La diidrofolato reduttasi",
+   "explanation": "Il metotrexato inibisce la diidrofolato reduttasi e blocca la sintesi di purine e timidina.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-091",
+   "number": 91,
+   "question": "Antidoto della tossicità da metotrexato:",
+   "options": [
+    "Vitamina B12",
+    "Piridossina",
+    "Acido folinico",
+    "Mesna",
+    "Dexrazoxano"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Acido folinico",
+   "explanation": "L'acido folinico (leucovorin) aggira il blocco della DHFR: è la terapia di salvataggio.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-092",
+   "number": 92,
+   "question": "Tossicità tipica della doxorubicina:",
+   "options": [
+    "Fibrosi polmonare",
+    "Cistite emorragica",
+    "Neuropatia periferica",
+    "Ototossicità",
+    "Cardiotossicità"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Cardiotossicità",
+   "explanation": "La cardiotossicità delle antracicline è dose-cumulativa; il dexrazoxano protegge il cuore.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-093",
+   "number": 93,
+   "question": "La cistite emorragica da ciclofosfamide si previene con:",
+   "options": [
+    "Leucovorin",
+    "Mesna",
+    "Dexrazoxano",
+    "Amifostina",
+    "Allopurinolo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Mesna",
+   "explanation": "Il mesna lega l'acroleina, metabolita tossico per la vescica.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-094",
+   "number": 94,
+   "question": "Tossicità tipica della bleomicina:",
+   "options": [
+    "Fibrosi polmonare",
+    "Cardiotossicità",
+    "Cistite emorragica",
+    "Nefrotossicità",
+    "Neuropatia"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Fibrosi polmonare",
+   "explanation": "Bleomicina = polmone: fibrosi polmonare dose-dipendente.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-095",
+   "number": 95,
+   "question": "Tossicità dose-limitante della vincristina:",
+   "options": [
+    "Mielosoppressione",
+    "Cardiotossicità",
+    "Cistite emorragica",
+    "Neuropatia periferica",
+    "Fibrosi polmonare"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Neuropatia periferica",
+   "explanation": "La vincristina dà neuropatia periferica e poca mielosoppressione; la vinblastina è il contrario.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-096",
+   "number": 96,
+   "question": "Tossicità tipica del cisplatino:",
+   "options": [
+    "Cardiotossicità",
+    "Nefro- e ototossicità",
+    "Cistite emorragica",
+    "Fibrosi polmonare",
+    "Colite pseudomembranosa"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Nefro- e ototossicità",
+   "explanation": "Il cisplatino è nefrotossico e ototossico; si previene con idratazione abbondante.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-097",
+   "number": 97,
+   "question": "L'imatinib inibisce:",
+   "options": [
+    "BCR-ABL",
+    "HER2",
+    "EGFR",
+    "CD20",
+    "VEGF"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "BCR-ABL",
+   "explanation": "L'imatinib è un inibitore tirosin-chinasico di BCR-ABL (LMC), attivo anche su c-KIT (GIST).",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-098",
+   "number": 98,
+   "question": "Bersaglio del trastuzumab:",
+   "options": [
+    "CD20",
+    "EGFR",
+    "VEGF",
+    "HER2",
+    "PD-1"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "HER2",
+   "explanation": "Il trastuzumab è un anti-HER2 (carcinoma mammario HER2+); attenzione alla cardiotossicità.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-099",
+   "number": 99,
+   "question": "Antidoto nell'intossicazione da metanolo o glicole etilenico:",
+   "options": [
+    "Naloxone",
+    "Atropina",
+    "Fomepizolo",
+    "Deferoxamina",
+    "Flumazenil"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Fomepizolo",
+   "explanation": "Il fomepizolo inibisce l'alcol deidrogenasi e blocca la formazione dei metaboliti tossici.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  },
+  {
+   "id": "FAR-100",
+   "number": 100,
+   "question": "Antidoto nell'intossicazione da ferro:",
+   "options": [
+    "Dimercaprolo",
+    "EDTA",
+    "Idrossocobalamina",
+    "Blu di metilene",
+    "Deferoxamina"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Deferoxamina",
+   "explanation": "La deferoxamina chela il ferro; il blu di metilene si usa nella metaemoglobinemia, l'idrossocobalamina nel cianuro.",
+   "tags": [
+    "Farmacologia",
+    "Antimicrobici, oncologici, antidoti"
+   ],
+   "folder": "Farmacologia/04 · Antimicrobici, oncologici, antidoti",
+   "topic": "Antimicrobici, oncologici, antidoti",
+   "topic_number": 4
+  }
+ ]
+}
