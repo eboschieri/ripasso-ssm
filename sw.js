@@ -26,6 +26,7 @@ async function risorsa(e){
 self.addEventListener('fetch',e=>{
   const req=e.request;if(req.method!=='GET')return;
   const u=new URL(req.url),mine=u.origin===self.location.origin;
+  if(u.hostname==='api.github.com')return; // elenco dei file su GitHub: sempre fresco, mai dalla copia salvata
   if(mine&&u.pathname.includes('/contenuti/'))return e.respondWith(contenuto(req));
   if(req.mode==='navigate'||(mine&&/\/(index\.html)?$/.test(u.pathname)))return e.respondWith(pagina(e));
   e.respondWith(risorsa(e));

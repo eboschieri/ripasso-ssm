@@ -267,7 +267,8 @@ function selLabel(){const sel=selIds();const tg=S.settings.tags;let out=[];
   return {where:out.length>3?out.slice(0,3).join(', ')+' e altri '+(out.length-3):out.join(', ')||'Nessun mazzo',tags:tg.length?(tg.length>3?tg.slice(0,3).join(', ')+'…':tg.join(', ')):''}}
 const normSet=d=>({...d,newPerDay:Number.isFinite(+d.newPerDay)?+d.newPerDay:20,shuffle:d.shuffle!==false,sel:Array.isArray(d.sel)?d.sel:[],tags:Array.isArray(d.tags)?d.tags:[],which:d.which||'all',mix:d.mix!==false,days:d.days&&typeof d.days==='object'?{...d.days}:{},intro:d.intro&&typeof d.intro==='object'?{...d.intro}:{}});
 let BE=null,active=0;const waiters=[],chains=new Map();
-const acq=()=>active<4?(active++,Promise.resolve()):new Promise(r=>waiters.push(r));
+/* con IndexedDB le scritture vengono raggruppate in un'unica transazione: nessun limite di concorrenza */
+const acq=()=>(S.mode==='idb'||active<4)?(active++,Promise.resolve()):new Promise(r=>waiters.push(r));
 const rel=()=>{const w=waiters.shift();if(w)w();else active--};
 function write(id,obj){
   if(obj){obj._id=id;S.docs.set(id,obj);if(id==='settings')S.settings=normSet(obj)}else S.docs.delete(id);
@@ -1167,7 +1168,7 @@ async function ghTree(){
 const QX=/\.(json|csv|tsv|md|txt|docx)$/i,MX=/\.(md|markdown|txt|pdf|png|jpe?g|webp|gif|svg|html?)$/i,SKIPD=/^(img|immagini|risorse|_.*)$/i;
 const pretty=n=>n.replace(/\.[^.]+$/,'').replace(/_+/g,' ').replace(/\s+/g,' ').trim();
 function fromTree(files,cat){
-  const over=new Map([...((cat&&cat.quiz)||[]),...((cat&&cat.materiale)||[])].filter(x=>x&&x.file).map(x=>[curl(x.file),x]));
+  const over=new Map([...((cat&&cat.quiz)||[]),...((cat&&cat.materiale)||[])].filter(x=>x&&x.file).map(x=>['contenuti/'+String(x.file).replace(/^\.?\//,'').replace(/^contenuti\//,''),x]));
   const quiz=[],materiale=[];
   for(const f of files){const parts=f.p.split('/'),name=parts[parts.length-1],dirs=parts.slice(2,-1),rel=f.p.slice(10),o=over.get(f.p)||{};
     if(/^[._]/.test(name)||/^come-aggiungere/i.test(name)||dirs.some(d=>SKIPD.test(d)))continue;
@@ -1219,6 +1220,7 @@ async function installPack(pk){
   const {raws:arr,norm,title}=await packItems(pk);
   const old=S.docs.get('pack:'+pk.id)||{},skip=new Set(old.skip||[]);
   const have=new Map(cards().filter(c=>c.pk===pk.id).map(c=>[c.pid,c]));
+  const liveP=new Set(catQuiz().map(p=>p.id));
   const root=fparts(pk.cartella),dk=new Map(),seen=new Set();let add=0,upd=0,k=0;
   const ptitle=title||pk.titolo||pk.id;
   for(const raw of arr){k++;const c=norm?raw:normObj(raw);if(!c||!c.q||c.o.length<2)continue;
@@ -1230,9 +1232,13 @@ async function installPack(pk){
     if(!did){did='dp-'+pk.id+'-'+key;dk.set(key,did);
       if(!S.docs.has(did))write(did,{kind:'deck',name:f[f.length-1],folder:f.slice(0,-1).join('/'),created:Date.now()+dk.size,pk:pk.id,pkey:key})}
     const body={deck:did,n:c.n||k,q:c.q,o:c.o,a:c.a,x:c.x||'',m:c.m||'',t:c.t||'',pk:pk.id,pid};
-    const o=have.get(pid);
-    if(o){if(['deck','n','q','a','x','m','t'].some(z=>o[z]!==body[z])||JSON.stringify(o.o)!==JSON.stringify(body.o)){write(o._id,{...o,...body});upd++}}
-    else{write('kp-'+pk.id+'-'+pid,{kind:'card',...body,cm:[],s:newS()});add++}
+    let o=have.get(pid);
+    /* file rinominato o spostato: le domande con id proprio tengono i loro progressi */
+    const own=raw.id!=null||raw.codice!=null,kid=own?'kq-'+pid:'kp-'+pk.id+'-'+pid;
+    if(!o&&own){const prev=S.docs.get(kid);if(prev&&prev.kind==='card'&&(prev.pk===pk.id||!liveP.has(prev.pk)))o=prev}
+    if(o&&o.pk!==pk.id){write(o._id,{...o,...body});upd++}
+    else if(o){if(['deck','n','q','a','x','m','t'].some(z=>o[z]!==body[z])||JSON.stringify(o.o)!==JSON.stringify(body.o)){write(o._id,{...o,...body});upd++}}
+    else{const id=S.docs.has(kid)?'kp-'+pk.id+'-'+pid:kid;write(id,{kind:'card',...body,cm:[],s:newS()});add++}
   }
   for(const [pid,c] of have)if(!seen.has(pid))write(c._id,null);
   write('pack:'+pk.id,{kind:'pack',id:pk.id,title:ptitle,v:String(pk.versione??''),file:pk.file,n:seen.size,skip:[...skip],at:Date.now()});

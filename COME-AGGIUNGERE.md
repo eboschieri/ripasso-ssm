@@ -41,7 +41,11 @@ contenuti/
   le domande sono riconosciute dal loro `id` (es. `GIN-001`), quindi progressi, streak e commenti restano.
 - **Aggiungere domande** a un file: aggiungile con id nuovi. Non cambiare gli id di quelle già pubblicate.
 - **Togliere un file**: cancellalo da GitHub e sparisce anche dall'app (con i progressi di quelle domande).
-- **Non rinominare o spostare** un file di quiz già pubblicato: per l'app diventerebbe un file nuovo e i progressi ripartirebbero da zero.
+- **Rinominare o spostare un file**:
+  - materiale: sempre senza problemi;
+  - quiz in JSON con l'`id` su ogni domanda (come `SSM_Ginecologia_400_v2.json`): senza problemi, i progressi restano;
+  - quiz in CSV, Word, Markdown o testo (domande senza `id`): per l'app diventa un file nuovo e i progressi su quelle domande ripartono da zero. Meglio sceglierne bene il nome prima di pubblicarlo.
+- Gli `id` delle domande devono essere diversi tra un file e l'altro (es. `GIN-001`, `REU-001`…).
 - Evita i caratteri `#` e `?` nei nomi dei file.
 
 Dopo il caricamento GitHub impiega 1-2 minuti a pubblicare: l'app aspetta che il file nuovo sia online e riprova da sola.
