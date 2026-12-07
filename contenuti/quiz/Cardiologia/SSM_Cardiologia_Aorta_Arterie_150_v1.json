@@ -1,0 +1,3950 @@
+{
+ "format": "ripasso-ssm-quiz",
+ "version": 2,
+ "title": "Cardiologia – Aorta e arterie (150)",
+ "subject": "Cardiologia",
+ "topics": [
+  {
+   "number": 1,
+   "name": "Aneurisma dell'aorta addominale",
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale"
+  },
+  {
+   "number": 2,
+   "name": "Aorta toracica e aortopatie ereditarie",
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie"
+  },
+  {
+   "number": 3,
+   "name": "Sindromi aortiche acute e trauma aortico",
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico"
+  },
+  {
+   "number": 4,
+   "name": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi"
+  },
+  {
+   "number": 5,
+   "name": "Arteriopatia periferica degli arti inferiori",
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori"
+  },
+  {
+   "number": 6,
+   "name": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici"
+  },
+  {
+   "number": 7,
+   "name": "Carotidi e vasi epiaortici",
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici"
+  },
+  {
+   "number": 8,
+   "name": "Distretto mesenterico e renale",
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale"
+  }
+ ],
+ "questions": [
+  {
+   "id": "CAR-AOR-001",
+   "number": 1,
+   "question": "Secondo la definizione più utilizzata nelle linee guida, si parla di aneurisma dell'aorta addominale (AAA) quando il diametro massimo dell'aorta addominale è:",
+   "options": [
+    "≥ 40 mm in entrambi i sessi",
+    "≥ 1,2 volte il diametro dell'aorta sovrarenale",
+    "≥ 35 mm",
+    "≥ 25 mm, misurato in senso trasversale",
+    "≥ 30 mm"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "≥ 30 mm",
+   "explanation": "La soglia convenzionale è 30 mm (in alternativa: dilatazione ≥ 1,5 volte il diametro atteso). 25–29 mm si definisce \"ectasia\" e, per alcuni, merita un controllo a distanza; 1,2 volte non è un criterio di aneurisma. Ricorda che la soglia di trattamento è ben diversa dalla soglia di definizione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-002",
+   "number": 2,
+   "question": "Quale strategia di screening dell'AAA è raccomandata dalle linee guida europee nella popolazione generale?",
+   "options": [
+    "Ecografia annuale in tutti gli ipertesi sopra i 60 anni, indipendentemente dal sesso",
+    "D-dimero seguito da ecografia solo se > 500 ng/mL negli over 65",
+    "Palpazione addominale annuale come unico test negli over 70",
+    "TC senza mezzo di contrasto ogni 5 anni negli uomini fumatori sopra i 55 anni",
+    "Ecografia addominale una tantum negli uomini a partire dai 65 anni, da ripetere se c'è ectasia"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Ecografia addominale una tantum negli uomini a partire dai 65 anni, da ripetere se c'è ectasia",
+   "explanation": "Lo screening ecografico (singolo) negli uomini ≥ 65 anni riduce la mortalità da AAA (trial MASS e altri). Nelle donne lo screening di massa non è raccomandato, ma può essere considerato in fumatrici/ex fumatrici ≥ 65 anni. La palpazione ha sensibilità bassa, il D-dimero non ha ruolo nello screening e la TC espone a radiazioni senza vantaggi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-003",
+   "number": 3,
+   "question": "Uomo di 69 anni, ex fumatore, con riscontro ecografico occasionale di AAA infrarenale di 43 mm, asintomatico. Qual è la gestione più appropriata?",
+   "options": [
+    "Nessun controllo, se la pressione è ben controllata",
+    "Angio-TC ogni 3 mesi fino a stabilizzazione",
+    "Controllo ecografico a 12 mesi e controllo dei fattori di rischio",
+    "Riparazione elettiva endovascolare perché il diametro supera i 40 mm",
+    "Controllo ecografico a 3 anni, come per gli aneurismi più piccoli"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Controllo ecografico a 12 mesi e controllo dei fattori di rischio",
+   "explanation": "Intervalli indicativi di sorveglianza: 30–39 mm ogni 3 anni, 40–49 mm ogni anno, ≥ 50 mm (uomo) ogni 3–6 mesi. 43 mm è sotto soglia (55 mm nell'uomo), quindi niente intervento ma sorveglianza annuale, stop al fumo, statina e controllo pressorio.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-004",
+   "number": 4,
+   "question": "Donna di 74 anni, fumatrice, con AAA infrarenale di 52 mm all'angio-TC, asintomatica, rischio chirurgico accettabile e anatomia idonea all'EVAR. Cosa è più corretto?",
+   "options": [
+    "Intervento solo se compaiono sintomi, perché le donne hanno mortalità operatoria più alta",
+    "Valutare la riparazione elettiva, perché nella donna la soglia di trattamento è più bassa",
+    "Sorveglianza annuale: nella donna l'aneurisma cresce più lentamente e il rischio di rottura è più basso",
+    "Ripetere l'angio-TC a 3 mesi e intervenire solo se la crescita supera 5 mm",
+    "Sorveglianza ecografica ogni 6 mesi fino al raggiungimento di 55 mm, soglia valida per entrambi i sessi"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Valutare la riparazione elettiva, perché nella donna la soglia di trattamento è più bassa",
+   "explanation": "Nelle donne il rischio di rottura a parità di diametro è circa 3–4 volte maggiore: le linee guida europee considerano la riparazione da ≥ 50 mm (vs ≥ 55 mm nell'uomo). È vero che la mortalità operatoria nelle donne è più alta, ma non giustifica attendere i sintomi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-005",
+   "number": 5,
+   "question": "Uomo di 71 anni con AAA di 41 mm. Al controllo dopo 12 mesi il diametro è di 52 mm (stessa metodica, stesso operatore). Asintomatico. Qual è l'indicazione?",
+   "options": [
+    "Sorveglianza ogni 6 mesi: il diametro è ancora sotto i 55 mm",
+    "Statina ad alta intensità e doxiciclina per rallentare la crescita, poi rivalutare",
+    "Riparazione elettiva",
+    "Riparazione solo se il paziente diventa sintomatico",
+    "Ripetere l'ecografia a 3 mesi perché la crescita è probabilmente un errore di misura"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Riparazione elettiva",
+   "explanation": "Una crescita ≥ 10 mm/anno è di per sé un'indicazione alla riparazione, indipendentemente dal diametro assoluto. Se si sospetta errore di misura si conferma con angio-TC, ma non si rimanda di mesi. La doxiciclina non ha dimostrato di rallentare la crescita (trial N-TA3CT).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-006",
+   "number": 6,
+   "question": "Uomo di 66 anni con AAA noto di 48 mm, si presenta con dolore lombare e addominale insorto da 6 ore, PA 145/85, FC 82. Angio-TC: nessun segno di rottura, nessun ematoma retroperitoneale. Altre cause di dolore escluse. Qual è la gestione corretta?",
+   "options": [
+    "Terapia con beta-bloccante e.v. come nella dissezione, senza intervento",
+    "Sorveglianza con angio-TC a 1 mese e intervento se il diametro supera 50 mm",
+    "Analgesia e dimissione, con controllo ecografico a 6 mesi visto il diametro < 55 mm",
+    "Chirurgia in emergenza immediata, senza tempo per pianificare l'EVAR",
+    "Riparazione urgente durante il ricovero, senza attendere che il diametro arrivi alla soglia"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Riparazione urgente durante il ricovero, senza attendere che il diametro arrivi alla soglia",
+   "explanation": "Un AAA sintomatico non rotto va riparato in urgenza (di solito entro 24-48 h, in ricovero), indipendentemente dal diametro: il dolore attribuibile all'aneurisma indica instabilità della parete. Essendo stabile, c'è il tempo per pianificare la procedura migliore (spesso EVAR), non serve correre in sala come in una rottura.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-007",
+   "number": 7,
+   "question": "Nel paziente con sospetta rottura di AAA in attesa della sala operatoria, quale strategia di rianimazione è raccomandata?",
+   "options": [
+    "Ipotensione permissiva, con paziente cosciente e PAS intorno a 70–90 mmHg",
+    "Infusione rapida di cristalloidi per ottenere una PAS > 120 mmHg prima dell'induzione",
+    "Nitroprussiato per ridurre la PAS < 100 mmHg, come nella dissezione aortica",
+    "Intubazione precoce in pronto soccorso per proteggere le vie aeree prima della TC",
+    "Noradrenalina ad alte dosi per mantenere una PAM > 90 mmHg"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ipotensione permissiva, con paziente cosciente e PAS intorno a 70–90 mmHg",
+   "explanation": "L'ipotensione permissiva (riempimento minimo, mantenere lo stato di coscienza; PAS indicativa 70–90 mmHg) riduce il sanguinamento e la diluizione dei fattori della coagulazione. L'induzione dell'anestesia fa perdere il tono simpatico e il tamponamento retroperitoneale: si intuba in sala, con campo preparato.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-008",
+   "number": 8,
+   "question": "Quale dei seguenti fattori si associa a un rischio MINORE di sviluppare un AAA e a una crescita più lenta?",
+   "options": [
+    "Sesso maschile",
+    "Diabete mellito",
+    "Ipertensione arteriosa",
+    "Familiarità di primo grado per AAA",
+    "BPCO"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Diabete mellito",
+   "explanation": "Il diabete ha un'associazione inversa e ben replicata con lo sviluppo e la crescita dell'AAA (meccanismi ipotizzati: glicazione della matrice, ispessimento della parete). Il fumo è il fattore di rischio più forte; familiarità, sesso maschile, età e ipertensione aumentano il rischio.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-009",
+   "number": 9,
+   "question": "Quale intervento si associa in modo più consistente a una minore velocità di crescita di un piccolo AAA?",
+   "options": [
+    "Statina ad alta intensità, che riduce anche il diametro",
+    "Propranololo",
+    "Cessazione del fumo",
+    "Doxiciclina 100 mg/die",
+    "Perindopril"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Cessazione del fumo",
+   "explanation": "Nessun farmaco ha dimostrato di rallentare la crescita (doxiciclina, beta-bloccanti, ACE-inibitori: trial negativi). Il fumo attivo accelera la crescita (circa +20–25%) e aumenta il rischio di rottura. Le statine restano indicate per ridurre il rischio cardiovascolare, non per ridurre il diametro.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-010",
+   "number": 10,
+   "question": "Uomo di 70 anni con AAA di 46 mm in sorveglianza presenta pielonefrite non complicata. Quale antibiotico conviene evitare?",
+   "options": [
+    "Piperacillina/tazobactam",
+    "Ciprofloxacina",
+    "Amoxicillina/clavulanato",
+    "Ceftriaxone",
+    "Ertapenem"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Ciprofloxacina",
+   "explanation": "Le autorità regolatorie (EMA, FDA) segnalano un aumento del rischio di aneurisma e dissezione aortica con i fluorochinoloni (danno al collagene): vanno evitati, se ci sono alternative, in chi ha aneurismi noti, aortopatie genetiche o altri fattori di rischio.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-011",
+   "number": 11,
+   "question": "Angio-TC pre-operatoria di AAA di 61 mm. Quale reperto rende l'aneurisma NON idoneo a un'EVAR standard (entro le istruzioni d'uso)?",
+   "options": [
+    "Colletto infrarenale lungo 6 mm",
+    "Trombo murale nel sacco di 15 mm di spessore",
+    "Diametro del colletto infrarenale di 24 mm",
+    "Angolazione del colletto di 40°",
+    "Arterie iliache comuni di 9 mm di diametro"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Colletto infrarenale lungo 6 mm",
+   "explanation": "Criteri indicativi per l'EVAR standard: colletto lungo almeno 10–15 mm, diametro ≤ 32 mm circa, angolazione < 60°, accessi iliaco-femorali ≥ 6–7 mm. Un colletto di 6 mm richiede un'endoprotesi fenestrata/branched o la chirurgia aperta. Il trombo nel sacco non conta: conta il trombo/calcio circonferenziale nel colletto.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-012",
+   "number": 12,
+   "question": "Riguardo ai trial randomizzati di confronto tra EVAR e chirurgia aperta in elezione (EVAR-1, DREAM, OVER), quale affermazione è corretta?",
+   "options": [
+    "L'esclusione del sacco elimina il rischio di rottura tardiva dopo EVAR",
+    "L'EVAR precoce è indicato anche per AAA di 40–50 mm, come dimostrato dai trial PIVOTAL e CAESAR",
+    "La mortalità perioperatoria è sovrapponibile, ma l'EVAR comporta meno reinterventi a 10 anni",
+    "L'EVAR riduce la mortalità a lungo termine di circa il 50% e non richiede follow-up per immagini",
+    "Meno mortalità a 30 giorni, vantaggio che si perde in pochi anni"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Meno mortalità a 30 giorni, vantaggio che si perde in pochi anni",
+   "explanation": "L'EVAR ha mortalità a 30 giorni minore (circa 1–2% vs 4–5%), ma il vantaggio si perde in pochi anni; più reinterventi e rischio di rottura tardiva → follow-up per immagini a vita. PIVOTAL e CAESAR non hanno dimostrato benefici dell'EVAR precoce sui piccoli aneurismi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-013",
+   "number": 13,
+   "question": "Angio-TC 1 mese dopo EVAR: in fase arteriosa nessun contrasto nel sacco; in fase tardiva compare contrasto nella parte anteriore-sinistra del sacco, in corrispondenza dell'origine della mesenterica inferiore. Tenuta prossimale e distale regolare, sacco stabile. Diagnosi e gestione?",
+   "options": [
+    "Endoleak di tipo IV: conversione chirurgica",
+    "Endoleak di tipo III: relining dell'endoprotesi",
+    "Endoleak di tipo II da flusso retrogrado: sorveglianza",
+    "Endotensione (tipo V): reintervento immediato",
+    "Endoleak di tipo Ia: estensione prossimale urgente"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Endoleak di tipo II da flusso retrogrado: sorveglianza",
+   "explanation": "Il tipo II (flusso retrogrado da mesenterica inferiore o lombari) è il più frequente e si vede spesso solo in fase tardiva. Se il sacco è stabile si sorveglia; molti si chiudono spontaneamente. I tipi I e III (alta pressione, comunicazione diretta con la circolazione) vanno invece corretti.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-014",
+   "number": 14,
+   "question": "Paziente con endoleak di tipo II noto dopo EVAR. Al controllo a 12 mesi il diametro del sacco è aumentato di 12 mm rispetto al post-operatorio; nessun endoleak di tipo I o III. Cosa è indicato?",
+   "options": [
+    "Conversione a chirurgia aperta in tutti i casi",
+    "Embolizzazione dei vasi afferenti, per via trans-arteriosa o translombare",
+    "Estensione prossimale con cuff aortico",
+    "Proseguire la sorveglianza annuale: il tipo II è benigno",
+    "Anticoagulazione per favorire la trombosi del sacco"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Embolizzazione dei vasi afferenti, per via trans-arteriosa o translombare",
+   "explanation": "Il tipo II va trattato quando il sacco cresce in modo significativo (≥ 10 mm rispetto al riferimento post-procedurale). Il trattamento di prima linea è endovascolare: embolizzazione del nidus e dei vasi afferenti. L'anticoagulazione, semmai, mantiene pervio l'endoleak; il cuff prossimale serve per i tipi Ia.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-015",
+   "number": 15,
+   "question": "Angio-TC 30 giorni dopo EVAR: getto di contrasto che entra nel sacco dal margine prossimale dell'endoprotesi già in fase arteriosa precoce, con sacco aumentato rispetto al pre-operatorio. Quale gestione è corretta?",
+   "options": [
+    "Terapia medica con beta-bloccante e statina",
+    "Sorveglianza con eco-color Doppler a 6 mesi",
+    "Ripetere l'angio-TC a 12 mesi",
+    "Embolizzazione della mesenterica inferiore",
+    "Correzione a breve: endoleak di tipo Ia"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Correzione a breve: endoleak di tipo Ia",
+   "explanation": "Il contrasto dal margine di tenuta prossimale in fase arteriosa precoce indica un endoleak di tipo Ia: il sacco resta pressurizzato a pressione sistemica e il rischio di rottura persiste. Va corretto senza attendere (cuff prossimale, endoancore, palmaz stent, estensione fenestrata o conversione).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-016",
+   "number": 16,
+   "question": "Quale programma di follow-up per immagini è più corretto dopo EVAR non complicato?",
+   "options": [
+    "Solo controllo del D-dimero ogni 6 mesi",
+    "Nessun follow-up se l'angio-TC di dimissione è negativa",
+    "Angio-TC a 30 giorni, poi eco/CEUS se nessun endoleak",
+    "Arteriografia a 1 anno, poi controllo clinico annuale",
+    "Angio-TC ogni 3 mesi per il primo anno e poi ogni 6 mesi per tutta la vita"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Angio-TC a 30 giorni, poi eco/CEUS se nessun endoleak",
+   "explanation": "La prima angio-TC a circa 30 giorni stratifica il rischio: se non ci sono endoleak e la tenuta è buona, si prosegue con eco/CEUS periodica (riservando la TC ai casi dubbi o alla crescita del sacco). Il follow-up resta a vita. TC seriate frequenti aumentano dose radiante e rischio renale senza vantaggi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-017",
+   "number": 17,
+   "question": "Uomo di 72 anni operato in chirurgia aperta per AAA rotto. In seconda giornata: diarrea ematica, lattati in aumento da 1,8 a 4,2 mmol/L, febbricola, addome dolente in fossa iliaca sinistra. Quale esame è prioritario?",
+   "options": [
+    "Angio-TC per escludere un endoleak",
+    "Rettosigmoidoscopia al letto",
+    "Coprocoltura e ricerca della tossina del Clostridioides difficile, attendendo il risultato",
+    "Clisma opaco",
+    "Colonscopia programmata a 6 settimane"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Rettosigmoidoscopia al letto",
+   "explanation": "L'ischemia del colon sinistro (legatura della mesenterica inferiore, ipoperfusione, perdita di circolo ipogastrico) è una complicanza tipica, molto più frequente dopo AAA rotto. La diagnosi è endoscopica, al letto e subito: se l'ischemia è transmurale serve resezione (Hartmann). Il clisma opaco è controindicato.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-018",
+   "number": 18,
+   "question": "Paziente in terapia intensiva dopo riparazione di AAA rotto: oliguria (0,2 mL/kg/h), pressioni di ventilazione in aumento, addome teso. Pressione vescicale 26 mmHg. Interpretazione e gestione?",
+   "options": [
+    "Valore normale nel post-operatorio: diuretico e riempimento",
+    "Endoleak di tipo I: angio-TC e cuff",
+    "Ipertensione addominale lieve: sola sedazione profonda",
+    "Insufficienza renale da contrasto: dialisi",
+    "Sindrome compartimentale: decompressione"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Sindrome compartimentale: decompressione",
+   "explanation": "Pressione intra-addominale > 20 mmHg con nuova disfunzione d'organo (renale, respiratoria, emodinamica) = sindrome compartimentale addominale. Dopo AAA rotto (emorragia, ematoma retroperitoneale, edema intestinale da trasfusioni) è frequente: la terapia è la decompressione chirurgica, con addome lasciato aperto.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-019",
+   "number": 19,
+   "question": "Uomo di 68 anni, bypass aorto-bisiliaco in protesi 6 anni fa. Ricoverato per un episodio di ematemesi modesta, autolimitata; ora stabile, Hb 10,8 g/dL. EGDS: nessuna lesione sanguinante fino alla seconda porzione duodenale. Angio-TC: bolle di gas periprotesiche e perdita del piano adiposo tra protesi e terza porzione del duodeno. Cosa è più corretto?",
+   "options": [
+    "Il gas periprotesico è normale a 6 anni dall'intervento",
+    "Videocapsula endoscopica per sanguinamento di origine oscura",
+    "Fistola aorto-enterica: intervento urgente",
+    "Dimissione con IPP: l'EGDS è negativa",
+    "Ripetere l'EGDS tra 2 mesi per valutare un'ulcera duodenale"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Fistola aorto-enterica: intervento urgente",
+   "explanation": "L'ematemesi \"sentinella\" autolimitata in un portatore di protesi aortica è una fistola aorto-enterica fino a prova contraria (tipicamente III-IV porzione duodenale, spesso non raggiunta all'EGDS). Gas periprotesico oltre 2-3 mesi dall'intervento e perdita del piano adiposo sono segni di infezione/fistola. Il sanguinamento massivo può seguire in ore-giorni.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-020",
+   "number": 20,
+   "question": "Uomo di 63 anni, lombalgia da settimane, VES 78 mm/h, PCR elevata. Angio-TC: AAA di 54 mm circondato da un manicotto di tessuto molle spesso che prende contrasto, sulla parete anteriore e laterale ma non su quella posteriore; idronefrosi destra. Diagnosi più probabile?",
+   "options": [
+    "Linfoma retroperitoneale",
+    "Aneurisma micotico da Salmonella",
+    "AAA infiammatorio",
+    "Ematoma intramurale dell'aorta addominale",
+    "Rottura contenuta con ematoma organizzato"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "AAA infiammatorio",
+   "explanation": "Il \"mantle sign\" (cuffia periaortica che risparmia la parete posteriore), l'interessamento ureterale con idronefrosi e gli indici di flogosi elevati sono tipici dell'AAA infiammatorio (spettro della periaortite cronica, talvolta IgG4-correlata). Il dolore è frequente anche senza rottura. Spesso si preferisce l'EVAR; i glucocorticoidi riducono la flogosi periaortica.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-021",
+   "number": 21,
+   "question": "Uomo di 58 anni, febbre da 2 settimane, emocolture positive per Salmonella enteritidis. Angio-TC: aneurisma sacciforme eccentrico dell'aorta paraviscerale, con piccole bolle gassose periaortiche; cresciuto di 8 mm in 10 giorni. Qual è la gestione più appropriata?",
+   "options": [
+    "Antibiotici per 2 settimane fino a sterilizzazione delle emocolture, poi chirurgia elettiva",
+    "Solo drenaggio percutaneo della raccolta periaortica",
+    "Antibiotici e.v. per 6 settimane, poi rivalutare l'aneurisma con angio-TC",
+    "Sorveglianza ecografica mensile: gli aneurismi sacciformi crescono poco",
+    "Antibiotici e.v. e riparazione urgente, senza aspettare la sterilizzazione"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Antibiotici e.v. e riparazione urgente, senza aspettare la sterilizzazione",
+   "explanation": "L'aneurisma micotico (sacciforme, sedi atipiche, gas/fluido periaortico, crescita rapida; Salmonella e S. aureus) ha alto rischio di rottura: antibiotici subito e riparazione urgente (debridement e ricostruzione in situ con materiali resistenti alle infezioni o bypass extra-anatomico; l'EVAR come ponte in casi selezionati), seguiti da antibioticoterapia prolungata.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-022",
+   "number": 22,
+   "question": "In un uomo con AAA, quale esame aggiuntivo è raccomandato?",
+   "options": [
+    "Ecocardiogramma per cercare una valvola bicuspide",
+    "Angio-TC coronarica di routine",
+    "Test genetico per FBN1",
+    "Ecografia femoro-poplitea bilaterale",
+    "Angio-RM cerebrale per aneurismi intracranici"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Ecografia femoro-poplitea bilaterale",
+   "explanation": "Circa il 10–15% degli uomini con AAA ha aneurismi femorali o poplitei (e circa il 30–50% dei portatori di aneurisma popliteo ha un AAA): le linee guida raccomandano la ricerca ecografica. Il test FBN1 non è indicato negli AAA degenerativi tipici.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-023",
+   "number": 23,
+   "question": "Uomo di 70 anni con AAA di 60 mm candidato a chirurgia aperta. Angina stabile da sforzi intensi (CCS I); scintigrafia con ischemia inferiore lieve. Cosa è corretto?",
+   "options": [
+    "Ottimizzare la terapia medica e procedere con la riparazione dell'AAA",
+    "Sostituire l'aspirina con un anticoagulante orale nel perioperatorio",
+    "Coronarografia e rivascolarizzazione di tutte le stenosi prima dell'AAA, come da trial CARP",
+    "Rinviare la chirurgia dell'AAA di almeno 12 mesi dopo l'angioplastica coronarica",
+    "Controindicazione assoluta alla chirurgia aperta: unica opzione la sorveglianza"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ottimizzare la terapia medica e procedere con la riparazione dell'AAA",
+   "explanation": "Il trial CARP (chirurgia vascolare maggiore, compresi AAA) non ha mostrato benefici della rivascolarizzazione coronarica profilattica in pazienti con coronaropatia stabile. La rivascolarizzazione si fa con le stesse indicazioni che ci sarebbero senza chirurgia (es. tronco comune, sindrome coronarica acuta). Si ottimizza la terapia (statina, beta-bloccante se già in uso, ecc.).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-024",
+   "number": 24,
+   "question": "A parità di diametro, quale condizione si associa al rischio di rottura più elevato?",
+   "options": [
+    "Cessazione del fumo da oltre 10 anni",
+    "Sesso femminile",
+    "Diabete mellito di tipo 2",
+    "Terapia con statina",
+    "Morfologia fusiforme anziché sacciforme"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Sesso femminile",
+   "explanation": "Sesso femminile, fumo attivo, ipertensione non controllata, morfologia sacciforme e crescita rapida aumentano il rischio di rottura a parità di diametro. La morfologia sacciforme è più a rischio di quella fusiforme, non il contrario.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-025",
+   "number": 25,
+   "question": "Uomo di 86 anni, BPCO GOLD 4 in ossigenoterapia domiciliare, scompenso con FE 25%, aspettativa di vita stimata < 2 anni. AAA di 58 mm, asintomatico, anatomia idonea all'EVAR. Paziente lucido, informato. Cosa è più appropriato?",
+   "options": [
+    "Discutere la non riparazione con terapia medica, alla luce dell'aspettativa di vita limitata",
+    "Sorveglianza con angio-TC ogni 3 mesi e intervento a 70 mm",
+    "EVAR elettivo perché il trial EVAR-2 ha mostrato riduzione della mortalità totale nei pazienti non idonei alla chirurgia aperta",
+    "EVAR in urgenza entro 48 ore",
+    "Chirurgia aperta perché più duratura"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Discutere la non riparazione con terapia medica, alla luce dell'aspettativa di vita limitata",
+   "explanation": "In EVAR-2 (pazienti non idonei alla chirurgia aperta) l'EVAR riduceva la mortalità da aneurisma ma non la mortalità totale. Con aspettativa di vita < 2 anni la riparazione in genere non è raccomandata; la decisione va condivisa col paziente.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-026",
+   "number": 26,
+   "question": "Uomo di 76 anni con AAA noto di 63 mm, dolore addominale, emodinamicamente stabile. TC senza contrasto: area iperdensa a falce dentro il trombo murale; aorta posteriore che si adagia sul profilo dei corpi vertebrali, con perdita del piano adiposo. Nessun ematoma retroperitoneale. Interpretazione?",
+   "options": [
+    "Trombo murale stabile: indica un basso rischio di rottura",
+    "Segni di rottura imminente o contenuta: riparazione urgente",
+    "Reperti aspecifici, compatibili con calcificazioni parietali",
+    "Ematoma intramurale benigno da trattare con beta-bloccante",
+    "Fibrosi retroperitoneale idiopatica"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Segni di rottura imminente o contenuta: riparazione urgente",
+   "explanation": "Il \"crescent sign\" iperdenso (sangue fresco nel trombo o nella parete) e la \"draped aorta\" (parete posteriore che si adagia sulla colonna) sono segni di rottura imminente/contenuta. In un paziente sintomatico impongono la riparazione urgente.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "01 · Aneurisma dell'aorta addominale",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/01 · Aneurisma dell'aorta addominale",
+   "topic": "Aneurisma dell'aorta addominale",
+   "topic_number": 1
+  },
+  {
+   "id": "CAR-AOR-027",
+   "number": 27,
+   "question": "In un paziente con valvola aortica tricuspide normofunzionante e senza malattie genetiche del tessuto connettivo, la soglia di diametro dell'aorta ascendente per la chirurgia elettiva è di:",
+   "options": [
+    "45 mm",
+    "50 mm",
+    "55 mm",
+    "60 mm",
+    "65 mm"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "55 mm",
+   "explanation": "Soglia generale: ≥ 55 mm (nelle linee guida più recenti si può considerare ≥ 52 mm in centri esperti a basso rischio). Soglie più basse: Marfan ≥ 50 mm (≥ 45 mm con fattori di rischio), Loeys-Dietz ≥ 45 mm o meno, bicuspide ≥ 50 mm se ci sono fattori di rischio, ≥ 45 mm se si opera già la valvola.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-028",
+   "number": 28,
+   "question": "Donna di 28 anni con sindrome di Marfan, radice aortica 47 mm stabile negli ultimi 2 anni, insufficienza aortica lieve. Desidera una gravidanza. Cosa è più corretto?",
+   "options": [
+    "Sorveglianza e intervento solo al raggiungimento di 55 mm",
+    "Chirurgia della radice prima della gravidanza",
+    "Gravidanza consentita con beta-bloccante: la soglia di rischio in Marfan è 50 mm",
+    "Gravidanza consentita se il losartan viene proseguito per tutta la gestazione",
+    "Gravidanza consentita con parto vaginale e sorveglianza trimestrale"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Chirurgia della radice prima della gravidanza",
+   "explanation": "In Marfan la gravidanza è sconsigliata con radice > 45 mm (alto rischio di dissezione, soprattutto nel terzo trimestre e nel post-partum): si propone la chirurgia profilattica prima della gravidanza. Il desiderio di gravidanza è uno dei \"fattori di rischio\" che abbassano la soglia chirurgica a 45 mm. I sartani sono controindicati in gravidanza.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-029",
+   "number": 29,
+   "question": "Uomo di 64 anni con valvola bicuspide e stenosi aortica severa sintomatica, candidato a sostituzione valvolare chirurgica. Aorta ascendente di 47 mm. Cosa fare con l'aorta?",
+   "options": [
+    "Sostituirla nello stesso intervento",
+    "Sostituirla solo se il paziente ha anche una coartazione",
+    "Sorvegliarla con TC annuale dopo la sostituzione valvolare",
+    "Nulla: la soglia per la bicuspide è 55 mm",
+    "Trattarla con TEVAR in un secondo tempo"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Sostituirla nello stesso intervento",
+   "explanation": "Quando si opera la valvola aortica, è ragionevole sostituire l'aorta ascendente se ≥ 45 mm (vale anche per le valvole tricuspidi): il rischio aggiuntivo è basso e si evita un reintervento. Il TEVAR non si usa sull'aorta ascendente come trattamento standard.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-030",
+   "number": 30,
+   "question": "Uomo di 41 anni, valvola bicuspide normofunzionante. Aorta ascendente 51 mm (era 48 mm 12 mesi prima), fratello morto per dissezione aortica a 45 anni, ipertensione mal controllata. Indicazione?",
+   "options": [
+    "TAVI con stent lungo per coprire l'aorta",
+    "Ripetere l'ecocardiogramma a 2 anni",
+    "Chirurgia sull'aorta ascendente (soglia ridotta a 50 mm per i fattori di rischio)",
+    "Losartan e controllo a 6 mesi; intervento solo se la crescita supera 5 mm/anno",
+    "Sorveglianza: la soglia per la bicuspide senza malattia valvolare è 55 mm"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Chirurgia sull'aorta ascendente (soglia ridotta a 50 mm per i fattori di rischio)",
+   "explanation": "Nella bicuspide la soglia è 55 mm, ma scende a ≥ 50 mm in presenza di fattori di rischio: familiarità per dissezione, crescita ≥ 3 mm/anno, coartazione, ipertensione non controllata, fenotipo \"radice\". Qui ce ne sono tre.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-031",
+   "number": 31,
+   "question": "Ragazzo di 19 anni con ipertelorismo, ugola bifida, piede torto congenito, cute vellutata e traslucida. Angio-TC: marcata tortuosità delle arterie del collo, radice aortica 42 mm, piccolo aneurisma della succlavia. Quale gene è più probabilmente mutato?",
+   "options": [
+    "COL3A1",
+    "FBN1",
+    "MYH11",
+    "TGFBR2",
+    "ACTA2"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "TGFBR2",
+   "explanation": "La triade ipertelorismo, ugola bifida/palatoschisi e tortuosità arteriosa generalizzata con aneurismi diffusi è tipica della sindrome di Loeys-Dietz (TGFBR1/2, SMAD3, TGFB2/3). È più aggressiva del Marfan: dissezioni a diametri minori, soglia chirurgica ≥ 45 mm (anche meno nei casi a rischio), imaging dalla testa al bacino.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-032",
+   "number": 32,
+   "question": "Donna di 32 anni: perforazione del sigma a 24 anni, rottura d'utero al primo parto, cute sottile con reticolo venoso visibile, ecchimosi facili. Ora dissezione spontanea dell'arteria splenica trattata in modo conservativo. Quale indicazione è più appropriata?",
+   "options": [
+    "Celiprololo e limitare le procedure invasive",
+    "Arteriografia diagnostica di tutti i distretti per pianificare stent profilattici",
+    "Embolizzazione profilattica delle arterie viscerali",
+    "Anticoagulazione orale a vita",
+    "Losartan e chirurgia profilattica dell'aorta ascendente a 45 mm"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Celiprololo e limitare le procedure invasive",
+   "explanation": "Quadro tipico della sindrome di Ehlers-Danlos vascolare (COL3A1): rottura di arterie di medio calibro, intestino e utero. Le procedure invasive (anche le punture arteriose diagnostiche) sono ad alto rischio: si preferisce l'imaging non invasivo. Il celiprololo ha ridotto gli eventi arteriosi nel trial BBEST.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-033",
+   "number": 33,
+   "question": "Secondo i criteri di Ghent rivisti, in assenza di storia familiare, quale combinazione è da sola sufficiente per la diagnosi di sindrome di Marfan?",
+   "options": [
+    "Z-score della radice aortica ≥ 2 ed ectopia lentis",
+    "Altezza > 190 cm e prolasso mitralico",
+    "Punteggio sistemico ≥ 7 e miopia > 3 diottrie",
+    "Pectus excavatum e dilatazione della radice con Z-score ≥ 1",
+    "Ectopia lentis e punteggio sistemico ≥ 7"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Z-score della radice aortica ≥ 2 ed ectopia lentis",
+   "explanation": "Senza storia familiare: radice Z ≥ 2 + ectopia lentis; oppure radice Z ≥ 2 + mutazione FBN1 causale; oppure radice Z ≥ 2 + punteggio sistemico ≥ 7; oppure ectopia lentis + FBN1 associata a malattia aortica. L'ectopia lentis con punteggio sistemico ma senza aorta né FBN1 non basta.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-034",
+   "number": 34,
+   "question": "Donna di 26 anni con sindrome di Turner (45,X0), superficie corporea 1,30 m², aorta ascendente 34 mm. Chiede consiglio sulla gravidanza. Interpretazione?",
+   "options": [
+    "Indice aortico 1,9 cm/m²: rischio basso",
+    "Aorta normale: 34 mm è sotto i 40 mm, nessun rischio aggiuntivo",
+    "Indice aortico 2,6 cm/m²: gravidanza consentita con taglio cesareo",
+    "Il diametro assoluto in Turner va confrontato con la soglia di 55 mm",
+    "Indice aortico circa 2,6 cm/m²: gravidanza sconsigliata"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Indice aortico circa 2,6 cm/m²: gravidanza sconsigliata",
+   "explanation": "Nella Turner, per la bassa statura, si usa l'indice aortico (diametro/BSA): 3,4/1,30 ≈ 2,6 cm/m². Valori > 2,5 cm/m² indicano alto rischio di dissezione: gravidanza sconsigliata, e si discute la chirurgia. Un diametro \"normale\" in assoluto può essere patologico in una persona piccola.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-035",
+   "number": 35,
+   "question": "Uomo di 73 anni con aneurisma dell'aorta toracica discendente di 58 mm, asintomatico, anatomia idonea al trattamento endovascolare. Cosa è indicato?",
+   "options": [
+    "Chirurgia aperta tramite toracofrenolaparotomia come prima scelta",
+    "Solo terapia medica: la discendente non si tratta se asintomatica",
+    "Sorveglianza a 3 anni",
+    "Sorveglianza fino a 65 mm",
+    "TEVAR, se l'anatomia lo consente"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "TEVAR, se l'anatomia lo consente",
+   "explanation": "Nell'aneurisma della discendente il TEVAR è da preferire quando l'anatomia è idonea e va considerato da ≥ 55 mm; la chirurgia aperta di solito da ≥ 60 mm quando il TEVAR non è fattibile. La chirurgia aperta ha morbilità maggiore.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-036",
+   "number": 36,
+   "question": "6 ore dopo un TEVAR esteso (copertura da T4 a T12) compare paraparesi bilaterale. PA 105/60 (PAM 75), nessun drenaggio liquorale in sede. Gestione immediata?",
+   "options": [
+    "Desametasone ad alte dosi come nel trauma midollare",
+    "Riduzione della PA per proteggere l'endoprotesi",
+    "Angio-TC urgente e, se l'endoprotesi è ben posizionata, osservazione",
+    "Alzare la PAM e drenare il liquor",
+    "Eparina a dose piena per possibile embolia midollare"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Alzare la PAM e drenare il liquor",
+   "explanation": "Ischemia midollare: si migliora la perfusione del midollo (PAM − pressione liquorale). Si aumenta la PAM (vasopressori, correzione dell'anemia) e si drena il liquor (target circa ≤ 10 mmHg). Fattori di rischio: copertura estesa, pregressa riparazione di AAA, copertura della succlavia sinistra, ipotensione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-037",
+   "number": 37,
+   "question": "In un TEVAR che richiede la copertura dell'origine della succlavia sinistra in elezione, cosa raccomandano le linee guida?",
+   "options": [
+    "Embolizzare l'arteria vertebrale sinistra",
+    "Anticoagulazione per 3 mesi",
+    "Nessun provvedimento: la circolazione collaterale compensa sempre",
+    "Usare solo endoprotesi più corte, rinunciando alla tenuta prossimale",
+    "Rivascolarizzare la succlavia sinistra"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Rivascolarizzare la succlavia sinistra",
+   "explanation": "La copertura della succlavia sinistra senza rivascolarizzazione aumenta il rischio di ictus (circolo posteriore), ischemia midollare e ischemia del braccio. In elezione si raccomanda la rivascolarizzazione (bypass carotido-succlavio, trasposizione o endoprotesi branched/fenestrate).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-038",
+   "number": 38,
+   "question": "Uomo di 45 anni operato per dissezione aortica tipo A, senza segni sindromici né fattori di rischio evidenti. Cosa raccomandare ai familiari?",
+   "options": [
+    "Solo misurazione della PA ogni anno",
+    "Screening solo per i maschi sopra i 65 anni",
+    "Nessuno screening in assenza di sindrome riconoscibile",
+    "Angio-TC total body ai familiari di secondo grado",
+    "Imaging aortico dei familiari di 1° grado"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Imaging aortico dei familiari di 1° grado",
+   "explanation": "Fino al 20% delle aortopatie toraciche \"non sindromiche\" è familiare: si raccomanda l'imaging dei familiari di primo grado (ecocardiogramma ± TC/RM) e, se possibile, il test genetico nel probando (pannello per TAAD).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-039",
+   "number": 39,
+   "question": "Uomo di 36 anni con dissezione aortica tipo A a 39 mm di diametro. In anamnesi ictus a 30 anni, livedo reticularis, iris flocculi all'esame oculistico, dotto arterioso pervio corretto da bambino. Quale gene è più probabilmente coinvolto?",
+   "options": [
+    "FBN1",
+    "ACTA2",
+    "NOTCH1",
+    "SMAD3",
+    "COL3A1"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "ACTA2",
+   "explanation": "ACTA2 (actina della muscolatura liscia): aneurismi/dissezioni toraciche familiari anche a diametri bassi, con livedo reticularis, iris flocculi, dotto pervio e malattia vascolare occlusiva precoce (coronarica, cerebrale moyamoya-simile). SMAD3 si associa ad artrosi precoce; MYH11 al dotto pervio; NOTCH1 alla bicuspide.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-040",
+   "number": 40,
+   "question": "Quale substrato istologico è tipico dell'aneurisma dell'aorta ascendente non aterosclerotico?",
+   "options": [
+    "Infiltrato granulomatoso con cellule giganti della media",
+    "Degenerazione mediale",
+    "Necrosi fibrinoide della parete",
+    "Endoarterite obliterante dei vasa vasorum con fibrosi",
+    "Placca ateromasica estesa con assottigliamento dell'intima"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Degenerazione mediale",
+   "explanation": "L'ascendente si dilata tipicamente per degenerazione della media (perdita di fibre elastiche e cellule muscolari, accumulo di mucopolisaccaridi: ex \"necrosi cistica della media\"), favorita da ipertensione, età e aortopatie genetiche. La discendente e l'addominale sono invece più legate all'aterosclerosi. Granulomi con cellule giganti = arterite a cellule giganti; endoarterite obliterante dei vasa vasorum = lue.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Ragionamento",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-041",
+   "number": 41,
+   "question": "Riguardo alla terapia medica nella sindrome di Marfan, quale affermazione è corretta?",
+   "options": [
+    "La terapia si sospende dopo la sostituzione della radice aortica",
+    "I calcio-antagonisti diidropiridinici sono i farmaci di prima scelta",
+    "Le statine ad alta intensità riducono la dilatazione della radice",
+    "Beta-bloccanti e sartani sono entrambi ragionevoli, anche associati",
+    "Gli ACE-inibitori sono superiori ai beta-bloccanti nel prevenire la dissezione, secondo trial randomizzati"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Beta-bloccanti e sartani sono entrambi ragionevoli, anche associati",
+   "explanation": "Beta-bloccanti e sartani (losartan, irbesartan) riducono la velocità di dilatazione; si usano alla massima dose tollerata, anche in combinazione. La terapia prosegue dopo la chirurgia, perché resta a rischio il resto dell'aorta. I calcio-antagonisti sono stati associati a esiti peggiori in Marfan.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-042",
+   "number": 42,
+   "question": "Donna di 34 anni con sindrome di Marfan alla 32ª settimana, in terapia con metoprololo. Radice aortica 46 mm, stabile rispetto all'inizio della gravidanza. Quale programma è più appropriato?",
+   "options": [
+    "Taglio cesareo programmato, proseguendo il beta-bloccante",
+    "Parto vaginale spontaneo con analgesia epidurale e sospensione del beta-bloccante a termine",
+    "Induzione immediata del parto",
+    "Sostituzione della radice in gravidanza alla 33ª settimana",
+    "Passare dal metoprololo al losartan, più efficace"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Taglio cesareo programmato, proseguendo il beta-bloccante",
+   "explanation": "In Marfan con radice > 45 mm si considera il taglio cesareo (riduce lo stress emodinamico del travaglio). Il beta-bloccante prosegue per tutta la gravidanza e il post-partum, che è un periodo ad alto rischio di dissezione. Il losartan è controindicato in gravidanza (fetotossico).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-043",
+   "number": 43,
+   "question": "Adulto con sindrome di Marfan, radice aortica 43 mm, stabile ai due ultimi controlli. Con quale frequenza va controllata l'aorta?",
+   "options": [
+    "Solo in presenza di sintomi",
+    "Ogni 3 mesi",
+    "Ogni 5 anni",
+    "Ogni 3 anni",
+    "Ogni anno"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Ogni anno",
+   "explanation": "In Marfan l'imaging (eco ± TC/RM) va ripetuto almeno ogni anno se stabile, più spesso se il diametro si avvicina alla soglia o cresce rapidamente. RM/TC dell'intera aorta periodicamente, anche dopo la chirurgia della radice.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-044",
+   "number": 44,
+   "question": "Nell'aortopatia associata alla valvola bicuspide, quale fenotipo ha il rischio più alto di progressione e dissezione, anche dopo la sostituzione valvolare?",
+   "options": [
+    "Dilatazione dell'arco distale con coartazione corretta",
+    "Fenotipo \"radice\", con dilatazione prevalente ai seni di Valsalva",
+    "Nessuna differenza tra fenotipi: conta solo il diametro",
+    "Dilatazione isolata dell'aorta tubulare ascendente in presenza di stenosi aortica",
+    "Dilatazione post-stenotica dell'aorta ascendente media"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Fenotipo \"radice\", con dilatazione prevalente ai seni di Valsalva",
+   "explanation": "Il fenotipo \"radice\" (dilatazione prevalente ai seni di Valsalva, più spesso maschile, con insufficienza aortica) è considerato a maggior rischio, simile alle aortopatie genetiche: abbassa la soglia chirurgica a 50 mm. La dilatazione dell'ascendente tubulare con stenosi aortica è la forma più frequente e meno aggressiva.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Ragionamento",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-045",
+   "number": 45,
+   "question": "Donna di 58 anni con disfagia intermittente per i solidi. All'esofagogramma: impronta posteriore obliqua sull'esofago a livello di T3-T4. Angio-TC: un'arteria nasce come ultimo ramo dell'arco aortico e passa dietro l'esofago, con una dilatazione all'origine di 32 mm. Diagnosi?",
+   "options": [
+    "Anello vascolare da arteria polmonare sinistra anomala",
+    "Doppio arco aortico",
+    "Aneurisma dell'arco aortico distale da aterosclerosi",
+    "Arteria succlavia destra aberrante con diverticolo di Kommerell",
+    "Arco aortico destro con succlavia sinistra in posizione normale"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Arteria succlavia destra aberrante con diverticolo di Kommerell",
+   "explanation": "L'arteria succlavia destra aberrante (arteria lusoria) nasce come ultimo ramo dell'arco e passa dietro l'esofago (\"disfagia lusoria\"). La dilatazione all'origine è il diverticolo di Kommerell: è a rischio di rottura/dissezione e si discute la riparazione quando è grande (indicativamente diametro > 50 mm o orifizio > 30 mm) o sintomatico.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "02 · Aorta toracica e aortopatie ereditarie",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/02 · Aorta toracica e aortopatie ereditarie",
+   "topic": "Aorta toracica e aortopatie ereditarie",
+   "topic_number": 2
+  },
+  {
+   "id": "CAR-AOR-046",
+   "number": 46,
+   "question": "Angio-TC: dissezione con porta d'entrata nell'aorta discendente, subito a valle della succlavia sinistra, e flap che si estende in senso retrogrado fino all'aorta ascendente. Come si classifica?",
+   "options": [
+    "Stanford B, perché la porta d'entrata è nella discendente",
+    "DeBakey III",
+    "Stanford B complicata",
+    "\"Non-A non-B\" (arco)",
+    "Stanford A, perché è coinvolta l'aorta ascendente"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Stanford A, perché è coinvolta l'aorta ascendente",
+   "explanation": "La classificazione di Stanford si basa sul coinvolgimento dell'aorta ascendente, non sulla sede della porta d'entrata: qualsiasi dissezione che coinvolge l'ascendente è tipo A (rischio di tamponamento, insufficienza aortica, occlusione coronarica) e richiede chirurgia urgente. \"Non-A non-B\" = coinvolgimento dell'arco senza ascendente.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-047",
+   "number": 47,
+   "question": "Nella classificazione di DeBakey, una dissezione limitata all'aorta ascendente è di tipo:",
+   "options": [
+    "I",
+    "II",
+    "IIIa",
+    "IIIb",
+    "IV"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "II",
+   "explanation": "DeBakey I: dall'ascendente si estende almeno all'arco, spesso oltre; II: limitata all'ascendente; IIIa: discendente toracica sopra il diaframma; IIIb: si estende sotto il diaframma. I e II corrispondono a Stanford A, III a Stanford B.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-048",
+   "number": 48,
+   "question": "Donna di 54 anni, dolore toracico improvviso e trafittivo, nessuna aortopatia nota, polsi simmetrici, nessun soffio, PA 150/90 a entrambe le braccia, nessun deficit neurologico. ADD risk score = 1. D-dimero: 320 ng/mL. Interpretazione?",
+   "options": [
+    "La dissezione aortica può essere ragionevolmente esclusa",
+    "Serve un'ecografia transesofagea prima di escludere la dissezione",
+    "Il D-dimero negativo esclude la dissezione a qualsiasi punteggio",
+    "Probabilità alta: TC immediata e beta-bloccante",
+    "Il D-dimero non ha valore: serve comunque l'angio-TC dell'aorta"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "La dissezione aortica può essere ragionevolmente esclusa",
+   "explanation": "Con ADD-RS 0-1 e D-dimero < 500 ng/mL la dissezione è molto improbabile (studio ADvISED): si cercano altre diagnosi. Con ADD-RS ≥ 2 (alta probabilità) il D-dimero non serve: si fa direttamente l'imaging. Il D-dimero può essere falsamente negativo nell'ematoma intramurale e con trombosi del falso lume.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-049",
+   "number": 49,
+   "question": "Uomo di 61 anni con sindrome di Marfan, dolore toracico lacerante irradiato al dorso, polso radiale sinistro assente, PA 170/100 al braccio destro. Qual è il passo successivo?",
+   "options": [
+    "Troponina seriata a 0 e 3 ore",
+    "D-dimero: se < 500 ng/mL si esclude la dissezione",
+    "Coronarografia urgente",
+    "Imaging immediato, senza D-dimero",
+    "Rx torace e, se normale, dimissione"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Imaging immediato, senza D-dimero",
+   "explanation": "ADD-RS ≥ 2 (condizione ad alto rischio = Marfan; dolore tipico; deficit di polso): probabilità alta, quindi imaging immediato (angio-TC, o TTE/TEE se instabile) e nel frattempo terapia antipertensiva. Il D-dimero ha senso solo nei pazienti a bassa probabilità; la Rx torace normale non esclude la dissezione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-050",
+   "number": 50,
+   "question": "Nella dissezione aortica acuta, quali sono i target di frequenza cardiaca e di pressione sistolica iniziali?",
+   "options": [
+    "FC < 80 bpm e PAS < 140 mmHg",
+    "FC 60–80 bpm e PAS 130–140 mmHg",
+    "FC < 100 bpm e PAS < 160 mmHg",
+    "FC < 60 bpm e PAS 100–120 mmHg",
+    "FC < 50 bpm e PAS < 90 mmHg"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "FC < 60 bpm e PAS 100–120 mmHg",
+   "explanation": "L'obiettivo è ridurre lo stress di parete (dP/dt): FC < 60 bpm e PAS 100–120 mmHg (o la più bassa che mantiene la perfusione d'organo). Si parte con un beta-bloccante e.v. (esmololo, labetalolo), poi, se serve, si aggiunge un vasodilatatore; analgesia con oppioidi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-051",
+   "number": 51,
+   "question": "Perché nella dissezione aortica acuta non si inizia con il nitroprussiato in monoterapia?",
+   "options": [
+    "Perché aumenta il rischio di trombosi del falso lume",
+    "Perché il nitroprussiato è controindicato nell'insufficienza aortica",
+    "Per la tachicardia riflessa, che aumenta il dP/dt",
+    "Perché ha un'emivita troppo lunga per essere titolato",
+    "Perché provoca ipertensione di rimbalzo"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Per la tachicardia riflessa, che aumenta il dP/dt",
+   "explanation": "Il vasodilatatore da solo attiva il riflesso simpatico: aumenta FC e forza di contrazione (dP/dt), spingendo la propagazione della dissezione. Per questo si mette prima il beta-bloccante; il nitroprussiato ha anzi un'emivita brevissima ed è facile da titolare.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-052",
+   "number": 52,
+   "question": "Paziente con dissezione tipo B e asma grave con broncospasmo attivo; FC 112, PA 175/100. Quale farmaco è più adatto per il controllo della FC?",
+   "options": [
+    "Diltiazem e.v.",
+    "Labetalolo e.v.",
+    "Nitroprussiato in monoterapia",
+    "Nifedipina sublinguale",
+    "Esmololo e.v. ad alte dosi"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Diltiazem e.v.",
+   "explanation": "Se i beta-bloccanti sono controindicati, si usano calcio-antagonisti non diidropiridinici (diltiazem, verapamil) per ridurre FC e contrattilità. La nifedipina (diidropiridina) causa tachicardia riflessa e ipotensione non controllabile. Anche il labetalolo ha attività beta non selettiva.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-053",
+   "number": 53,
+   "question": "Uomo di 66 anni, dolore toracico improvviso irradiato al dorso. ECG: sopraslivellamento ST in DII, DIII, aVF. All'auscultazione soffio diastolico in focolaio aortico; PA 165/90 a destra e 120/70 a sinistra. Il collega vuole dare ticagrelor ed eparina e mandarlo in emodinamica. Cosa fare?",
+   "options": [
+    "Trombolisi, se l'emodinamica non è disponibile entro 120 minuti",
+    "Procedere: STEMI inferiore, la priorità è la riperfusione",
+    "Eparina sì, ma ticagrelor no",
+    "Nessun antitrombotico: imaging aortico urgente",
+    "Dare solo aspirina e attendere la troponina"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Nessun antitrombotico: imaging aortico urgente",
+   "explanation": "Soffio da insufficienza aortica + differenza pressoria tra le braccia + STEMI inferiore → sospetta dissezione tipo A con interessamento della coronaria destra (la più colpita). Antitrombotici e trombolisi possono essere fatali. Prima si conferma con imaging e si porta in cardiochirurgia.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-054",
+   "number": 54,
+   "question": "Dissezione tipo A confermata. Il paziente diventa ipoteso (PA 75/50), turgore giugulare; all'ecocardiogramma versamento pericardico con collasso diastolico del ventricolo destro. La cardiochirurgia è nello stesso ospedale, sala pronta tra 15 minuti. Cosa è corretto?",
+   "options": [
+    "Sala operatoria subito; pericardiocentesi solo come ponte se la sala non è disponibile",
+    "Fluidi in grandi quantità e noradrenalina, rimandando la chirurgia di 12 ore",
+    "Angio-TC di controllo prima della sala per definire l'estensione",
+    "Trombolisi per sospetta embolia polmonare associata",
+    "Pericardiocentesi completa subito, poi chirurgia"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Sala operatoria subito; pericardiocentesi solo come ponte se la sala non è disponibile",
+   "explanation": "Nel tamponamento da dissezione tipo A la pericardiocentesi completa può far risalire la pressione e far riprendere il sanguinamento nel pericardio, con esito fatale. Se la chirurgia è subito disponibile si va in sala; se no, drenaggio controllato di piccole quantità solo per mantenere una pressione minima.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-055",
+   "number": 55,
+   "question": "Paziente intubato e instabile con sospetta dissezione aortica acuta. Quale esame è più indicato?",
+   "options": [
+    "Aortografia",
+    "Ecocardiogramma transesofageo",
+    "Angio-TC total body prima di qualsiasi altra manovra",
+    "Angio-RM dell'aorta",
+    "Rx torace in due proiezioni"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Ecocardiogramma transesofageo",
+   "explanation": "Nel paziente instabile l'ecografia transesofagea (al letto o in sala operatoria), insieme all'ecocardiogramma transtoracico, permette di vedere flap, insufficienza aortica, versamento, coinvolgimento coronarico. Nel paziente stabile l'esame di riferimento è l'angio-TC; la RM è troppo lunga in acuto.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-056",
+   "number": 56,
+   "question": "Quale reperto della radiografia del torace suggerisce una dissezione aortica?",
+   "options": [
+    "Elevazione dell'emidiaframma destro",
+    "Ombra cardiaca a \"scarpa olandese\"",
+    "Segno del calcio",
+    "Segno di Hampton",
+    "Linee B di Kerley alle basi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Segno del calcio",
+   "explanation": "Il \"segno del calcio\" (calcificazione intimale spostata verso l'interno > 1 cm dal profilo esterno), insieme a slargamento mediastinico e doppio contorno aortico, suggerisce dissezione. Tuttavia la Rx può essere normale in una buona percentuale di casi: non serve per escludere.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-057",
+   "number": 57,
+   "question": "All'angio-TC di una dissezione tipo B, quale reperto identifica il FALSO lume?",
+   "options": [
+    "Segno del becco e sottili filamenti (cobweb)",
+    "Lume da cui nascono tutti i vasi viscerali",
+    "Lume più piccolo, che si opacizza per primo",
+    "Calcificazioni intimali sul versante esterno del lume",
+    "Lume in continuità con l'aorta non dissecata a monte"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Segno del becco e sottili filamenti (cobweb)",
+   "explanation": "Il falso lume è di solito più ampio, con il \"beak sign\" (angolo acuto tra flap e parete) e i \"cobweb\" (residui della media), spesso con flusso ritardato o trombosi parziale. Il vero lume è più piccolo, in continuità con l'aorta normale e si opacizza prima. I vasi viscerali possono nascere da entrambi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-058",
+   "number": 58,
+   "question": "All'ecocardiogramma transesofageo di una dissezione, uno dei due lumi si espande in sistole, è più piccolo e ha flusso anterogrado al color Doppler a inizio sistole; l'altro ha flusso lento con ecocontrasto spontaneo. Il primo è:",
+   "options": [
+    "Un ematoma intramurale",
+    "Il vero lume",
+    "Un artefatto da riverbero",
+    "Il falso lume",
+    "Una pseudocoartazione"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Il vero lume",
+   "explanation": "Il vero lume si espande in sistole e ha flusso anterogrado sistolico precoce; il falso lume è di solito più grande, collassa poco, ha flusso lento/assente, ecocontrasto spontaneo o trombosi. Il flusso attraverso la porta d'entrata va dal vero al falso lume in sistole.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-059",
+   "number": 59,
+   "question": "Donna di 74 anni, dolore dorsale acuto. TC senza contrasto: ispessimento parietale iperdenso a semiluna di 9 mm nella discendente; dopo contrasto nessun flap né porta d'entrata visibile. Diagnosi?",
+   "options": [
+    "Dissezione classica con falso lume trombizzato da tempo",
+    "Trombo murale aterosclerotico",
+    "Ematoma intramurale",
+    "Ulcera penetrante",
+    "Aortite"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Ematoma intramurale",
+   "explanation": "L'ematoma intramurale si vede meglio nella fase SENZA contrasto: ispessimento iperdenso a semiluna (> 5 mm) senza flap né comunicazione. Il trombo murale è sul versante luminale dell'intima calcifica (l'IMH la sposta verso il lume), l'aortite è di solito circonferenziale e non iperdensa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-060",
+   "number": 60,
+   "question": "Ematoma intramurale tipo B, dolore controllato. Quale dei reperti seguenti indica un rischio più alto di progressione e richiede sorveglianza stretta o trattamento endovascolare?",
+   "options": [
+    "PA ben controllata nelle prime 24 h",
+    "Spessore dell'ematoma di 6 mm",
+    "Ematoma localizzato alla sola discendente prossimale",
+    "Età > 70 anni",
+    "Diametro aortico totale di 52 mm"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Diametro aortico totale di 52 mm",
+   "explanation": "Indicatori di rischio nell'IMH tipo B: diametro aortico ≥ 50 mm (o 45-50), spessore dell'ematoma > 10 mm, ulcerazioni (ULP) nell'ematoma, dolore ricorrente o refrattario, versamento pleurico in aumento. Un ematoma di 6 mm è nella fascia bassa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-061",
+   "number": 61,
+   "question": "Uomo di 71 anni, ematoma intramurale che coinvolge l'aorta ascendente, diametro 52 mm, versamento pericardico, emodinamicamente stabile. Gestione?",
+   "options": [
+    "TEVAR",
+    "Terapia medica e TC a 7 giorni: l'IMH regredisce spesso",
+    "Terapia medica in terapia intensiva per 30 giorni",
+    "Chirurgia urgente",
+    "Pericardiocentesi e terapia medica"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Chirurgia urgente",
+   "explanation": "L'IMH tipo A si tratta in genere come una dissezione tipo A, con chirurgia urgente, soprattutto con versamento pericardico, diametro ≥ 50 mm o spessore ≥ 11 mm. In casi selezionati (anziani, comorbidità, ascendente non dilatata e senza complicanze) si può considerare la terapia medica con imaging seriato.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-062",
+   "number": 62,
+   "question": "Uomo di 78 anni, aterosclerosi diffusa, dolore dorsale. Angio-TC: protrusione di contrasto a \"fungo\" oltre il profilo intimale calcifico della discendente media, profonda 12 mm e larga 22 mm, con piccolo ematoma intramurale attorno. Diagnosi e gestione?",
+   "options": [
+    "Ulcera aterosclerotica penetrante sintomatica: TEVAR",
+    "Placca ulcerata superficiale, senza rilevanza clinica",
+    "Arteria intercostale prominente: nessun trattamento",
+    "Dissezione tipo B: sola terapia medica",
+    "Aneurisma micotico: antibiotici"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ulcera aterosclerotica penetrante sintomatica: TEVAR",
+   "explanation": "L'ulcera penetrante supera la lamina elastica interna e si approfonda nella media, tipica dell'anziano aterosclerotico. Sintomi, ematoma associato, profondità > 10 mm e larghezza > 20 mm sono criteri per il trattamento, di solito TEVAR. Le PAU asintomatiche e piccole si sorvegliano.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-063",
+   "number": 63,
+   "question": "Dissezione tipo B acuta non complicata, dolore e pressione controllati. All'angio-TC: aorta discendente 44 mm, falso lume 24 mm, porta d'entrata di 12 mm, falso lume pervio. Quale strategia è più ragionevole?",
+   "options": [
+    "Fenestrazione chirurgica del flap",
+    "Terapia medica a vita: TEVAR solo in caso di rottura",
+    "TEVAR in emergenza entro 6 ore",
+    "Chirurgia aperta di sostituzione della discendente",
+    "Terapia medica, valutando un TEVAR preventivo in fase subacuta"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Terapia medica, valutando un TEVAR preventivo in fase subacuta",
+   "explanation": "Nelle tipo B non complicate i dati di alto rischio di dilatazione (aorta > 40 mm, falso lume > 22 mm, porta d'entrata > 10 mm, falso lume pervio o parzialmente trombizzato, porta sulla curvatura interna) rendono ragionevole un TEVAR \"preventivo\" nella fase subacuta (INSTEAD-XL: rimodellamento aortico e minor mortalità aorto-correlata a lungo termine). Nella fase iperacuta i rischi della procedura sono più alti.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-064",
+   "number": 64,
+   "question": "Dissezione tipo B, a 10 ore: dolore addominale, lattati 5 mmol/L. Angio-TC: vero lume collassato a livello dell'origine della mesenterica superiore, che però non è interessata dal flap; ampia porta d'entrata prossimale. Interpretazione e trattamento?",
+   "options": [
+    "Malperfusione dinamica: aumentare la PA per riaprire il vero lume",
+    "Malperfusione dinamica: TEVAR a copertura della porta d'entrata",
+    "Malperfusione statica: stent diretto nella mesenterica",
+    "Pancreatite acuta: terapia medica",
+    "Ischemia non occlusiva: papaverina intra-arteriosa"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Malperfusione dinamica: TEVAR a copertura della porta d'entrata",
+   "explanation": "Malperfusione dinamica: il flap/falso lume pressurizzato comprime il vero lume davanti all'origine di un ramo, senza estendersi nel ramo. Si risolve chiudendo la porta d'entrata (TEVAR), che ridà flusso al vero lume. La malperfusione statica (flap dentro il ramo) richiede invece lo stent del ramo.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-065",
+   "number": 65,
+   "question": "Quale dei seguenti reperti definisce una dissezione tipo B COMPLICATA?",
+   "options": [
+    "D-dimero > 5000 ng/mL",
+    "Diametro aortico di 38 mm",
+    "Età > 70 anni",
+    "Falso lume parzialmente trombizzato",
+    "Malperfusione viscerale"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Malperfusione viscerale",
+   "explanation": "\"Complicata\" = rottura o rottura imminente (ematoma periaortico, emotorace), malperfusione d'organo, dolore o ipertensione refrattari, espansione rapida. In questi casi si fa TEVAR (prima scelta). Il falso lume parzialmente trombizzato è un fattore di rischio a lungo termine, non una complicanza acuta.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-066",
+   "number": 66,
+   "question": "Nella dissezione tipo A non trattata, la mortalità approssimativa è:",
+   "options": [
+    "1-2% per ora nelle prime 48 ore",
+    "50% a 1 anno",
+    "1-2% nelle prime 2 settimane",
+    "90% nelle prime 6 ore",
+    "10% a 30 giorni"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "1-2% per ora nelle prime 48 ore",
+   "explanation": "Mortalità circa 1-2% per ogni ora nelle prime 24-48 ore (circa 50% a 48 ore senza chirurgia). Anche con chirurgia la mortalità intra-ospedaliera resta circa 15-25%. Ecco perché la diagnosi deve essere rapida.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-067",
+   "number": 67,
+   "question": "Secondo la classificazione temporale delle sindromi aortiche, una dissezione insorta 40 giorni fa è:",
+   "options": [
+    "Iperacuta",
+    "Acuta",
+    "Subacuta",
+    "Cronica",
+    "Cronica tardiva"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Subacuta",
+   "explanation": "ESC: acuta ≤ 14 giorni (iperacuta < 24 h), subacuta 15-90 giorni, cronica > 90 giorni. La fase subacuta è considerata la \"finestra\" migliore per il TEVAR preventivo nelle tipo B non complicate: parete meno fragile ma flap ancora rimodellabile.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-068",
+   "number": 68,
+   "question": "Dopo una dissezione tipo B trattata con terapia medica, come si organizza il follow-up per immagini?",
+   "options": [
+    "Solo ecocardiogramma annuale",
+    "TC solo se ricompare il dolore",
+    "PET/TC annuale",
+    "TC ogni 5 anni",
+    "TC/RM a 1, 6, 12 mesi, poi annuale"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "TC/RM a 1, 6, 12 mesi, poi annuale",
+   "explanation": "Il rischio di dilatazione aneurismatica del falso lume è massimo nel primo anno: imaging (meglio RM per ridurre le radiazioni nei giovani) a 1, 6 e 12 mesi, poi annuale. Controllo pressorio rigoroso (< 130/80 mmHg) con beta-bloccante.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-069",
+   "number": 69,
+   "question": "Dopo una sostituzione dell'aorta ascendente per dissezione tipo A (DeBakey I), un falso lume pervio residuo nell'arco e nella discendente:",
+   "options": [
+    "indica la necessità di anticoagulazione",
+    "va trattato sempre con TEVAR entro 30 giorni",
+    "è raro e indica un errore tecnico",
+    "è frequente e richiede sorveglianza a vita",
+    "non richiede controlli se il paziente è asintomatico"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "è frequente e richiede sorveglianza a vita",
+   "explanation": "Il falso lume distale resta pervio in molti pazienti dopo chirurgia \"limitata\" all'ascendente/emiarco: è il principale fattore di dilatazione e reintervento tardivo. Si sorveglia a vita con TC/RM, con controllo pressorio stretto; il trattamento si valuta solo in caso di dilatazione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Ragionamento",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-070",
+   "number": 70,
+   "question": "Uomo di 67 anni portato in PS per emiparesi sinistra improvvisa iniziata 90 minuti fa, con lieve dolore toracico già regredito. PA 160/90 a destra, 95/60 a sinistra. TC cerebrale senza emorragia. Cosa fare prima della trombolisi?",
+   "options": [
+    "Fare ecocardiogramma transesofageo in elezione",
+    "Nulla: si procede alla trombolisi entro 4,5 ore",
+    "Somministrare aspirina e attendere 24 ore",
+    "Imaging dell'aorta e dei tronchi sovra-aortici prima di decidere",
+    "Misurare il D-dimero e procedere se < 500 ng/mL"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Imaging dell'aorta e dei tronchi sovra-aortici prima di decidere",
+   "explanation": "Fino al 10-20% delle dissezioni tipo A si presenta con sintomi neurologici (ictus, sincope), a volte con dolore minimo. Differenza pressoria tra le braccia + ictus = pensa alla dissezione: la trombolisi sarebbe fatale. L'angio-TC dei tronchi sovraortici, spesso già parte del protocollo ictus, può estendersi all'aorta.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-071",
+   "number": 71,
+   "question": "Motociclista di 25 anni, trauma ad alta energia con decelerazione. Angio-TC: piccolo flap intimale < 10 mm all'istmo aortico, senza ematoma periaortico né alterazioni del profilo esterno. Gestione?",
+   "options": [
+    "TEVAR in emergenza",
+    "Terapia medica e TC di controllo",
+    "Anticoagulazione a dose piena",
+    "Nessun controllo successivo",
+    "Chirurgia aperta"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Terapia medica e TC di controllo",
+   "explanation": "Lesione traumatica dell'aorta grado I (flap/ lesione intimale): di solito guarisce con terapia medica e imaging di controllo. Gradi II (ematoma intramurale), III (pseudoaneurisma) e IV (rottura) sono indicazioni al TEVAR (urgente nel IV). La sede tipica è l'istmo, subito dopo la succlavia sinistra, punto di fissazione del legamento arterioso.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-072",
+   "number": 72,
+   "question": "Politrauma: trauma cranico con piccola contusione frontale, lacerazione splenica di alto grado con versamento in aumento, e pseudoaneurisma aortico istmico (grado III) senza ematoma mediastinico importante. PA 95/60 dopo 2 unità di emazie. Priorità?",
+   "options": [
+    "Riparazione aortica aperta, poi controllo del sanguinamento addominale",
+    "Solo terapia medica: il grado III non si tratta",
+    "Anticoagulazione e controllo TC a 1 settimana",
+    "Prima la milza, TEVAR entro 24 ore",
+    "TEVAR immediato, poi laparotomia"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Prima la milza, TEVAR entro 24 ore",
+   "explanation": "Nel politrauma si tratta prima la lesione che uccide subito (emorragia attiva addominale), mantenendo FC/PA controllate per la lesione aortica. Nel grado III stabile il TEVAR può essere differito (di solito entro 24 h) dopo il trattamento delle lesioni prioritarie. Il grado IV (rottura libera) è invece un'emergenza assoluta.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-073",
+   "number": 73,
+   "question": "Rx torace in un paziente con trauma da decelerazione. Quale reperto suggerisce più fortemente una lesione dell'aorta toracica?",
+   "options": [
+    "Frattura della 10ª costa destra",
+    "Ombra cardiaca ingrandita in proiezione antero-posteriore",
+    "Emidiaframma sinistro sollevato",
+    "Sondino naso-gastrico deviato a destra",
+    "Pneumotorace apicale destro"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Sondino naso-gastrico deviato a destra",
+   "explanation": "Segni Rx: slargamento mediastinico, perdita del bottone aortico, deviazione a destra di trachea e sondino naso-gastrico, abbassamento del bronco principale sinistro, emotorace sinistro, \"cappuccio\" apicale. Nessuno è definitivo: con meccanismo compatibile si fa l'angio-TC.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-074",
+   "number": 74,
+   "question": "Nella dissezione tipo A, quale coronaria è più spesso coinvolta e con quale quadro ECG?",
+   "options": [
+    "Coronaria destra, con sopraslivellamento inferiore",
+    "Circonflessa, con sottoslivellamento V1-V3",
+    "Coronaria sinistra, con sopraslivellamento anteriore",
+    "Nessuna: le coronarie non sono mai coinvolte",
+    "Tronco comune, con sopraslivellamento in aVR"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Coronaria destra, con sopraslivellamento inferiore",
+   "explanation": "Il flap si estende più spesso verso il seno non coronarico e quello coronarico destro: la coronaria destra è la più interessata, con quadro di STEMI inferiore. L'interessamento del tronco comune è meno frequente ma spesso fatale.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "03 · Sindromi aortiche acute e trauma aortico",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/03 · Sindromi aortiche acute e trauma aortico",
+   "topic": "Sindromi aortiche acute e trauma aortico",
+   "topic_number": 3
+  },
+  {
+   "id": "CAR-AOR-075",
+   "number": 75,
+   "question": "Uomo di 27 anni con ipertensione (PA 168/92 al braccio destro). Polsi femorali deboli e in ritardo rispetto ai radiali. Rx torace: erosioni del margine inferiore delle coste dalla 3ª alla 8ª e profilo dell'aorta a \"3\". Diagnosi?",
+   "options": [
+    "Coartazione aortica",
+    "Feocromocitoma",
+    "Sindrome di Leriche",
+    "Arterite di Takayasu",
+    "Stenosi dell'arteria renale da displasia fibromuscolare"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Coartazione aortica",
+   "explanation": "Ritardo radio-femorale, ipertensione agli arti superiori e \"rib notching\" (circoli collaterali intercostali, di solito dalla 3ª-4ª costa in giù: le prime due intercostali nascono dal tronco costo-cervicale) con \"segno del 3\" = coartazione. Va cercata nei giovani ipertesi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-076",
+   "number": 76,
+   "question": "In un adulto con coartazione aortica, quale associazione va ricercata?",
+   "options": [
+    "Displasia fibromuscolare delle carotidi",
+    "Aneurisma dell'aorta addominale",
+    "Sindrome di Marfan",
+    "Bicuspide e aneurismi cerebrali",
+    "Prolasso della valvola mitrale"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Bicuspide e aneurismi cerebrali",
+   "explanation": "La bicuspide è presente in circa il 50-75% dei casi di coartazione; gli aneurismi intracranici in circa il 10% (si può considerare una angio-RM cerebrale). Associazione frequente con la sindrome di Turner.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-077",
+   "number": 77,
+   "question": "Uomo di 32 anni con coartazione nativa: ipertensione persistente nonostante 2 farmaci; gradiente picco-picco invasivo 24 mmHg; anatomia favorevole. Quale trattamento?",
+   "options": [
+    "Solo terapia antipertensiva, poiché il gradiente è < 30 mmHg",
+    "Angioplastica con solo pallone",
+    "Nessun trattamento fino a 40 mmHg di gradiente",
+    "Impianto di stent per via percutanea",
+    "Chirurgia con patch di Dacron"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Impianto di stent per via percutanea",
+   "explanation": "Nell'adulto iperteso con coartazione si tratta se il gradiente invasivo picco-picco è ≥ 20 mmHg; quando l'anatomia è adatta, lo stent è la prima scelta. Il patch di Dacron è stato abbandonato per l'alta incidenza di aneurismi tardivi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-078",
+   "number": 78,
+   "question": "Dopo correzione di una coartazione, quale sorveglianza è indicata a vita?",
+   "options": [
+    "Nessuna, se il gradiente residuo è < 10 mmHg",
+    "Solo esami di laboratorio per la funzione renale",
+    "RM o TC periodica del sito riparato",
+    "Solo ECG annuale",
+    "Ecocardiogramma transesofageo annuale"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "RM o TC periodica del sito riparato",
+   "explanation": "Dopo la correzione restano possibili: ricoartazione, aneurismi/pseudoaneurismi nel sito (soprattutto dopo patch), dissezione, ipertensione (anche con gradiente residuo assente), malattia della bicuspide. Tutti richiedono follow-up per immagini a vita (di solito RM).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-079",
+   "number": 79,
+   "question": "Donna di 26 anni: astenia, febbricola, claudicatio del braccio sinistro. Polso radiale sinistro assente, differenza pressoria tra le braccia di 35 mmHg, soffio in regione sopraclaveare. VES 70 mm/h. Angio-RM: ispessimento parietale concentrico della succlavia sinistra con stenosi lunga. Terapia di prima linea?",
+   "options": [
+    "Ciclofosfamide e.v.",
+    "Angioplastica con stent della succlavia, subito",
+    "Aspirina e statina",
+    "Bypass carotido-succlavio in urgenza",
+    "Glucocorticoidi e metotrexato"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Glucocorticoidi e metotrexato",
+   "explanation": "Arterite di Takayasu (giovane donna, deficit di polsi, differenza pressoria > 10 mmHg, ispessimento parietale): terapia con glucocorticoidi più un risparmiatore di steroide (metotrexato; nei refrattari tocilizumab o anti-TNF). La rivascolarizzazione si fa nelle stenosi sintomatiche, a malattia quiescente.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-080",
+   "number": 80,
+   "question": "Nella rivascolarizzazione di una stenosi da arterite di Takayasu, quale affermazione è corretta?",
+   "options": [
+    "I glucocorticoidi vanno sospesi una settimana prima",
+    "L'angioplastica con stent dà i risultati migliori a lungo termine",
+    "Va fatta in remissione, meglio se con bypass",
+    "Non è mai indicata: le stenosi regrediscono con la terapia",
+    "Va eseguita in fase attiva per prevenire l'occlusione"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Va fatta in remissione, meglio se con bypass",
+   "explanation": "In fase attiva l'intervento ha più restenosi e complicanze: si interviene in remissione (se possibile). L'angioplastica dà più restenosi del bypass chirurgico (ancorato in segmenti sani). Le stenosi fibrotiche consolidate non regrediscono con la terapia.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Ragionamento",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-081",
+   "number": 81,
+   "question": "Donna di 76 anni in terapia per arterite a cellule giganti da 4 anni. Ecocardiogramma: aorta ascendente 49 mm (era 41 mm 4 anni fa). Interpretazione?",
+   "options": [
+    "Effetto collaterale dei glucocorticoidi",
+    "Coartazione misconosciuta",
+    "Aortite da arterite a cellule giganti",
+    "Dilatazione fisiologica legata all'età",
+    "Probabile sindrome di Marfan a esordio tardivo"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Aortite da arterite a cellule giganti",
+   "explanation": "L'arterite a cellule giganti si associa a un aumento di molte volte del rischio di aneurisma (soprattutto toracico) e dissezione, anche anni dopo la diagnosi. Si raccomanda l'imaging aortico periodico in questi pazienti.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-082",
+   "number": 82,
+   "question": "Donna di 78 anni, cefalea temporale, claudicatio della mandibola. Ecocolor Doppler delle arterie temporali: alone ipoecogeno omogeneo attorno al lume, che non scompare alla compressione della sonda. Interpretazione?",
+   "options": [
+    "Trombosi dell'arteria temporale",
+    "Arterite a cellule giganti",
+    "Dissezione dell'arteria temporale",
+    "Aterosclerosi con placca molle",
+    "Reperto normale per l'età"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Arterite a cellule giganti",
+   "explanation": "L'\"halo sign\" (edema parietale ipoecogeno) e il \"compression sign\" positivo sono molto suggestivi di arterite a cellule giganti: l'ecografia è oggi la prima indagine in molte linee guida (EULAR), affiancata o in alternativa alla biopsia.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-083",
+   "number": 83,
+   "question": "Donna di 72 anni con sospetta arterite a cellule giganti: da 6 ore ha perso la vista dall'occhio destro (amaurosi improvvisa). Biopsia programmata per domani. Cosa fare?",
+   "options": [
+    "Prednisone 10 mg/die per os",
+    "Attendere la biopsia per non falsarne il risultato",
+    "Tocilizumab in monoterapia",
+    "Metilprednisolone e.v. ad alte dosi subito",
+    "Aspirina 300 mg e trombolisi"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Metilprednisolone e.v. ad alte dosi subito",
+   "explanation": "Con perdita visiva si dà subito metilprednisolone e.v. (es. 500-1000 mg/die per 3 giorni) per proteggere l'altro occhio; la biopsia resta diagnostica per almeno 1-2 settimane dopo l'inizio degli steroidi. Il tocilizumab si aggiunge per risparmiare steroidi, non li sostituisce in acuto.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-084",
+   "number": 84,
+   "question": "Uomo di 62 anni con insufficienza aortica, aneurisma dell'aorta ascendente con calcificazioni lineari e intima a \"corteccia d'albero\" e stenosi degli osti coronarici. Sierologia: TPHA positivo. Diagnosi?",
+   "options": [
+    "Aortite da arterite a cellule giganti",
+    "Aneurisma micotico da Salmonella",
+    "Aortite da IgG4",
+    "Arterite di Takayasu",
+    "Aortite luetica"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Aortite luetica",
+   "explanation": "L'aortite luetica (sifilide terziaria, 10-30 anni dopo l'infezione) colpisce tipicamente l'aorta ascendente/radice (endoarterite obliterante dei vasa vasorum), con insufficienza aortica, aneurisma, stenosi degli osti coronarici e intima a \"corteccia d'albero\". Va trattata con penicillina, poi eventualmente chirurgia.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-085",
+   "number": 85,
+   "question": "Uomo di 59 anni con lombalgia sorda e idronefrosi bilaterale. TC: tessuto fibroso che circonda l'aorta addominale infrarenale e le iliache, ingloba gli ureteri; aorta di calibro normale. IgG4 sieriche aumentate. Quale trattamento iniziale è più appropriato?",
+   "options": [
+    "Glucocorticoidi",
+    "Chirurgia di ureterolisi come prima scelta",
+    "Riparazione aortica con EVAR",
+    "Radioterapia",
+    "Antibiotici a largo spettro"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Glucocorticoidi",
+   "explanation": "Fibrosi retroperitoneale/periaortite (spesso IgG4-correlata): i glucocorticoidi sono la prima linea (con stent ureterali/nefrostomia se serve per l'ostruzione); rituximab nei refrattari. L'EVAR non serve se l'aorta non è aneurismatica.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-086",
+   "number": 86,
+   "question": "Uomo di 31 anni di origine turca: afte orali e genitali ricorrenti, pseudofollicolite, emottisi. Angio-TC: aneurisma di un ramo dell'arteria polmonare con trombo e trombosi della vena cava inferiore. Quale gestione è più corretta?",
+   "options": [
+    "Filtro cavale e anticoagulazione",
+    "Trombolisi sistemica",
+    "Embolectomia polmonare chirurgica urgente",
+    "Immunosoppressione, senza anticoagulante",
+    "Anticoagulazione a dose piena come unica terapia"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Immunosoppressione, senza anticoagulante",
+   "explanation": "Malattia di Behçet con aneurismi delle arterie polmonari: la trombosi è infiammatoria, la terapia è immunosoppressiva. L'anticoagulazione è pericolosa per il rischio di rottura degli aneurismi polmonari (emottisi massiva). Le trombosi venose di Behçet si trattano anch'esse soprattutto con immunosoppressori.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-087",
+   "number": 87,
+   "question": "Uomo di 50 anni, HBsAg positivo, ipertensione di nuova insorgenza, mononeurite multipla, dolori addominali postprandiali. ANCA negativi, sedimento urinario senza cilindri eritrocitari. Angiografia: multipli microaneurismi e stenosi delle arterie renali intraparenchimali e mesenteriche. Diagnosi?",
+   "options": [
+    "Displasia fibromuscolare",
+    "Arterite di Takayasu",
+    "Poliangioite microscopica",
+    "Poliarterite nodosa",
+    "Granulomatosi con poliangioite"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Poliarterite nodosa",
+   "explanation": "PAN: vasculite necrotizzante dei vasi di medio calibro, ANCA negativa, senza glomerulonefrite (le poliangioiti microscopiche colpiscono i piccoli vasi), risparmia i polmoni, associata all'HBV. Microaneurismi renali/mesenterici all'angiografia sono caratteristici.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-088",
+   "number": 88,
+   "question": "Bambino di 3 anni con malattia di Kawasaki diagnosticata in 6ª giornata di febbre. Ecocardiogramma: coronarie normali. Terapia?",
+   "options": [
+    "Anticoagulazione con warfarin",
+    "Solo aspirina ad alte dosi",
+    "Immunoglobuline e.v. (2 g/kg) più aspirina",
+    "Nessuna terapia se le coronarie sono normali",
+    "Glucocorticoidi in monoterapia"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Immunoglobuline e.v. (2 g/kg) più aspirina",
+   "explanation": "Le IVIG entro 10 giorni dall'esordio riducono gli aneurismi coronarici dal 25% circa a meno del 5%. Si associano all'aspirina. Negli aneurismi giganti (≥ 8 mm o Z ≥ 10) si aggiunge anticoagulazione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/04 · Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic": "Aortiti, coartazione e vasculiti dei grossi vasi",
+   "topic_number": 4
+  },
+  {
+   "id": "CAR-AOR-089",
+   "number": 89,
+   "question": "Uomo di 68 anni, fumatore, con dolore al polpaccio dopo 300 metri. Indice caviglia-braccio (ABI) destro 0,78, sinistro 1,02. Interpretazione?",
+   "options": [
+    "Ischemia critica a destra",
+    "Arteriopatia periferica a destra",
+    "Arteriopatia periferica bilaterale",
+    "Valori normali bilateralmente",
+    "Arteria non comprimibile a destra"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Arteriopatia periferica a destra",
+   "explanation": "ABI: 1,00-1,40 normale; 0,91-0,99 borderline; ≤ 0,90 arteriopatia periferica (PAD); > 1,40 arterie non comprimibili. Un ABI < 0,40 o una pressione alla caviglia < 50 mmHg orientano verso l'ischemia severa, ma la definizione di ischemia critica è clinica (dolore a riposo, lesioni) più emodinamica.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-090",
+   "number": 90,
+   "question": "Diabetico di 72 anni in dialisi, ulcera al 1° dito del piede destro. ABI destro 1,55. Indice alluce-braccio (TBI) 0,42, pressione all'alluce 28 mmHg. Interpretazione?",
+   "options": [
+    "ABI normale: l'ulcera è neuropatica pura",
+    "Valori compatibili con fistola artero-venosa a valle",
+    "Il TBI è inattendibile nel diabetico e va ignorato",
+    "Ischemia esclusa grazie all'ABI > 1,40",
+    "Arterie non comprimibili con ischemia significativa"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Arterie non comprimibili con ischemia significativa",
+   "explanation": "Calcificazione della media (Mönckeberg) in diabete e insufficienza renale → ABI falsamente alto (> 1,40). Si usa il TBI (patologico se < 0,70) e la pressione all'alluce (< 30 mmHg = ischemia che compromette la guarigione); utile anche la TcPO2 (< 30 mmHg).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-091",
+   "number": 91,
+   "question": "Misure: braccio destro 152 mmHg, braccio sinistro 134 mmHg; caviglia destra: tibiale posteriore 104 mmHg, pedidia 122 mmHg. Qual è l'ABI destro calcolato secondo il metodo più usato per la diagnosi?",
+   "options": [
+    "0,68",
+    "0,78",
+    "0,80",
+    "0,91",
+    "0,94"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "0,80",
+   "explanation": "ABI di ciascuna gamba = pressione più alta tra le due arterie della caviglia di quella gamba / pressione brachiale più alta tra le due braccia: 122/152 = 0,80. Usare il braccio con la pressione più bassa (134) sovrastima l'ABI (0,91). La differenza tra le braccia di 18 mmHg suggerisce inoltre una stenosi della succlavia sinistra.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-092",
+   "number": 92,
+   "question": "Uomo di 61 anni con claudicatio tipica al polpaccio sinistro dopo 200 m. ABI a riposo 0,96. Dopo test sul tappeto rotante, la pressione alla caviglia sinistra scende da 128 a 82 mmHg. Interpretazione?",
+   "options": [
+    "Arteriopatia periferica emodinamicamente significativa",
+    "Arteria non comprimibile",
+    "Stenosi del canale lombare",
+    "Test negativo: l'ABI a riposo è normale",
+    "Sindrome compartimentale cronica da sforzo"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Arteriopatia periferica emodinamicamente significativa",
+   "explanation": "Con ABI a riposo normale o borderline ma sintomi tipici, il test da sforzo è diagnostico se la pressione alla caviglia scende > 30 mmHg o l'ABI post-sforzo cala > 20%. Qui il calo è di 46 mmHg.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-093",
+   "number": 93,
+   "question": "Paziente con claudicatio a circa 150 m, senza dolore a riposo né lesioni trofiche. Stadio di Leriche-Fontaine?",
+   "options": [
+    "I",
+    "IIa",
+    "IIb",
+    "III",
+    "IV"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "IIb",
+   "explanation": "Fontaine: I asintomatico; IIa claudicatio > 200 m; IIb claudicatio < 200 m; III dolore a riposo; IV ulcere/gangrena. La classificazione di Rutherford va da 0 a 6 (1-3 claudicatio di crescente gravità, 4 dolore a riposo, 5 perdita tessutale minore, 6 maggiore).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-094",
+   "number": 94,
+   "question": "Quale dei seguenti valori conferma una compromissione emodinamica compatibile con ischemia cronica che minaccia l'arto (CLTI) in un paziente con dolore notturno a riposo?",
+   "options": [
+    "ABI 0,82",
+    "Pressione all'alluce 22 mmHg",
+    "Pressione alla caviglia 85 mmHg",
+    "TBI 0,75",
+    "TcPO2 al dorso del piede 48 mmHg"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Pressione all'alluce 22 mmHg",
+   "explanation": "Valori che supportano la CLTI: pressione alla caviglia < 50 mmHg, pressione all'alluce < 30 mmHg, TcPO2 < 30 mmHg, ABI < 0,40 (con limiti nei diabetici). Il dolore a riposo deve durare più di 2 settimane, migliorare con l'arto in declivio.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-095",
+   "number": 95,
+   "question": "Quale programma di esercizio è raccomandato nella claudicatio intermittens?",
+   "options": [
+    "Solo esercizi di forza per la parte superiore del corpo",
+    "Camminata libera senza indicazioni, 10 minuti al giorno",
+    "Bicicletta da camera 5 minuti, 1 volta a settimana",
+    "Riposo appena compare il dolore per non peggiorare l'ischemia",
+    "Supervisionato, 3 volte/settimana, per ≥ 12 settimane"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Supervisionato, 3 volte/settimana, per ≥ 12 settimane",
+   "explanation": "L'esercizio supervisionato (camminata fino a dolore moderato, poi pausa e ripresa) è raccomandato come prima linea: aumenta la distanza di cammino più dei farmaci. Se non disponibile, programmi strutturati a domicilio.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-096",
+   "number": 96,
+   "question": "Uomo di 70 anni con claudicatio limitante nonostante esercizio, e scompenso cardiaco con FE 35%. Si valuta l'aggiunta di cilostazolo. Cosa è corretto?",
+   "options": [
+    "Va associato a doppia antiaggregazione per aumentarne l'efficacia",
+    "È controindicato solo se FE < 20%",
+    "Il cilostazolo è controindicato nello scompenso cardiaco",
+    "Il cilostazolo è indicato: migliora anche la funzione ventricolare",
+    "È indicato al posto della statina"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Il cilostazolo è controindicato nello scompenso cardiaco",
+   "explanation": "Il cilostazolo (inibitore della fosfodiesterasi 3) migliora la distanza di marcia, ma è controindicato nello scompenso di qualsiasi grado (altri inibitori della PDE3 aumentavano la mortalità). Altre cautele: aritmie, sanguinamenti, associazione con più antitrombotici.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-097",
+   "number": 97,
+   "question": "In un paziente con arteriopatia periferica sintomatica, qual è il target di colesterolo LDL raccomandato dalle linee guida europee?",
+   "options": [
+    "< 116 mg/dL",
+    "< 100 mg/dL",
+    "< 70 mg/dL",
+    "< 55 mg/dL e riduzione ≥ 50%",
+    "< 40 mg/dL"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "< 55 mg/dL e riduzione ≥ 50%",
+   "explanation": "La PAD è una condizione a rischio cardiovascolare molto alto: LDL < 55 mg/dL e riduzione ≥ 50%. Si usa statina ad alta intensità, poi ezetimibe e, se serve, inibitori di PCSK9 (che nel trial FOURIER riducevano anche gli eventi agli arti).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-098",
+   "number": 98,
+   "question": "Uomo di 66 anni, PAD sintomatica, sottoposto 3 giorni fa ad angioplastica femoro-poplitea per claudicatio invalidante. Nessun sanguinamento pregresso, funzione renale normale, nessuna indicazione all'anticoagulazione. Quale terapia antitrombotica a lungo termine ha mostrato di ridurre gli eventi avversi maggiori agli arti e cardiovascolari?",
+   "options": [
+    "Apixaban 5 mg × 2 in monoterapia",
+    "Rivaroxaban 2,5 mg × 2 più aspirina",
+    "Doppia antiaggregazione (aspirina + ticagrelor) a vita",
+    "Solo clopidogrel 75 mg",
+    "Warfarin con INR 2-3 più aspirina"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Rivaroxaban 2,5 mg × 2 più aspirina",
+   "explanation": "Nel trial VOYAGER-PAD, dopo rivascolarizzazione degli arti inferiori, rivaroxaban 2,5 mg × 2 + aspirina ha ridotto ischemia acuta d'arto, amputazioni maggiori, infarto, ictus e morte CV rispetto alla sola aspirina, al prezzo di più sanguinamenti. Dopo angioplastica si può aggiungere clopidogrel per un breve periodo. Il warfarin + aspirina (WAVE) non dava benefici e aumentava i sanguinamenti.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-099",
+   "number": 99,
+   "question": "Uomo di 63 anni con riscontro casuale di ABI 0,85, asintomatico, senza altre malattie cardiovascolari note né diabete. Quale terapia antiaggregante è indicata?",
+   "options": [
+    "Aspirina 100 mg a tutti i pazienti con ABI < 0,90",
+    "Rivaroxaban 2,5 mg × 2 più aspirina",
+    "Clopidogrel 75 mg",
+    "Nessun antiaggregante di routine",
+    "Doppia antiaggregazione per 12 mesi"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Nessun antiaggregante di routine",
+   "explanation": "Nella PAD asintomatica isolata l'antiaggregazione di routine non ha mostrato benefici (studi AAA e POPADAD). Restano indicati statina, controllo dei fattori di rischio e stop al fumo. Si valuta l'antiaggregante se c'è malattia CV in altri distretti o rivascolarizzazione pregressa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-100",
+   "number": 100,
+   "question": "In un paziente con PAD sintomatica che necessita di singola antiaggregazione, quale affermazione è corretta?",
+   "options": [
+    "Aspirina e clopidogrel sono equivalenti in tutti i sottogruppi",
+    "La ticlopidina è il farmaco di prima scelta",
+    "Il clopidogrel può essere preferito all'aspirina",
+    "Il prasugrel è raccomandato come monoterapia",
+    "La doppia antiaggregazione a vita è standard dopo la diagnosi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Il clopidogrel può essere preferito all'aspirina",
+   "explanation": "Nel trial CAPRIE il clopidogrel era superiore all'aspirina nel sottogruppo con PAD (riduzione relativa degli eventi di circa il 24%): le linee guida ne considerano la preferenza. Il ticagrelor non è risultato superiore al clopidogrel (EUCLID).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-101",
+   "number": 101,
+   "question": "Uomo di 69 anni con ulcera non guarita al tallone e dolore a riposo da 2 mesi. Arteriografia: occlusione lunga della femorale superficiale e della poplitea, con buon run-off tibiale. Vena grande safena omolaterale di 4 mm, continua, utilizzabile. Rischio chirurgico medio. Quale strategia ha dimostrato risultati migliori?",
+   "options": [
+    "Angioplastica con pallone medicato, perché meno invasiva",
+    "Bypass con protesi in PTFE, preservando la safena per il cuore",
+    "Bypass femoro-poplitea distale con vena grande safena",
+    "Amputazione primaria sotto il ginocchio",
+    "Trattamento conservativo con prostanoidi e.v."
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Bypass femoro-poplitea distale con vena grande safena",
+   "explanation": "Nel trial BEST-CLI, nei pazienti con ischemia critica e una vena grande safena adeguata, il bypass chirurgico ha ridotto eventi maggiori all'arto o morte rispetto all'approccio endovascolare. La vena autologa ha pervietà nettamente migliore delle protesi sotto il ginocchio.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-102",
+   "number": 102,
+   "question": "Uomo di 52 anni, forte fumatore: dolore crampiforme a glutei e cosce durante il cammino, disfunzione erettile, polsi femorali assenti bilateralmente. Diagnosi più probabile?",
+   "options": [
+    "Occlusione aorto-iliaca (sindrome di Leriche)",
+    "Trombosi venosa iliaca bilaterale",
+    "Arteriopatia femoro-poplitea bilaterale",
+    "Stenosi del canale lombare",
+    "Sindrome da intrappolamento della poplitea"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Occlusione aorto-iliaca (sindrome di Leriche)",
+   "explanation": "Triade di Leriche: claudicatio di glutei e cosce, disfunzione erettile, polsi femorali assenti/ridotti. Il trattamento oggi è spesso endovascolare (stent dei \"kissing\" iliaci o ricostruzione della biforcazione) oppure bypass aorto-bifemorale nelle lesioni estese.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-103",
+   "number": 103,
+   "question": "Eco-color Doppler della femorale superficiale: velocità di picco sistolico 330 cm/s nel punto di stenosi, 95 cm/s nel segmento a monte; a valle onda monofasica smorzata. Interpretazione?",
+   "options": [
+    "Stenosi < 30%, non significativa",
+    "Fistola artero-venosa",
+    "Stenosi emodinamicamente significativa (> 50%)",
+    "Reperto normale: le velocità femorali arrivano a 350 cm/s",
+    "Occlusione completa"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Stenosi emodinamicamente significativa (> 50%)",
+   "explanation": "Il rapporto tra le velocità di picco (330/95 ≈ 3,5) > 2-2,5 indica stenosi ≥ 50% (> 3,5-4 suggerisce ≥ 70-75%). L'onda a valle diventa monofasica e \"tardus-parvus\". Nella femorale normale l'onda è trifasica con velocità circa 70-110 cm/s.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-104",
+   "number": 104,
+   "question": "Quale morfologia dell'onda Doppler arteriosa è normale in un'arteria periferica a riposo (ad alta resistenza)?",
+   "options": [
+    "Trifasica",
+    "Monofasica smorzata con tempo di accelerazione prolungato",
+    "Flusso continuo con alta componente diastolica",
+    "Flusso \"to-and-fro\" in un collo vascolare",
+    "Assenza di segnale"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Trifasica",
+   "explanation": "Nelle arterie degli arti a riposo l'onda è trifasica (picco anterogrado, breve reflusso protodiastolico, piccola componente anterograda). Diventa bifasica e poi monofasica a valle di stenosi significative. Il flusso continuo con alta diastole è tipico dei distretti a bassa resistenza (renali, carotide interna) o dell'iperemia; il \"to-and-fro\" è tipico del collo dello pseudoaneurisma.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-105",
+   "number": 105,
+   "question": "Diabetico di 64 anni: piede destro caldo, edematoso, con ascesso plantare fluttuante, crepitio sottocutaneo, febbre 39 °C, leucociti 21.000/mm³. Polsi pedidi non palpabili; ABI non eseguibile. Qual è la prima priorità?",
+   "options": [
+    "Amputazione sopra il ginocchio in urgenza",
+    "Arteriografia e rivascolarizzazione prima di toccare il piede",
+    "Drenaggio urgente, poi rivascolarizzazione",
+    "Antibiotici per os e controllo ambulatoriale a 1 settimana",
+    "Ossigenoterapia iperbarica come primo trattamento"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Drenaggio urgente, poi rivascolarizzazione",
+   "explanation": "Piede diabetico con infezione grave (ascesso, gas, sepsi): il primo tempo è il controllo dell'infezione (drenaggio/debridement entro poche ore), poi la valutazione e la rivascolarizzazione rapida, spesso nella stessa degenza. Ritardare il drenaggio per l'imaging vascolare aumenta il rischio di amputazione maggiore.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-106",
+   "number": 106,
+   "question": "Paziente con ulcera ischemica superficiale non guarita della punta del 2° dito, senza gangrena estesa. Categoria di Rutherford?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "5",
+   "explanation": "Rutherford: 0 asintomatico; 1-3 claudicatio lieve-moderata-severa; 4 dolore a riposo; 5 perdita tessutale minore (ulcera non guarita, gangrena focale); 6 perdita tessutale maggiore (oltre il livello transmetatarsale). Le categorie 4-6 = ischemia critica/CLTI.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-107",
+   "number": 107,
+   "question": "Uomo di 66 anni con claudicatio e infarto pregresso, in terapia con bisoprololo. Un collega propone di sospenderlo per l'arteriopatia. Cosa è corretto?",
+   "options": [
+    "Va sospeso solo nei pazienti con ABI < 0,70",
+    "Va sospeso: i beta-bloccanti peggiorano la claudicatio",
+    "Va dimezzato e associato a cilostazolo",
+    "Va sostituito con un calcio-antagonista diidropiridinico",
+    "I beta-bloccanti non sono controindicati nella PAD"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "I beta-bloccanti non sono controindicati nella PAD",
+   "explanation": "Metanalisi e trial non mostrano peggioramento della claudicatio con i beta-bloccanti cardioselettivi; vanno mantenuti se c'è un'indicazione (infarto pregresso, scompenso, aritmie). Per l'ipertensione nella PAD si preferiscono ACE-inibitori o sartani.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-108",
+   "number": 108,
+   "question": "Uomo di 34 anni, fumatore di 30 sigarette/die. Ulcere dolorose ai polpastrelli delle mani e di alcune dita dei piedi, episodi di tromboflebite superficiale migrante, fenomeno di Raynaud. Arteriografia: occlusioni segmentarie dei vasi distali con collaterali \"a cavatappi\", arterie prossimali indenni. Qual è l'unico intervento che modifica la prognosi?",
+   "options": [
+    "Astensione completa dal tabacco",
+    "Bypass distale con vena safena",
+    "Anticoagulazione orale",
+    "Glucocorticoidi ad alte dosi e iloprost e.v. per cicli",
+    "Simpaticectomia lombare"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Astensione completa dal tabacco",
+   "explanation": "Tromboangioite obliterante (morbo di Buerger): giovani fumatori, vasi di piccolo e medio calibro distali, tromboflebite migrante, collaterali a cavatappi. Solo l'astensione completa da tabacco in ogni forma (anche cannabis, nicotina) riduce il rischio di amputazione; il bypass è raramente fattibile.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-109",
+   "number": 109,
+   "question": "Calciatore di 22 anni con claudicatio del polpaccio destro durante la corsa. Polsi periferici presenti a riposo; i polsi pedidi scompaiono con la flessione plantare attiva contro resistenza. Diagnosi più probabile?",
+   "options": [
+    "Trombosi venosa profonda",
+    "Intrappolamento della poplitea",
+    "Arteriopatia aterosclerotica precoce",
+    "Malattia cistica avventiziale della poplitea",
+    "Sindrome compartimentale cronica da sforzo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Intrappolamento della poplitea",
+   "explanation": "Nella sindrome da intrappolamento la poplitea viene compressa dal gemello mediale (o da bande fibrose) durante la flessione plantare attiva o la dorsiflessione passiva. Con il tempo può provocare stenosi, aneurisma o trombosi: si tratta con la sezione chirurgica dell'inserzione muscolare.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-110",
+   "number": 110,
+   "question": "Paziente con claudicatio a 300 metri, in terapia medica ottimale e con esercizio supervisionato da 6 settimane, migliorato del 30%. Chiede un'angioplastica. Cosa è corretto?",
+   "options": [
+    "Si valuta dopo almeno 3 mesi di terapia ed esercizio",
+    "La rivascolarizzazione è indicata subito per prevenire l'amputazione",
+    "L'angioplastica è indicata per ridurre la mortalità cardiovascolare",
+    "La rivascolarizzazione è indicata per tutti i pazienti con ABI < 0,90",
+    "Non è mai indicata nella claudicatio"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Si valuta dopo almeno 3 mesi di terapia ed esercizio",
+   "explanation": "Nella claudicatio il rischio di amputazione è basso (circa 1-2% a 5 anni): la rivascolarizzazione serve a migliorare la qualità di vita, e si considera dopo almeno 3 mesi di terapia ottimale ed esercizio, se la limitazione persiste e l'anatomia è favorevole. Non riduce la mortalità.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-111",
+   "number": 111,
+   "question": "Uomo di 70 anni con dolore e formicolio alle cosce camminando. Il dolore migliora solo sedendosi o piegandosi in avanti, peggiora scendendo le scale, compare anche stando in piedi a lungo. Polsi presenti, ABI 1,08 a riposo e dopo sforzo invariato. Diagnosi più probabile?",
+   "options": [
+    "Arteriopatia aorto-iliaca",
+    "Insufficienza venosa cronica",
+    "Stenosi del canale lombare",
+    "Arteriopatia diabetica distale",
+    "Sindrome compartimentale cronica"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Stenosi del canale lombare",
+   "explanation": "La pseudoclaudicatio neurogena peggiora in estensione lombare (in discesa, in piedi fermo) e migliora con la flessione (seduto, piegato in avanti, salendo, in bicicletta); il dolore arterioso invece si risolve rapidamente stando fermi in piedi e compare a una distanza abbastanza costante. ABI normale anche dopo sforzo esclude un'ischemia significativa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Ragionamento",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-112",
+   "number": 112,
+   "question": "Paziente diabetico di tipo 2 con PAD sintomatica e HbA1c 8,1% in metformina. Quale classe aggiuntiva ha dimostrato benefici cardiovascolari e renali in questa popolazione?",
+   "options": [
+    "Acarbosio",
+    "Pioglitazone ad alte dosi come prima scelta",
+    "Insulina basale come prima aggiunta obbligatoria",
+    "Sulfoniluree",
+    "Agonisti del recettore GLP-1 o inibitori SGLT2"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Agonisti del recettore GLP-1 o inibitori SGLT2",
+   "explanation": "Nei diabetici con malattia aterosclerotica (PAD compresa) si raccomandano farmaci con beneficio CV dimostrato: SGLT2-inibitori e GLP-1 RA (la semaglutide ha migliorato anche la distanza di cammino nel trial STRIDE). Nei pazienti con ulcere e ischemia critica si usa cautela con alcuni SGLT2 (segnale di amputazioni con canagliflozin).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "05 · Arteriopatia periferica degli arti inferiori",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/05 · Arteriopatia periferica degli arti inferiori",
+   "topic": "Arteriopatia periferica degli arti inferiori",
+   "topic_number": 5
+  },
+  {
+   "id": "CAR-AOR-113",
+   "number": 113,
+   "question": "Donna di 74 anni con dolore improvviso alla gamba sinistra da 4 ore. Piede freddo e pallido, ipoestesia fino a metà piede, lieve debolezza della dorsiflessione. Doppler: segnale arterioso pedidio assente, segnale venoso presente. Classe di Rutherford e gestione?",
+   "options": [
+    "I: arto vitale, terapia con eparina e programmazione elettiva",
+    "IIa: marginalmente minacciato, trombolisi con cateteri nelle prossime 24-48 ore",
+    "IIb: immediatamente minacciato, rivascolarizzazione immediata",
+    "III: irreversibile, amputazione primaria",
+    "IIa: solo eparina e osservazione"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "IIb: immediatamente minacciato, rivascolarizzazione immediata",
+   "explanation": "Rutherford ALI: I vitale (nessun deficit, segnale arterioso udibile); IIa marginalmente minacciato (deficit sensitivo minimo alle dita, nessun deficit motorio); IIb immediatamente minacciato (sensitivo oltre le dita, dolore a riposo, deficit motorio lieve-moderato) → rivascolarizzazione immediata; III irreversibile (anestesia profonda, paralisi, rigidità, nessun segnale venoso).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-114",
+   "number": 114,
+   "question": "Uomo di 80 anni trovato a casa dopo 30 ore dall'esordio di dolore all'arto inferiore destro. Arto marmorizzato con chiazze fisse, polpaccio duro e rigido, paralisi del piede, anestesia completa, nessun segnale Doppler né arterioso né venoso. Gestione?",
+   "options": [
+    "Embolectomia urgente con fasciotomia",
+    "Bypass femoro-distale",
+    "Eparina e rivalutazione a 24 ore",
+    "Trombolisi locoregionale con cateteri",
+    "Amputazione primaria"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Amputazione primaria",
+   "explanation": "Classe III (irreversibile): paralisi, rigor, chiazze fisse non sbiancabili, nessun segnale venoso. La rivascolarizzazione rilascerebbe in circolo potassio, mioglobina e acidi con rischio di morte da sindrome da riperfusione, senza recuperare l'arto.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-115",
+   "number": 115,
+   "question": "Quale insieme di reperti orienta verso un'occlusione EMBOLICA piuttosto che trombotica in situ?",
+   "options": [
+    "Esordio graduale, claudicatio pregressa, polsi controlaterali assenti",
+    "FA, esordio brusco, polsi controlaterali normali",
+    "Ischemia di gravità lieve-moderata per buoni collaterali",
+    "Pregresso bypass protesico femoro-popliteo",
+    "Calcificazioni diffuse, circoli collaterali ben sviluppati all'angio-TC"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "FA, esordio brusco, polsi controlaterali normali",
+   "explanation": "Embolia: fonte (FA, infarto recente, aneurisma), esordio brusco, quadro severo (assenza di collaterali), arterie controlaterali sane; sede tipica biforcazione femorale comune → embolectomia con catetere di Fogarty. Trombosi in situ: storia di claudicatio, PAD controlaterale, collaterali, spesso approccio endovascolare/trombolisi o bypass.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-116",
+   "number": 116,
+   "question": "Ischemia acuta d'arto appena diagnosticata, senza controindicazioni. Qual è il primo provvedimento farmacologico?",
+   "options": [
+    "Trombolisi sistemica con alteplase",
+    "Fondaparinux sottocute",
+    "Prostanoidi e.v.",
+    "Aspirina 300 mg e attesa dell'imaging",
+    "Eparina non frazionata e.v. in bolo"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Eparina non frazionata e.v. in bolo",
+   "explanation": "Eparina non frazionata e.v. in bolo (es. 5000 UI o 80 UI/kg) subito, per evitare la propagazione del trombo; poi imaging o direttamente rivascolarizzazione in base alla classe. La trombolisi sistemica non è indicata: si usa solo per via locoregionale con catetere.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Linee guida e valori",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-117",
+   "number": 117,
+   "question": "Dopo embolectomia femoro-poplitea per ischemia da 9 ore, il paziente riferisce dolore intenso alla gamba, aggravato dall'estensione passiva delle dita; compartimento anteriore teso. PA 120/60. Pressione nel compartimento anteriore 38 mmHg. Interpretazione?",
+   "options": [
+    "Fasciotomia dei quattro compartimenti della gamba in urgenza",
+    "Embolia ricorrente: nuova embolectomia",
+    "Edema da riperfusione: elevare l'arto e attendere 24 ore",
+    "Trombosi venosa profonda: eparina a dose piena",
+    "Normale: la soglia per la fasciotomia è 60 mmHg"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Fasciotomia dei quattro compartimenti della gamba in urgenza",
+   "explanation": "Dopo riperfusione l'edema muscolare aumenta la pressione nei compartimenti. Indicazione alla fasciotomia: pressione > 30 mmHg o differenza tra PA diastolica e pressione del compartimento < 30 mmHg (60 − 38 = 22). Si aprono tutti e 4 i compartimenti della gamba. Il polso pedidio può restare presente.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-118",
+   "number": 118,
+   "question": "Dopo rivascolarizzazione di un'ischemia acuta di 12 ore, gli esami mostrano: K+ 6,8 mEq/L, CK 48.000 U/L, pH 7,22, urine color \"coca-cola\" con stick positivo per sangue ma pochi eritrociti al microscopio. Interpretazione?",
+   "options": [
+    "Reazione trasfusionale",
+    "Sindrome da riperfusione con rabdomiolisi",
+    "Coagulazione intravascolare disseminata da sepsi",
+    "Emolisi da catetere di Fogarty",
+    "Insufficienza renale pre-renale semplice"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Sindrome da riperfusione con rabdomiolisi",
+   "explanation": "Riperfusione di muscolo ischemico: rilascio di potassio, acidi, mioglobina (urina scura, stick positivo per \"sangue\" senza eritrociti) → iperkaliemia, acidosi, insufficienza renale acuta mioglobinurica e aritmie. Si trattano l'iperkaliemia, l'acidosi, si idrata intensamente; se il danno muscolare è esteso si considera l'amputazione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-119",
+   "number": 119,
+   "question": "Uomo di 71 anni, 3 settimane dopo coronarografia: dita dei piedi violacee e dolenti con polsi pedidi palpabili, livedo reticularis, creatinina da 1,1 a 2,6 mg/dL, eosinofili 9%, C3 ridotto. Diagnosi e gestione?",
+   "options": [
+    "Ateroembolia: statina, niente anticoagulanti",
+    "Vasculite ANCA-associata: ciclofosfamide",
+    "Nefropatia da contrasto: idratazione",
+    "Trombosi venosa profonda bilaterale",
+    "Embolia trombotica cardiaca: anticoagulazione"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ateroembolia: statina, niente anticoagulanti",
+   "explanation": "Ateroembolismo dopo manovre endovascolari: \"blue toe\" con polsi presenti, livedo, insufficienza renale subacuta (settimane, non 48-72 ore come da contrasto), eosinofilia, ipocomplementemia; alla biopsia cristalli di colesterolo (\"clefts\"). Terapia di supporto, statina, antiaggregante; anticoagulanti e trombolitici sono sconsigliati.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-120",
+   "number": 120,
+   "question": "Uomo di 68 anni con aneurisma della poplitea destra di 24 mm, con trombo murale, asintomatico. Popliteo sinistro 18 mm. Gestione?",
+   "options": [
+    "Riparazione bilaterale immediata",
+    "Solo anticoagulazione orale",
+    "Riparazione a destra e ricerca di AAA",
+    "Sorveglianza a destra fino a 30 mm",
+    "Nessun intervento in assenza di sintomi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Riparazione a destra e ricerca di AAA",
+   "explanation": "L'aneurisma popliteo rompe raramente ma si complica con trombosi ed embolizzazione distale (ischemia acuta con alto rischio di amputazione). Si ripara se ≥ 20 mm o con trombo; è bilaterale in circa il 50% dei casi e si associa ad AAA in circa il 30-50%: va cercato. Il controlaterale di 18 mm si sorveglia.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-121",
+   "number": 121,
+   "question": "Uomo di 73 anni con ischemia acuta classe IIa da trombosi di un aneurisma popliteo noto. Angiografia: occlusione della poplitea e di tutti e tre i vasi tibiali, nessun vaso ricevente visibile per un bypass. Strategia?",
+   "options": [
+    "Stent ricoperto della poplitea come primo intervento, senza run-off",
+    "Trombolisi con catetere, poi bypass",
+    "Solo eparina per 3 mesi",
+    "Amputazione primaria",
+    "Bypass femoro-poplitea su una tibiale a caso"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Trombolisi con catetere, poi bypass",
+   "explanation": "Nella trombosi di un aneurisma popliteo con run-off tibiale occluso, la trombolisi intra-arteriosa (se l'arto tollera il tempo necessario: classe I-IIa) può riaprire i vasi di efflusso e permettere poi un bypass con buona pervietà. Nella classe IIb serve un intervento chirurgico immediato (con trombectomia e trombolisi intra-operatoria).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-122",
+   "number": 122,
+   "question": "Due giorni dopo una coronarografia per via femorale destra: massa pulsante all'inguine con soffio sistolico. Eco-color Doppler: sacca di 3 cm con flusso vorticoso \"yin-yang\" e flusso bidirezionale \"to-and-fro\" in un collo stretto che la collega all'arteria femorale comune. Gestione di prima scelta?",
+   "options": [
+    "Iniezione di trombina eco-guidata",
+    "Riparazione chirurgica urgente",
+    "Embolizzazione con spirali della femorale comune",
+    "Anticoagulazione",
+    "Sola osservazione: si chiude sempre da sola"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Iniezione di trombina eco-guidata",
+   "explanation": "Pseudoaneurisma femorale iatrogeno: flusso \"yin-yang\" nella sacca e \"to-and-fro\" nel collo. Se ≥ 2-3 cm o sintomatico, il trattamento di prima scelta è l'iniezione eco-guidata di trombina (successo > 90%); la chirurgia per infezione, rapida espansione, ischemia cutanea, compressione nervosa o fallimento. I piccoli (< 2 cm) possono chiudersi spontaneamente.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-123",
+   "number": 123,
+   "question": "Quale delle seguenti condizioni è una controindicazione alla trombolisi locoregionale con catetere in un'ischemia acuta d'arto?",
+   "options": [
+    "Diabete mellito",
+    "Pregresso bypass femoro-popliteo trombizzato da 10 giorni",
+    "Età > 75 anni",
+    "Ictus ischemico 3 settimane prima",
+    "Fibrillazione atriale"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Ictus ischemico 3 settimane prima",
+   "explanation": "Controindicazioni maggiori: sanguinamento attivo, ictus recente (in genere entro 2 mesi), neurochirurgia o trauma cranico recenti (3 mesi), chirurgia maggiore o trauma negli ultimi 10-14 giorni, ipertensione non controllata. La trombosi di un bypass è anzi un'indicazione frequente alla trombolisi.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-124",
+   "number": 124,
+   "question": "Donna di 79 anni con fibrillazione atriale non anticoagulata: dolore improvviso a entrambi gli arti inferiori, arti pallidi e freddi fino alle cosce, polsi femorali assenti bilateralmente, ipostenia bilaterale. Angio-TC: occlusione della biforcazione aortica, aorta toracica normale. Trattamento?",
+   "options": [
+    "Bypass aorto-bifemorale in elezione",
+    "Embolectomia bilaterale femorale",
+    "Amputazione bilaterale",
+    "Trombolisi sistemica",
+    "Eparina e osservazione per 24 ore"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Embolectomia bilaterale femorale",
+   "explanation": "Embolo \"a cavaliere\" della biforcazione aortica (spesso da FA): ischemia bilaterale grave, anche con deficit motori che possono simulare una lesione midollare. Si tratta con embolectomia bilaterale per via femorale, rapida. L'angio-TC ha escluso la dissezione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-125",
+   "number": 125,
+   "question": "Dopo embolectomia per ischemia acuta di origine embolica in un paziente in ritmo sinusale, cosa va fatto?",
+   "options": [
+    "Coronarografia in tutti i casi",
+    "Ricerca della fonte embolica",
+    "Nulla: l'embolia è un evento singolo",
+    "Solo aspirina a vita",
+    "Doppler venoso degli arti superiori"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Ricerca della fonte embolica",
+   "explanation": "Serve sempre una ricerca della fonte: fibrillazione atriale parossistica (monitoraggio ECG prolungato), trombi ventricolari (infarto recente, cardiomiopatia), trombi atriali, valvulopatie, endocardite, trombi o placche aortiche, aneurismi (poplitei, femorali), embolia paradossa. La terapia dipende dalla causa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-126",
+   "number": 126,
+   "question": "Nuotatrice di 27 anni: freddo e pallore al braccio destro, piccole lesioni ischemiche alle dita della mano destra. Rx: costa cervicale destra. Eco-color Doppler: dilatazione post-stenotica dell'arteria succlavia con trombo murale, che peggiora con l'abduzione del braccio. Diagnosi?",
+   "options": [
+    "Arterite di Takayasu",
+    "Sindrome da furto della succlavia",
+    "Malattia di Buerger",
+    "Stretto toracico arterioso",
+    "Fenomeno di Raynaud primario"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Stretto toracico arterioso",
+   "explanation": "La forma arteriosa della sindrome dello stretto toracico (rara, spesso con costa cervicale) provoca stenosi della succlavia, dilatazione post-stenotica/aneurisma e microembolie distali. Si trattano la decompressione (resezione della costa cervicale/prima costa) e la ricostruzione arteriosa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/06 · Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic": "Ischemia acuta d'arto, embolie e aneurismi periferici",
+   "topic_number": 6
+  },
+  {
+   "id": "CAR-AOR-127",
+   "number": 127,
+   "question": "Eco-color Doppler della carotide interna sinistra: velocità di picco sistolico 280 cm/s, velocità telediastolica 125 cm/s, rapporto carotide interna/comune 4,8; placca ipoecogena. Grado di stenosi stimato?",
+   "options": [
+    "< 50%",
+    "50-69%",
+    "≥ 70%",
+    "Occlusione completa",
+    "Quasi occlusione con collasso distale"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "≥ 70%",
+   "explanation": "Criteri di consenso (stenosi secondo NASCET): < 50% PSV < 125 cm/s, rapporto < 2; 50-69% PSV 125-230, rapporto 2-4, EDV 40-100; ≥ 70% PSV > 230, rapporto > 4, EDV > 100. Nella quasi occlusione le velocità possono essere paradossalmente basse.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-128",
+   "number": 128,
+   "question": "Eco-color Doppler della carotide interna destra: PSV 160 cm/s, EDV 55 cm/s, rapporto carotide interna/comune 2,6. Grado di stenosi stimato?",
+   "options": [
+    "< 50%",
+    "50-69%",
+    "≥ 70%",
+    "Occlusione",
+    "Quasi occlusione"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "50-69%",
+   "explanation": "PSV tra 125 e 230 cm/s, rapporto 2-4 ed EDV 40-100 cm/s corrispondono a stenosi del 50-69% secondo NASCET. In caso di dubbio o prima di un intervento si conferma con angio-TC o angio-RM.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-129",
+   "number": 129,
+   "question": "Uomo di 70 anni con TIA (afasia e debolezza della mano destra per 20 minuti) 5 giorni fa. Stenosi della carotide interna sinistra del 75% (NASCET) confermata con angio-TC. Rischio chirurgico basso. Quale strategia?",
+   "options": [
+    "Endoarteriectomia carotidea il prima possibile, entro 14 giorni",
+    "Endoarteriectomia entro 3 mesi, dopo stabilizzazione della placca",
+    "Stenting carotideo in elezione a 6 mesi",
+    "Solo terapia medica ottimale",
+    "Doppia antiaggregazione e controllo eco a 6 mesi"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Endoarteriectomia carotidea il prima possibile, entro 14 giorni",
+   "explanation": "Nelle stenosi sintomatiche 70-99% l'endoarteriectomia ha il massimo beneficio se fatta presto (idealmente entro 14 giorni, anche prima): il rischio di recidiva è massimo nei primi giorni. Il rischio procedurale di ictus/morte deve essere < 6%.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-130",
+   "number": 130,
+   "question": "Uomo di 66 anni con amaurosi fugace a destra 10 giorni fa. Stenosi carotidea interna destra del 60% (NASCET), placca irregolare. Cosa è corretto?",
+   "options": [
+    "Rivalutare quando la stenosi supera l'80%",
+    "Nessun intervento: la chirurgia serve solo sopra il 70%",
+    "Stenting immediato, preferibile in tutte le stenosi 50-69%",
+    "Solo anticoagulazione orale",
+    "Considerare l'endoarteriectomia"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Considerare l'endoarteriectomia",
+   "explanation": "Nelle stenosi sintomatiche 50-69% l'endoarteriectomia dà un beneficio minore ma presente (maggiore negli uomini, negli eventi emisferici e quando fatta presto). Si considera con rischio procedurale basso, sempre con terapia medica ottimale.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-131",
+   "number": 131,
+   "question": "Uomo di 68 anni, asintomatico, stenosi della carotide interna sinistra del 75% (NASCET), stabile da 3 anni. RM cerebrale senza infarti silenti, placca senza emorragia intraplacca alla RM, riserva cerebrovascolare normale. Aspettativa di vita > 5 anni. Gestione più appropriata?",
+   "options": [
+    "Doppia antiaggregazione (aspirina + ticagrelor) a vita",
+    "Anticoagulazione orale",
+    "Endoarteriectomia: tutte le stenosi asintomatiche ≥ 60% vanno operate",
+    "Terapia medica ottimale e sorveglianza",
+    "Stenting carotideo profilattico"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Terapia medica ottimale e sorveglianza",
+   "explanation": "Con la terapia medica moderna il rischio di ictus nelle stenosi asintomatiche è basso (< 1-2%/anno). La rivascolarizzazione si considera (rischio procedurale < 3%, aspettativa di vita > 5 anni) se ci sono caratteristiche di alto rischio: infarti silenti omolaterali, progressione della stenosi, placca grande o ipoecogena, emorragia intraplacca, microembolie al Doppler transcranico, ridotta riserva cerebrovascolare.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-132",
+   "number": 132,
+   "question": "Confronto tra endoarteriectomia (CEA) e stenting carotideo (CAS) nelle stenosi sintomatiche: quale affermazione è corretta?",
+   "options": [
+    "Le due procedure hanno identico profilo di complicanze",
+    "Il CAS dà più ictus, specie oltre i 70 anni",
+    "La CEA è controindicata oltre i 75 anni",
+    "Il CAS ha meno ictus periprocedurali in tutte le fasce d'età",
+    "Il CAS è preferibile se la placca è molto calcifica e l'arco aortico è tortuoso"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Il CAS dà più ictus, specie oltre i 70 anni",
+   "explanation": "Nei trial (CREST, ICSS, EVA-3S) il CAS ha più ictus periprocedurali, specie negli anziani (arco tortuoso e calcifico, placche fragili), mentre la CEA ha più infarti e lesioni dei nervi cranici. La CEA è preferita nei pazienti sintomatici, soprattutto > 70 anni; il CAS si riserva a collo \"ostile\" (radioterapia, ristenosi, stenosi alta).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-133",
+   "number": 133,
+   "question": "Donna di 72 anni, terza giornata dopo endoarteriectomia della carotide destra per stenosi del 90%: cefalea intensa frontotemporale destra, crisi convulsiva focale, PA 195/105. TC: edema della sostanza bianca dell'emisfero destro, nessuna emorragia. Interpretazione e priorità?",
+   "options": [
+    "Ictus ischemico da trombosi della carotide operata: trombolisi",
+    "Encefalite: aciclovir",
+    "Emicrania: triptano",
+    "Sindrome da iperperfusione: stretto controllo della PA",
+    "Dissezione carotidea: anticoagulazione"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Sindrome da iperperfusione: stretto controllo della PA",
+   "explanation": "Dopo la rimozione di una stenosi serrata, il letto vascolare cerebrale ha perso l'autoregolazione: il flusso aumenta molto → cefalea omolaterale, convulsioni, edema e rischio di emorragia cerebrale. Il cardine è il controllo rigoroso della PA (evitando antitrombotici aggiuntivi); più frequente dopo stenosi critiche o con controlaterale occlusa.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-134",
+   "number": 134,
+   "question": "Dopo endoarteriectomia carotidea sinistra, alla protrusione la lingua devia verso sinistra; il paziente ha difficoltà a gestire il bolo. Quale nervo è stato lesionato?",
+   "options": [
+    "Nervo ipoglosso destro",
+    "Nervo ipoglosso sinistro",
+    "Nervo glossofaringeo sinistro",
+    "Ramo marginale mandibolare del faciale",
+    "Nervo vago sinistro"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Nervo ipoglosso sinistro",
+   "explanation": "La lesione dell'ipoglosso provoca deviazione della lingua verso il lato leso (il genioglosso sano spinge dall'altra parte). Altri nervi a rischio nella CEA: vago/laringeo ricorrente (disfonia), ramo marginale del faciale (asimmetria della bocca), laringeo superiore.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-135",
+   "number": 135,
+   "question": "Uomo di 69 anni con TIA. Angio-TC: carotide interna sinistra con stenosi serrata all'origine e, a valle, un lume filiforme, sottile e collassato (\"string sign\") con calibro ridotto rispetto alla controlaterale. Quale affermazione è corretta?",
+   "options": [
+    "Stenosi del 99% con massimo beneficio dall'endoarteriectomia urgente",
+    "Displasia fibromuscolare",
+    "Dissezione: anticoagulazione obbligatoria",
+    "Quasi occlusione: in genere terapia medica",
+    "Occlusione cronica: indicazione allo stenting"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Quasi occlusione: in genere terapia medica",
+   "explanation": "Nella quasi occlusione con collasso del lume distale (riduzione del calibro della carotide interna a valle), la stenosi non si misura con il metodo NASCET e nei trial il beneficio della chirurgia era piccolo o assente. Molti centri preferiscono la terapia medica, con eccezioni per pazienti con recidive.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-136",
+   "number": 136,
+   "question": "Donna di 41 anni, dolore cervicale sinistro dopo una seduta di manipolazione cervicale, acufene pulsante, ptosi e miosi sinistre senza anidrosi del volto; poi TIA con disartria. Esame diagnostico e terapia?",
+   "options": [
+    "Angio-RM/TC del collo e antitrombotici",
+    "Puntura lombare per emorragia subaracnoidea",
+    "TC cerebrale e trombolisi senza ulteriori indagini",
+    "Ecocardiogramma transesofageo per forame ovale pervio",
+    "Endoarteriectomia urgente"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Angio-RM/TC del collo e antitrombotici",
+   "explanation": "Dissezione della carotide interna: dolore cervicale/facciale, Horner parziale (manca l'anidrosi facciale perché le fibre sudoripare seguono la carotide esterna), acufene pulsante, eventi ischemici. Nei trial (CADISS, TREAT-CAD) antiaggreganti e anticoagulanti hanno efficacia simile; si sceglie caso per caso.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-137",
+   "number": 137,
+   "question": "Uomo di 64 anni con vertigini e offuscamento visivo durante lo sforzo con il braccio sinistro (lavori sopra la testa). PA braccio destro 150/85, sinistro 115/75. Eco-color Doppler: flusso invertito nell'arteria vertebrale sinistra. Diagnosi?",
+   "options": [
+    "Sindrome da furto della succlavia sinistra",
+    "Sindrome dello stretto toracico venoso",
+    "Dissezione dell'arteria vertebrale",
+    "Stenosi della carotide interna sinistra",
+    "Stenosi dell'arteria vertebrale destra"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Sindrome da furto della succlavia sinistra",
+   "explanation": "La stenosi/occlusione della succlavia prossimale all'origine della vertebrale fa invertire il flusso vertebrale (il braccio \"ruba\" sangue al circolo posteriore), soprattutto durante l'esercizio del braccio. Una differenza pressoria tra le braccia > 15 mmHg suggerisce la stenosi. Si tratta solo se sintomatica (angioplastica/stent o bypass carotido-succlavio).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-138",
+   "number": 138,
+   "question": "Uomo di 72 anni con perdita transitoria della vista dall'occhio destro \"come una tendina che scende\", durata 3 minuti. Al fondo oculare: piccolo frammento giallo-brillante a una biforcazione arteriolare retinica. Primo esame da richiedere?",
+   "options": [
+    "Elettroencefalogramma",
+    "Eco-color Doppler carotideo",
+    "Puntura lombare",
+    "Campimetria computerizzata",
+    "RM cerebrale con gadolinio"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Eco-color Doppler carotideo",
+   "explanation": "Amaurosi fugace con placca di Hollenhorst (embolo di colesterolo) = embolia dalla carotide omolaterale fino a prova contraria: è un TIA retinico e si gestisce come un TIA, con studio urgente delle carotidi (oltre a ECG/monitoraggio ritmo).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "07 · Carotidi e vasi epiaortici",
+    "Interpretazione esami",
+    "Difficoltà ★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/07 · Carotidi e vasi epiaortici",
+   "topic": "Carotidi e vasi epiaortici",
+   "topic_number": 7
+  },
+  {
+   "id": "CAR-AOR-139",
+   "number": 139,
+   "question": "Donna di 79 anni con fibrillazione atriale: dolore addominale violento da 3 ore, addome trattabile all'esame (\"dolore sproporzionato rispetto all'obiettività\"). Angio-TC: difetto di riempimento nella mesenterica superiore a circa 6 cm dall'origine, con primo tratto pervio; anse del digiuno prossimale normali. Interpretazione?",
+   "options": [
+    "Trombosi della mesenterica superiore su placca ostiale",
+    "Trombosi venosa mesenterica",
+    "Ischemia mesenterica non occlusiva",
+    "Embolia della mesenterica superiore",
+    "Dissezione isolata della mesenterica superiore"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Embolia della mesenterica superiore",
+   "explanation": "L'embolo si ferma tipicamente a qualche centimetro dall'origine, spesso dopo l'emergenza delle prime digiunali/colica media: il digiuno prossimale e parte del colon trasverso sono risparmiati. La trombosi colpisce invece l'origine (placca ostiale) e coinvolge l'intero territorio. Terapia: rivascolarizzazione (embolectomia/endovascolare) e valutazione della vitalità intestinale (spesso second look).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-140",
+   "number": 140,
+   "question": "Uomo di 70 anni, terza giornata dopo chirurgia cardiaca, in noradrenalina a dosi alte per shock: distensione addominale, lattati in aumento, sanguinamento rettale. Angiografia: mesenterica superiore pervia all'origine, con restringimenti multipli e alternati dei rami (\"a salsicciotto\") e scarso riempimento delle arcate. Trattamento specifico?",
+   "options": [
+    "Embolectomia chirurgica della mesenterica superiore",
+    "Anticoagulazione con eparina come unico trattamento",
+    "Trombolisi sistemica",
+    "Papaverina intra-arteriosa",
+    "Stent all'origine della mesenterica superiore"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Papaverina intra-arteriosa",
+   "explanation": "Ischemia mesenterica non occlusiva (NOMI): bassa portata, vasopressori, digitale, dialisi. Le arterie sono pervie ma spastiche (\"string of sausages\"). Si migliora la perfusione (portata, ridurre i vasocostrittori) e si infondono vasodilatatori intra-arteriosi; laparotomia se compare peritonite.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-141",
+   "number": 141,
+   "question": "Donna di 38 anni in contraccezione estroprogestinica, dolore addominale sordo e progressivo da 5 giorni. Angio-TC in fase venosa: trombo nella vena mesenterica superiore, ispessimento della parete di alcune anse digiunali, nessun segno di perforazione. Terapia iniziale?",
+   "options": [
+    "Trombectomia arteriosa",
+    "Solo aspirina",
+    "Laparotomia esplorativa immediata",
+    "Antibiotici e attesa",
+    "Eparina e ricerca di trombofilia"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Eparina e ricerca di trombofilia",
+   "explanation": "La trombosi venosa mesenterica si tratta con anticoagulazione immediata (la maggior parte risponde); chirurgia solo se peritonite o necrosi. Vanno cercate cause: estroprogestinici, trombofilie, mutazione JAK2 (neoplasie mieloproliferative), cirrosi, pancreatite, neoplasie.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-142",
+   "number": 142,
+   "question": "Nel sospetto di ischemia mesenterica acuta, quale affermazione sugli esami di laboratorio è corretta?",
+   "options": [
+    "La leucocitosi è assente nelle prime 24 ore",
+    "La troponina è il marcatore più specifico",
+    "L'amilasi elevata conferma la diagnosi",
+    "Un lattato normale esclude l'ischemia mesenterica",
+    "Il D-dimero normale la rende meno probabile"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Il D-dimero normale la rende meno probabile",
+   "explanation": "Il lattato sale tardi (quando c'è necrosi) e non è specifico; un D-dimero normale ha buon valore predittivo negativo. Nessun esame di laboratorio basta: con sospetto clinico si fa subito l'angio-TC (anche con funzione renale ridotta: il rischio dell'attesa è maggiore).",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Ragionamento",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-143",
+   "number": 143,
+   "question": "Donna di 67 anni, fumatrice: dolore addominale 20-30 minuti dopo i pasti, paura di mangiare, calo di 10 kg in 6 mesi. EGDS e colonscopia negative. Angio-TC: stenosi serrata della mesenterica superiore e occlusione del tripode celiaco. Trattamento di prima scelta?",
+   "options": [
+    "Nutrizione parenterale totale a vita",
+    "Bypass aorto-renale",
+    "Solo terapia medica antiaggregante",
+    "Stent della mesenterica superiore",
+    "Inibitori di pompa e procinetici"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Stent della mesenterica superiore",
+   "explanation": "Ischemia mesenterica cronica: dolore postprandiale (\"angina abdominis\"), paura del cibo, calo ponderale, di solito con malattia di almeno 2 vasi. La prima scelta è lo stent della mesenterica superiore; il bypass chirurgico nei giovani o in caso di fallimento. Il ritardo diagnostico espone a ischemia acuta su cronica.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-144",
+   "number": 144,
+   "question": "Donna di 28 anni, magra, con dolore epigastrico postprandiale e calo ponderale. Eco-Doppler: velocità nel tripode celiaco 310 cm/s in espirio, che si normalizzano in inspirio profondo. Angio-TC sagittale: compressione del tripode con aspetto \"a uncino\". Diagnosi?",
+   "options": [
+    "Sindrome del legamento arcuato mediano",
+    "Aneurisma dell'arteria splenica",
+    "Sindrome dell'arteria mesenterica superiore (di Wilkie)",
+    "Displasia fibromuscolare della mesenterica",
+    "Aterosclerosi ostiale del tripode"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Sindrome del legamento arcuato mediano",
+   "explanation": "Il legamento arcuato del diaframma comprime il tripode celiaco in espirio (in inspirio il diaframma scende e la compressione si riduce). Diagnosi di esclusione nei giovani con dolore postprandiale; trattamento con sezione laparoscopica del legamento ± ricostruzione. La sindrome di Wilkie è la compressione del duodeno tra aorta e mesenterica superiore.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-145",
+   "number": 145,
+   "question": "Donna di 76 anni con dolore addominale crampiforme al fianco sinistro seguito entro 24 ore da rettorragia modesta. Emodinamica stabile. TC: ispessimento segmentario della parete del colon in corrispondenza della flessura splenica, con aspetto \"a impronta digitale\" al clisma diretto. Gestione più probabile?",
+   "options": [
+    "Terapia di supporto e colonscopia",
+    "Angioplastica della mesenterica inferiore",
+    "Anticoagulazione a dose piena",
+    "Colectomia sinistra urgente",
+    "Glucocorticoidi per colite ulcerosa"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Terapia di supporto e colonscopia",
+   "explanation": "Colite ischemica: la forma più frequente di ischemia intestinale, tipica delle aree \"spartiacque\" (flessura splenica – punto di Griffiths, giunzione retto-sigma – punto di Sudeck). Di solito non occlusiva e autolimitante; chirurgia solo se gangrena, perforazione o peritonite.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-146",
+   "number": 146,
+   "question": "Donna di 31 anni con ipertensione di nuova insorgenza (165/100) e soffio periombelicale. Angio-TC: arteria renale destra con alternanza di stenosi e dilatazioni \"a corona di rosario\" nel terzo medio-distale. Trattamento di scelta?",
+   "options": [
+    "Bypass aorto-renale come prima scelta",
+    "Nefrectomia destra",
+    "Solo ACE-inibitore, senza ulteriori indagini",
+    "Stent all'origine dell'arteria renale",
+    "Angioplastica con solo pallone"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Angioplastica con solo pallone",
+   "explanation": "Displasia fibromuscolare multifocale: giovane donna, sede medio-distale (\"string of beads\"). Risponde molto bene all'angioplastica con pallone (stent solo per dissezione o insuccesso). Va studiato tutto il letto vascolare (testa-bacino: carotidi, vertebrali, aneurismi intracranici), perché la malattia è spesso multidistrettuale.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Caso clinico",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-147",
+   "number": 147,
+   "question": "Quale paziente con stenosi aterosclerotica dell'arteria renale ha l'indicazione più forte alla rivascolarizzazione?",
+   "options": [
+    "Stenosi unilaterale del 70%, ipertensione controllata con 2 farmaci, creatinina stabile",
+    "Stenosi unilaterale del 60% riscontrata all'angio-TC per altro motivo",
+    "Stenosi bilaterale serrata con episodi ricorrenti di edema polmonare acuto improvviso",
+    "Stenosi del 75% con rene omolaterale di 7 cm e funzione residua minima",
+    "Stenosi unilaterale dell'80% in paziente con ipertensione resistente ma ben tollerata, senza altri sintomi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Stenosi bilaterale serrata con episodi ricorrenti di edema polmonare acuto improvviso",
+   "explanation": "I trial ASTRAL e CORAL non hanno mostrato benefici della rivascolarizzazione di routine rispetto alla terapia medica. Si riserva a casi selezionati: edema polmonare \"flash\" ricorrente, insufficienza renale rapidamente progressiva con stenosi bilaterale o su rene unico, ipertensione davvero refrattaria. Un rene atrofico non recupera.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Caso clinico",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-148",
+   "number": 148,
+   "question": "Uomo di 72 anni, iperteso, vasculopatico. Dopo l'introduzione di ramipril la creatinina passa da 1,2 a 2,1 mg/dL in 10 giorni. Ecografia: reni di 9,5 e 9,8 cm. Ipotesi principale?",
+   "options": [
+    "Necrosi papillare",
+    "Nefropatia IgA",
+    "Uropatia ostruttiva",
+    "Stenosi renale bilaterale",
+    "Nefrite interstiziale allergica da ramipril"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Stenosi renale bilaterale",
+   "explanation": "Un aumento della creatinina > 30% dopo ACE-inibitore/sartano suggerisce stenosi renale bilaterale (o su rene unico): la filtrazione dipende dalla vasocostrizione dell'arteriola efferente mediata dall'angiotensina II. Il farmaco va sospeso o ridotto e va studiata la vascolarizzazione renale.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Interpretazione esami",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-149",
+   "number": 149,
+   "question": "Eco-color Doppler renale in un iperteso di 74 anni: velocità di picco all'origine dell'arteria renale sinistra 290 cm/s, rapporto reno-aortico 4,1; indice di resistenza intraparenchimale 0,86 bilateralmente. Interpretazione?",
+   "options": [
+    "Stenosi significativa con ottima probabilità di guarigione dell'ipertensione dopo lo stent",
+    "Displasia fibromuscolare",
+    "Stenosi significativa con scarsa probabilità di beneficio dallo stent",
+    "Stenosi non significativa, indice di resistenza normale",
+    "Fistola artero-venosa renale"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Stenosi significativa con scarsa probabilità di beneficio dallo stent",
+   "explanation": "PSV > 180-200 cm/s e rapporto reno-aortico > 3,5 indicano stenosi ≥ 60%. Un indice di resistenza > 0,80 riflette danno parenchimale e microvascolare: predice una risposta sfavorevole (pressoria e renale) alla rivascolarizzazione.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Interpretazione esami",
+    "Difficoltà ★★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  },
+  {
+   "id": "CAR-AOR-150",
+   "number": 150,
+   "question": "Donna di 30 anni con aneurisma dell'arteria splenica di 18 mm, scoperto in una TC, che desidera una gravidanza. Gestione?",
+   "options": [
+    "Sorveglianza: si interviene solo sopra i 30 mm",
+    "Beta-bloccante e sorveglianza in gravidanza",
+    "Splenectomia profilattica senza trattamento dell'aneurisma",
+    "Contraccezione permanente come unica opzione",
+    "Trattamento elettivo, di solito endovascolare, prima della gravidanza"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Trattamento elettivo, di solito endovascolare, prima della gravidanza",
+   "explanation": "Gli aneurismi dell'arteria splenica si trattano in genere da ≥ 30 mm, ma in qualsiasi dimensione nelle donne in gravidanza o in età fertile che la desiderano: la rottura in gravidanza (soprattutto nel terzo trimestre) ha mortalità materna e fetale altissima. Si preferisce l'embolizzazione o lo stent ricoperto.",
+   "tags": [
+    "Cardiologia",
+    "Aorta e arterie",
+    "08 · Distretto mesenterico e renale",
+    "Linee guida e valori",
+    "Difficoltà ★★"
+   ],
+   "folder": "Cardiologia/Aorta e arterie/08 · Distretto mesenterico e renale",
+   "topic": "Distretto mesenterico e renale",
+   "topic_number": 8
+  }
+ ]
+}
