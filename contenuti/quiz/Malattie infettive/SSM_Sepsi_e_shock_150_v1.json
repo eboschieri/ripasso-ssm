@@ -1,0 +1,3765 @@
+{
+ "format": "ripasso-ssm-quiz",
+ "version": 2,
+ "title": "Sepsi e shock",
+ "subject": "Malattie infettive",
+ "topics": [
+  {
+   "number": 1,
+   "name": "Sepsi e shock",
+   "folder": "Malattie infettive/Sepsi e shock"
+  }
+ ],
+ "questions": [
+  {
+   "id": "INF-SEP-001",
+   "number": 1,
+   "question": "Secondo la definizione Sepsi-3 (2016), quale criterio operativo identifica la sepsi in un paziente con infezione sospetta o documentata?",
+   "options": [
+    "Infezione con lattato sierico > 4 mmol/L anche in assenza di ipotensione",
+    "Batteriemia documentata con febbre > 38,5 °C e leucocitosi",
+    "qSOFA ≥ 2 associato a emocolture positive",
+    "Presenza di almeno 2 criteri SIRS associati a un focolaio infettivo",
+    "Aumento acuto del punteggio SOFA di almeno 2 punti"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Aumento acuto del punteggio SOFA di almeno 2 punti",
+   "explanation": "Sepsi-3 definisce la sepsi come disfunzione d'organo potenzialmente letale causata da una risposta disregolata dell'ospite all'infezione; operativamente è un aumento acuto del SOFA ≥ 2 punti (il SOFA basale si presume 0 se non è nota una disfunzione preesistente). Il criterio «≥ 2 SIRS + infezione» era la sepsi della vecchia Sepsi-1; il termine «sepsi grave» è stato abolito.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-002",
+   "number": 2,
+   "question": "Quale dei seguenti parametri NON fa parte del punteggio SOFA?",
+   "options": [
+    "Rapporto PaO2/FiO2",
+    "Lattato sierico",
+    "Diuresi",
+    "Conta piastrinica",
+    "Bilirubina totale"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Lattato sierico",
+   "explanation": "Il SOFA valuta 6 sistemi: respiratorio (PaO2/FiO2), coagulazione (piastrine), fegato (bilirubina), cardiovascolare (PAM o dose di vasopressori), SNC (GCS), rene (creatinina o diuresi). Il lattato non è nel SOFA: entra nella definizione di shock settico (> 2 mmol/L) e nel bundle della prima ora. Memo: «Polmone, Piastrine, Pelle gialla, Pressione, Pensiero, Pipì».",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-003",
+   "number": 3,
+   "question": "Quale combinazione corrisponde ai tre criteri del quick SOFA (qSOFA)?",
+   "options": [
+    "FR ≥ 30/min, PAS ≤ 90 mmHg, SpO2 < 90% in aria ambiente o in ossigeno",
+    "FR > 20/min, FC > 90 bpm, temperatura > 38 °C o < 36 °C",
+    "FR ≥ 22/min, PAS ≤ 100 mmHg, alterazione dello stato mentale",
+    "PAS < 90 mmHg, GCS < 13, diuresi < 0,5 mL/kg/h",
+    "FR ≥ 22/min, PAM < 65 mmHg, lattato > 2 mmol/L"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "FR ≥ 22/min, PAS ≤ 100 mmHg, alterazione dello stato mentale",
+   "explanation": "qSOFA: frequenza respiratoria ≥ 22/min, pressione sistolica ≤ 100 mmHg, alterazione dello stato mentale (GCS < 15). Ogni criterio vale 1 punto; ≥ 2 indica un paziente infetto ad alto rischio di esito sfavorevole. FC e temperatura appartengono ai criteri SIRS, non al qSOFA. Nessun esame di laboratorio è necessario.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-004",
+   "number": 4,
+   "question": "Un uomo di 71 anni arriva in PS con tosse produttiva e febbre da 3 giorni. Parametri: T 38,9 °C, FC 118 bpm, PA 104/58 mmHg, FR 23/min, SpO2 91% in aria ambiente. Risponde alle domande ma è disorientato nel tempo (GCS 14). Quanto vale il qSOFA?",
+   "options": [
+    "2",
+    "Non calcolabile senza il valore del lattato",
+    "0",
+    "1",
+    "3"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "2",
+   "explanation": "FR 23 (≥ 22) = 1 punto; alterazione mentale (GCS 14) = 1 punto; PAS 104 non è ≤ 100 = 0 punti. Totale 2. La tachicardia (118) e la febbre non entrano nel qSOFA. Distrattore tipico: contare la PA diastolica bassa o la FC. Il qSOFA non richiede esami di laboratorio.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-005",
+   "number": 5,
+   "question": "Una donna di 63 anni con polmonite lobare riceve 30 mL/kg di cristalloidi. La PAM resta 58 mmHg e si avvia noradrenalina per mantenere la PAM ≥ 65 mmHg. Il lattato dopo la rianimazione è 1,6 mmol/L. Come va classificato il quadro secondo Sepsi-3?",
+   "options": [
+    "SIRS non infettiva, perché il lattato normale esclude l'ipoperfusione d'origine settica",
+    "Shock settico refrattario, perché la PAM non ha risposto ai cristalloidi",
+    "Sepsi con ipotensione, che non soddisfa tutti i criteri di shock settico",
+    "Sepsi grave, categoria che in Sepsi-3 sostituisce lo shock settico",
+    "Shock settico, perché il fabbisogno di vasopressore dopo i fluidi è di per sé sufficiente per la diagnosi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Sepsi con ipotensione, che non soddisfa tutti i criteri di shock settico",
+   "explanation": "Lo shock settico (Sepsi-3) richiede entrambi: vasopressori per mantenere PAM ≥ 65 mmHg E lattato > 2 mmol/L nonostante un'adeguata rianimazione volemica. Qui il lattato è 1,6, quindi formalmente non è shock settico (anche se la paziente resta gravissima e si tratta allo stesso modo). «Sepsi grave» non esiste più in Sepsi-3.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-006",
+   "number": 6,
+   "question": "Un uomo di 58 anni, senza patologie note, ha una pielonefrite acuta. Esami: piastrine 180.000/µL, bilirubina 0,9 mg/dL, creatinina 2,1 mg/dL, PAM 72 mmHg senza farmaci, GCS 15, PaO2/FiO2 420. Qual è l'interpretazione corretta?",
+   "options": [
+    "È sepsi solo se il qSOFA risulta ≥ 2",
+    "Non è sepsi: una creatinina di 2,1 mg/dL è compatibile con l'età",
+    "Non è sepsi, perché la PAM è superiore a 65 mmHg",
+    "È sepsi: la creatinina da sola vale 2 punti SOFA",
+    "Non è sepsi, perché è coinvolto un solo organo"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "È sepsi: la creatinina da sola vale 2 punti SOFA",
+   "explanation": "Il SOFA renale assegna 1 punto per creatinina 1,2–1,9 mg/dL, 2 punti per 2,0–3,4, 3 punti per 3,5–4,9 (o diuresi < 500 mL/die), 4 punti per ≥ 5 (o < 200 mL/die). Con SOFA basale presunto 0, creatinina 2,1 = +2 punti = sepsi. Basta un solo organo; il qSOFA non è un criterio diagnostico. Creatinina normale 0,6–1,2 mg/dL.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-007",
+   "number": 7,
+   "question": "Quale affermazione sul qSOFA è corretta?",
+   "options": [
+    "Un qSOFA ≥ 2 è necessario per porre diagnosi di sepsi",
+    "È più sensibile dei criteri SIRS nello screening dei pazienti in Pronto Soccorso",
+    "Comprende il lattato > 2 mmol/L tra i suoi criteri",
+    "Si calcola solo nei pazienti ricoverati in terapia intensiva",
+    "Predice la mortalità ma non basta da solo per lo screening"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Predice la mortalità ma non basta da solo per lo screening",
+   "explanation": "Il qSOFA è stato pensato per identificare, fuori dalla terapia intensiva, i pazienti infetti con rischio di morte più alto. È specifico ma poco sensibile, quindi le linee guida della Surviving Sepsis Campaign sconsigliano di usarlo da solo per lo screening rispetto a SIRS, NEWS o MEWS. La diagnosi di sepsi si basa sul SOFA.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-008",
+   "number": 8,
+   "question": "Un uomo di 66 anni con insufficienza renale cronica (creatinina abituale 2,5 mg/dL) si presenta con colecistite acuta. Esami attuali: creatinina 3,0 mg/dL, piastrine 140.000/µL, bilirubina 1,0 mg/dL, PAM 75 mmHg, GCS 15, PaO2/FiO2 410. Applicando Sepsi-3, quale conclusione è corretta?",
+   "options": [
+    "Il SOFA totale è 3, quindi il paziente è settico",
+    "Delta SOFA di 1 punto rispetto al basale: non è ancora sepsi",
+    "Il SOFA non è applicabile ai pazienti con nefropatia cronica",
+    "È uno shock settico, perché il rene è già insufficiente e richiede supporto",
+    "È sepsi, perché la creatinina supera 1,2 mg/dL"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Delta SOFA di 1 punto rispetto al basale: non è ancora sepsi",
+   "explanation": "Conta la variazione rispetto al SOFA basale. Il rene era già a 2 punti (creatinina 2,0–3,4) e con 3,0 resta a 2. Le piastrine 140.000 (< 150.000) danno 1 punto nuovo. Delta = 1, quindi non soddisfa ancora la definizione operativa. Va comunque monitorato e trattato: la colecistite può evolvere in colangite o sepsi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-009",
+   "number": 9,
+   "question": "Un uomo di 45 anni con pancreatite acuta alcolica ha T 38,4 °C, FC 112 bpm, FR 22/min, globuli bianchi 14.500/µL. Emocolture e urinocoltura sono negative, la TC non mostra raccolte infette. PA 128/76 mmHg, esami d'organo nella norma. Come va inquadrato?",
+   "options": [
+    "Sepsi secondo i criteri Sepsi-3",
+    "Shock settico compensato",
+    "Batteriemia transitoria da traslocazione intestinale",
+    "SIRS di origine non infettiva",
+    "Sepsi grave secondo la vecchia classificazione"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "SIRS di origine non infettiva",
+   "explanation": "Ha 4 criteri SIRS (T > 38, FC > 90, FR > 20, GB > 12.000) ma nessuna infezione dimostrata e nessuna disfunzione d'organo: è SIRS non infettiva, tipica di pancreatite, traumi, ustioni, chirurgia maggiore. La SIRS è poco specifica, uno dei motivi per cui Sepsi-3 l'ha tolta dalla definizione di sepsi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-010",
+   "number": 10,
+   "question": "Una donna di 84 anni, ospite di RSA, viene inviata per sonnolenza e minor alimentazione. T 35,6 °C, FC 96 bpm, PA 95/50 mmHg, FR 24/min. Urine torbide, stick positivo per nitriti e leucociti. Quale affermazione è corretta?",
+   "options": [
+    "L'ipotermia è compatibile con sepsi ed è associata a prognosi peggiore",
+    "La sonnolenza va attribuita a decadimento cognitivo finché non si dimostra il contrario",
+    "L'assenza di febbre rende improbabile un'origine infettiva",
+    "Gli antibiotici vanno rinviati fino al risultato dell'urinocoltura",
+    "Con un qSOFA pari a 1 si può escludere una disfunzione d'organo"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "L'ipotermia è compatibile con sepsi ed è associata a prognosi peggiore",
+   "explanation": "Negli anziani la sepsi si presenta spesso senza febbre; una T < 36 °C è criterio SIRS e indica prognosi peggiore. Qui il qSOFA è 3 (FR 24, PAS 95, alterazione mentale). Si prelevano urinocoltura ed emocolture ma senza ritardare l'antibiotico: in caso di sepsi probabile va iniziato entro 1 ora.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Definizioni Sepsi-3, SOFA e qSOFA",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-011",
+   "number": 11,
+   "question": "In un adulto sano a riposo, il lattato arterioso è tipicamente:",
+   "options": [
+    "Inferiore a 2 mmol/L",
+    "Compreso tra 2 e 3 mmol/L, se la pressione arteriosa è normale",
+    "Inferiore a 0,2 mmol/L",
+    "Compreso tra 4 e 6 mmol/L",
+    "Compreso tra 2 e 4 mmol/L"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Inferiore a 2 mmol/L",
+   "explanation": "Lattato normale: circa 0,5–2 mmol/L (in molti laboratori < 1,8–2). Soglie da sapere: > 2 mmol/L definisce lo shock settico (con vasopressori) e richiede di ripetere il dosaggio; ≥ 4 mmol/L indica ipoperfusione grave e impone i 30 mL/kg di cristalloidi. Attenzione all'unità: 1 mmol/L ≈ 9 mg/dL.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-012",
+   "number": 12,
+   "question": "Un paziente settico ha PA 96/54 mmHg. Quanto vale la pressione arteriosa media (PAM) e come si colloca rispetto al target raccomandato?",
+   "options": [
+    "Circa 85 mmHg, nell'intervallo ottimale di 80–90 mmHg",
+    "Circa 54 mmHg, perché coincide con la diastolica",
+    "Circa 68 mmHg, sopra il target di 65 mmHg",
+    "Circa 61 mmHg, sotto il target: va aggiunto un vasopressore",
+    "Circa 75 mmHg, ampiamente sopra il target di 65 mmHg"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Circa 68 mmHg, sopra il target di 65 mmHg",
+   "explanation": "PAM ≈ PAD + (PAS − PAD)/3 = 54 + 42/3 = 54 + 14 = 68 mmHg. Il target iniziale in shock settico è PAM ≥ 65 mmHg (valori più alti non migliorano la sopravvivenza nella maggior parte dei pazienti). PAM normale 70–105 mmHg. La PAM è il determinante della perfusione d'organo, non la sistolica.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-013",
+   "number": 13,
+   "question": "Un uomo di 80 kg con peritonite stercoracea ha prodotto 150 mL di urina nelle ultime 6 ore. Come si interpreta la diuresi?",
+   "options": [
+    "Circa 25 mL/h: normale per un adulto di 80 kg",
+    "Circa 1,9 mL/kg/h: poliuria da diuresi osmotica",
+    "Circa 0,03 mL/kg/h: anuria",
+    "Circa 0,6 mL/kg/h: diuresi conservata",
+    "Circa 0,3 mL/kg/h: oliguria"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Circa 0,3 mL/kg/h: oliguria",
+   "explanation": "150 mL / 6 h = 25 mL/h; 25 / 80 kg ≈ 0,31 mL/kg/h. La diuresi normale è > 0,5 mL/kg/h (per 80 kg almeno 40 mL/h). Un valore < 0,5 mL/kg/h per ≥ 6 ore è criterio KDIGO di AKI stadio 1; < 0,3 mL/kg/h per ≥ 24 h è stadio 3. La diuresi è un indice di perfusione da monitorare durante la rianimazione.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-014",
+   "number": 14,
+   "question": "Qual è il valore normale della saturazione venosa mista di ossigeno (SvO2) misurata in arteria polmonare?",
+   "options": [
+    "85–95%",
+    "55–60%",
+    "40–50%",
+    "65–75%",
+    "95–100%"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "65–75%",
+   "explanation": "SvO2 normale 65–75% (la ScvO2 da CVC in vena cava superiore è di norma ≥ 70%, qualche punto più alta). Riflette il rapporto tra apporto e consumo di O2: si riduce quando l'apporto cala (shock cardiogeno, ipovolemico, anemia, ipossiemia) e può essere normale o alta nello shock settico per alterata estrazione periferica.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-015",
+   "number": 15,
+   "question": "Una donna di 55 anni, monitorata con catetere di Swan-Ganz dopo chirurgia maggiore, ha questi valori: PVC 5 mmHg, PCWP 10 mmHg, indice cardiaco 3,1 L/min/m², resistenze vascolari sistemiche 1.050 dyn·s·cm⁻⁵, SvO2 70%. Qual è l'interpretazione?",
+   "options": [
+    "Shock distributivo per resistenze sistemiche ridotte",
+    "Shock ostruttivo con disaccoppiamento tra PVC e PCWP",
+    "Profilo emodinamico nei limiti di norma",
+    "Shock cardiogeno con pressione d'incuneamento elevata",
+    "Shock ipovolemico con PVC bassa e resistenze aumentate"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Profilo emodinamico nei limiti di norma",
+   "explanation": "Tutti i valori sono normali: PVC 2–8 mmHg, PCWP 6–12 mmHg, IC 2,5–4 L/min/m², SVR 800–1.200 dyn·s·cm⁻⁵, SvO2 65–75%. Saperli a memoria è il prerequisito per riconoscere i profili patologici: distributivo (SVR bassa, IC alto), cardiogeno (PCWP alta, IC basso), ipovolemico (PVC e PCWP basse, SVR alta), ostruttivo (dipende dalla sede).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-016",
+   "number": 16,
+   "question": "Un paziente con polmonite in ventilazione non invasiva ha PaO2 90 mmHg con FiO2 0,40. Quanto vale il rapporto PaO2/FiO2 e come si interpreta?",
+   "options": [
+    "450: normale, perché la PaO2 è nei limiti",
+    "2,25: normale, perché è superiore a 1",
+    "36: valore incompatibile con la vita",
+    "90: gravemente ridotto, perché la FiO2 non va considerata",
+    "225: ridotto, il normale è superiore a 400"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "225: ridotto, il normale è superiore a 400",
+   "explanation": "P/F = 90 / 0,40 = 225 (la FiO2 si esprime come frazione). Normale > 400 (aria ambiente: 95/0,21 ≈ 450). Nel SOFA respiratorio: < 400 = 1, < 300 = 2, < 200 con supporto ventilatorio = 3, < 100 con supporto = 4. Nei criteri di Berlino per l'ARDS (con PEEP ≥ 5): ≤ 300 lieve, ≤ 200 moderata, ≤ 100 grave.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-017",
+   "number": 17,
+   "question": "Una paziente con colangite acuta ha piastrine 95.000/µL (al ricovero 3 giorni fa erano 260.000/µL). Quanti punti vale questo valore nella componente coagulazione del SOFA?",
+   "options": [
+    "0 punti",
+    "2 punti",
+    "4 punti",
+    "3 punti",
+    "1 punto"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "2 punti",
+   "explanation": "SOFA coagulazione: piastrine < 150.000 = 1; < 100.000 = 2; < 50.000 = 3; < 20.000 = 4. 95.000 = 2 punti. Piastrine normali 150.000–450.000/µL. Un calo rapido (> 30–50%) in un paziente settico deve far pensare a CID; la piastrinopenia è anche un marcatore prognostico negativo.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-018",
+   "number": 18,
+   "question": "Nella componente cardiovascolare del SOFA, quale situazione corrisponde a 1 punto?",
+   "options": [
+    "PAM < 70 mmHg senza farmaci vasoattivi",
+    "PAS < 90 mmHg per almeno 30 minuti consecutivi",
+    "Noradrenalina a qualsiasi dose",
+    "FC > 100 bpm con PAM normale",
+    "Dopamina > 15 µg/kg/min"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "PAM < 70 mmHg senza farmaci vasoattivi",
+   "explanation": "SOFA cardiovascolare: 0 = PAM ≥ 70; 1 = PAM < 70 senza farmaci; 2 = dopamina ≤ 5 o dobutamina a qualsiasi dose; 3 = dopamina > 5 o noradrenalina/adrenalina ≤ 0,1 µg/kg/min; 4 = dopamina > 15 o noradrenalina/adrenalina > 0,1 µg/kg/min. La FC non è nel SOFA.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-019",
+   "number": 19,
+   "question": "Un uomo con meningite batterica apre gli occhi solo al dolore, pronuncia frasi confuse e localizza lo stimolo doloroso. Quanto valgono la Glasgow Coma Scale e la componente neurologica del SOFA?",
+   "options": [
+    "GCS 9; 3 punti SOFA",
+    "GCS 13; 1 punto SOFA",
+    "GCS 12; 1 punto SOFA",
+    "GCS 11; 2 punti SOFA",
+    "GCS 11; 1 punto SOFA"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "GCS 11; 2 punti SOFA",
+   "explanation": "Occhi al dolore = 2; risposta verbale confusa = 4; localizza il dolore = 5; totale 11 (normale 15). SOFA SNC: GCS 13–14 = 1; 10–12 = 2; 6–9 = 3; < 6 = 4. Distrattori tipici: confondere «parole inappropriate» (3) con «confuso» (4) e «localizza» (5) con «retrae» (4).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-020",
+   "number": 20,
+   "question": "Un ragazzo di 22 anni ha febbre a 38,5 °C da 24 ore, faringodinia e mialgie. Procalcitonina 0,05 ng/mL, PCR 1,8 mg/dL. Come si interpreta la procalcitonina?",
+   "options": [
+    "Elevata: suggerisce una sepsi batterica in fase iniziale",
+    "Nella norma: un'infezione batterica sistemica è poco probabile",
+    "Nella norma, ma impone comunque antibiotici ad ampio spettro",
+    "Elevata: tipica delle infezioni fungine invasive",
+    "Non interpretabile, perché la procalcitonina sale nelle infezioni virali"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Nella norma: un'infezione batterica sistemica è poco probabile",
+   "explanation": "Procalcitonina normale < 0,1 ng/mL (alcuni laboratori < 0,05). > 0,5 ng/mL suggerisce infezione batterica; > 2 ng/mL rende probabile la sepsi batterica. Nelle infezioni virali resta tipicamente bassa (l'interferone ne inibisce la produzione). La PCR (normale < 0,5 mg/dL) sale anche nelle virosi ed è meno specifica. Le linee guida sconsigliano di usare la PCT per decidere se iniziare l'antibiotico in sepsi, ma la usano per sospenderlo.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Valori normali ed emodinamica di base",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-021",
+   "number": 21,
+   "question": "Una donna di 67 anni con pielonefrite ostruttiva ha all'emogasanalisi arteriosa: pH 7,28, PaCO2 30 mmHg, HCO3⁻ 14 mEq/L, Na⁺ 138 mEq/L, Cl⁻ 102 mEq/L, lattato 5,4 mmol/L. Qual è l'interpretazione corretta?",
+   "options": [
+    "Acidosi metabolica ad anion gap aumentato, compensata",
+    "Acidosi respiratoria acuta con compenso metabolico in corso",
+    "Alcalosi respiratoria primitiva con compenso metabolico completo",
+    "Acidosi metabolica con acidosi respiratoria associata",
+    "Acidosi metabolica ad anion gap normale da perdita intestinale di bicarbonati"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Acidosi metabolica ad anion gap aumentato, compensata",
+   "explanation": "pH < 7,35 con HCO3⁻ basso (normale 22–26) = acidosi metabolica. Anion gap = 138 − 102 − 14 = 22 (normale 8–12): aumentato, da lattato. Compenso atteso (formula di Winter): PaCO2 = 1,5 × 14 + 8 = 29 ± 2 → 27–31; la PaCO2 misurata (30) rientra, quindi il compenso è adeguato. PaCO2 normale 35–45 mmHg.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-022",
+   "number": 22,
+   "question": "In un'acidosi metabolica, quale formula stima la PaCO2 attesa con un compenso respiratorio adeguato?",
+   "options": [
+    "PaCO2 = 0,7 × HCO3⁻ + 20 (± 5)",
+    "PaCO2 = 1,5 × HCO3⁻ + 8 (± 2)",
+    "PaCO2 = Na⁺ − (Cl⁻ + HCO3⁻)",
+    "PaCO2 = 40 − (24 − HCO3⁻) × 0,5",
+    "PaCO2 = HCO3⁻ × 2 − 8 (± 2)"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "PaCO2 = 1,5 × HCO3⁻ + 8 (± 2)",
+   "explanation": "Formula di Winter: PaCO2 attesa = 1,5 × HCO3⁻ + 8 ± 2. Se la PaCO2 misurata è più alta c'è un'acidosi respiratoria associata (paziente che si esaurisce, sedato, con BPCO); se è più bassa c'è un'alcalosi respiratoria associata (sepsi precoce, salicilati). 0,7 × HCO3⁻ + 20 è la formula per l'alcalosi metabolica; Na⁺ − (Cl⁻ + HCO3⁻) è l'anion gap.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-023",
+   "number": 23,
+   "question": "Un uomo in shock settico riceve adrenalina a 0,15 µg/kg/min. In 4 ore il lattato sale da 3,1 a 5,0 mmol/L, mentre PAM 72 mmHg, ScvO2 76%, tempo di riempimento capillare 2 secondi e diuresi 1 mL/kg/h. Glicemia 245 mg/dL. Qual è la spiegazione più probabile dell'aumento del lattato?",
+   "options": [
+    "Ischemia mesenterica secondaria alla vasocostrizione",
+    "Errore preanalitico da prelievo in vena periferica",
+    "Effetto β2-adrenergico dell'adrenalina sulla glicolisi aerobica",
+    "Insufficienza epatica acuta con ridotta clearance",
+    "Peggioramento dell'ipoperfusione tissutale che impone altri fluidi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Effetto β2-adrenergico dell'adrenalina sulla glicolisi aerobica",
+   "explanation": "L'adrenalina stimola i recettori β2 nel muscolo scheletrico e aumenta glicolisi e attività della Na⁺/K⁺-ATPasi: il lattato sale senza ipoperfusione (iperlattatemia «aerobica», tipo B), spesso con iperglicemia. Qui tutti gli indici di perfusione sono buoni (ScvO2 ≥ 70%, CRT ≤ 3 s, diuresi > 0,5 mL/kg/h), quindi non servono altri fluidi. Il lattato va sempre letto insieme alla clinica.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-024",
+   "number": 24,
+   "question": "Un uomo diabetico di 74 anni in terapia con metformina 2 g/die arriva con polmonite, creatinina 4,2 mg/dL (basale 1,1), pH 6,95, HCO3⁻ 6 mEq/L, lattato 14 mmol/L. Nonostante fluidi e noradrenalina l'acidosi peggiora. Quale trattamento, oltre al supporto generale, è il più indicato?",
+   "options": [
+    "Cristalloidi fino a 60 mL/kg per diluire il lattato",
+    "Bicarbonato endovena fino a normalizzare il pH",
+    "Tiamina ad alte dosi in bolo",
+    "Infusione di insulina e glucosio",
+    "Emodialisi"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Emodialisi",
+   "explanation": "Quadro di acidosi lattica associata a metformina (MALA), scatenata da AKI e sepsi. L'emodialisi rimuove la metformina (piccola, idrosolubile) e corregge l'acidosi; è indicata con lattato > 15–20 mmol/L, pH ≤ 7,0, shock o AKI. Il bicarbonato non migliora la prognosi in generale; può essere considerato in sepsi solo con pH ≤ 7,2 e AKI. La tiamina serve nell'acidosi lattica da deficit di B1 (alcolisti).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-025",
+   "number": 25,
+   "question": "In un paziente con shock settico da colangite il lattato iniziale era 6,0 mmol/L. Dopo 2 ore di fluidi, noradrenalina e antibiotico è 4,2 mmol/L. Come va interpretato il dato?",
+   "options": [
+    "Un calo inferiore al 50% impone di raddoppiare subito i fluidi",
+    "Il lattato resta sopra 4 mmol/L, quindi la rianimazione è fallita e va sospesa",
+    "Il lattato non è utile dopo l'inizio dei vasopressori e non va ripetuto",
+    "Calo del 30%: buona risposta, si continua e si ricontrolla",
+    "Il calo è troppo rapido e suggerisce un errore di laboratorio"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Calo del 30%: buona risposta, si continua e si ricontrolla",
+   "explanation": "Clearance = (6,0 − 4,2) / 6,0 = 30%. Una riduzione ≥ 10–20% nelle prime ore si associa a migliore sopravvivenza. Le linee guida suggeriscono di guidare la rianimazione verso la riduzione del lattato quando è elevato e di ripeterlo (in genere entro 2–4 ore) se il primo valore è > 2 mmol/L. Il lattato non va inseguito a ogni costo con volumi eccessivi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-026",
+   "number": 26,
+   "question": "Un paziente con sospetta sepsi viene valutato in un presidio dove il lattato non è disponibile. Ha cute marezzata alle ginocchia. Quale parametro clinico è suggerito come guida aggiuntiva della rianimazione e qual è il suo valore normale?",
+   "options": [
+    "Temperatura timpanica centrale, normale < 37,5 °C",
+    "Frequenza cardiaca, normale < 100 bpm",
+    "Pressione diastolica, normale > 60 mmHg",
+    "Saturazione periferica, normale > 95%",
+    "Riempimento capillare, normale ≤ 3 secondi"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Riempimento capillare, normale ≤ 3 secondi",
+   "explanation": "Le linee guida della Surviving Sepsis Campaign suggeriscono di usare il tempo di riempimento capillare (CRT) come complemento ad altri indici di perfusione. Si preme il letto ungueale per 10 s: normale ≤ 3 s nell'adulto (≤ 2 s nel bambino). Uno studio randomizzato (ANDROMEDA-SHOCK) ha mostrato che guidare la rianimazione sul CRT non è inferiore a guidarla sul lattato. La marezzatura (mottling score) è un altro segno di ipoperfusione.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-027",
+   "number": 27,
+   "question": "Un uomo di 50 anni con polmonite pneumococcica, FR 32/min, ha: pH 7,40, PaCO2 25 mmHg, HCO3⁻ 15 mEq/L, Na⁺ 140, Cl⁻ 104, lattato 4,8 mmol/L. Qual è il disturbo acido-base?",
+   "options": [
+    "Acidosi metabolica con compenso respiratorio adeguato",
+    "Acidosi metabolica con alcalosi respiratoria associata",
+    "Acidosi metabolica con acidosi respiratoria associata",
+    "Equilibrio acido-base normale, perché il pH è 7,40",
+    "Alcalosi respiratoria isolata con compenso renale completo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Acidosi metabolica con alcalosi respiratoria associata",
+   "explanation": "Il pH normale non esclude disturbi: HCO3⁻ 15 indica acidosi metabolica (AG = 140 − 104 − 15 = 21, aumentato). PaCO2 attesa = 1,5 × 15 + 8 = 30,5 ± 2 → 28,5–32,5. La misurata (25) è più bassa: c'è un'alcalosi respiratoria primitiva in più, tipica della sepsi iniziale (stimolo dei centri respiratori) e dell'intossicazione da salicilati. Il compenso non porta mai il pH perfettamente in norma.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-028",
+   "number": 28,
+   "question": "Quale delle seguenti è una causa di iperlattatemia di tipo B, cioè NON dovuta a ipoperfusione o ipossia tissutale?",
+   "options": [
+    "Terapia con metformina",
+    "Shock emorragico",
+    "Arresto cardiaco",
+    "Ipossiemia grave",
+    "Ischemia mesenterica acuta"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Terapia con metformina",
+   "explanation": "Tipo A: squilibrio tra apporto e richiesta di O2 (shock di ogni tipo, arresto cardiaco, ischemia d'organo, ipossiemia grave, anemia grave, convulsioni). Tipo B: senza ipoperfusione evidente — farmaci (metformina, linezolid, adrenalina, salbutamolo, propofol, antiretrovirali), insufficienza epatica, deficit di tiamina, neoplasie (linfomi), intossicazioni (metanolo, glicole etilenico, cianuro).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-029",
+   "number": 29,
+   "question": "Una donna di 79 anni con fibrillazione atriale non anticoagulata ha dolore addominale intenso da 6 ore, sproporzionato rispetto all'esame obiettivo (addome trattabile). FC 115 bpm, PA 100/60 mmHg, T 37,9 °C, globuli bianchi 21.000/µL, lattato 6,2 mmol/L. Quale esame va eseguito per primo?",
+   "options": [
+    "Ecografia addominale",
+    "Dosaggio di lipasi e attesa del risultato",
+    "Radiografia diretta dell'addome in ortostatismo",
+    "Angio-TC dell'addome con mezzo di contrasto",
+    "Colonscopia in urgenza"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Angio-TC dell'addome con mezzo di contrasto",
+   "explanation": "Il dolore sproporzionato all'obiettività, la FA e il lattato elevato suggeriscono ischemia mesenterica acuta (embolia dell'arteria mesenterica superiore). Può simulare uno shock settico addominale. L'angio-TC è l'esame di scelta (sensibilità > 90%); non va ritardata per la funzione renale. L'ecografia e la Rx addome sono poco sensibili; la colonscopia può peggiorare l'ischemia.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-030",
+   "number": 30,
+   "question": "Un paziente in shock settico ha ricevuto 6 litri di soluzione fisiologica 0,9% in 12 ore. Esami: pH 7,29, HCO3⁻ 17 mEq/L, PaCO2 35 mmHg, Na⁺ 140 mEq/L, Cl⁻ 118 mEq/L, lattato 1,5 mmol/L. Qual è la causa più probabile dell'acidosi?",
+   "options": [
+    "Acidosi respiratoria da affaticamento muscolare",
+    "Chetoacidosi da digiuno prolungato",
+    "Acidosi ipercloremica da soluzione fisiologica",
+    "Acidosi da insufficienza renale con accumulo di anioni",
+    "Persistente acidosi lattica da ipoperfusione"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Acidosi ipercloremica da soluzione fisiologica",
+   "explanation": "Anion gap = 140 − 118 − 17 = 5: normale o basso, con lattato normale. È un'acidosi ipercloremica (a gap normale): la fisiologica contiene 154 mEq/L di Cl⁻, molto più del plasma (~100). Per questo le linee guida suggeriscono cristalloidi bilanciati (Ringer lattato, Plasma-Lyte) invece della fisiologica nella rianimazione della sepsi. Cl⁻ normale 98–106 mEq/L.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Lattato ed emogasanalisi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-031",
+   "number": 31,
+   "question": "Quale dei seguenti interventi NON fa parte del bundle della prima ora (hour-1 bundle) della Surviving Sepsis Campaign?",
+   "options": [
+    "Misurare il lattato e ripeterlo se superiore a 2 mmol/L",
+    "Prelevare emocolture prima dell'antibiotico",
+    "Somministrare un antibiotico ad ampio spettro",
+    "Infondere 30 mL/kg di cristalloidi se ipotensione o lattato ≥ 4 mmol/L",
+    "Posizionare un catetere di Swan-Ganz"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Posizionare un catetere di Swan-Ganz",
+   "explanation": "Hour-1 bundle (da iniziare entro 1 ora): 1) misurare il lattato (ripetere se > 2 mmol/L); 2) emocolture prima dell'antibiotico; 3) antibiotico ad ampio spettro; 4) 30 mL/kg di cristalloidi se ipotensione o lattato ≥ 4 mmol/L; 5) vasopressori se l'ipotensione persiste durante o dopo i fluidi, per PAM ≥ 65 mmHg. Il catetere di Swan-Ganz non fa parte del bundle e non è di routine.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-032",
+   "number": 32,
+   "question": "Una donna di 60 anni ha febbre a 38,2 °C e astenia da 2 giorni. PA 128/80 mmHg, FC 98 bpm, FR 18/min, SpO2 97%, GCS 15, lattato 1,4 mmol/L. Esame urine dubbio, radiografia del torace negativa, esami d'organo nella norma. La sepsi è possibile ma non probabile e non c'è shock. Come va gestito l'antibiotico secondo le linee guida?",
+   "options": [
+    "Antibiotico ad ampio spettro entro 1 ora in ogni caso, perché ogni ora di ritardo aumenta la mortalità",
+    "Antibiotico solo dopo la positività delle emocolture, per evitare trattamenti inutili",
+    "Valutazione rapida e, se il sospetto persiste, antibiotico entro 3 ore",
+    "Antibiotico solo se la procalcitonina supera 2 ng/mL al dosaggio seriato",
+    "Antibiotico entro 6 ore, dopo il risultato dell'urinocoltura e della TC"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Valutazione rapida e, se il sospetto persiste, antibiotico entro 3 ore",
+   "explanation": "Linee guida SSC 2021: shock possibile o sepsi probabile → antibiotico subito, idealmente entro 1 ora. Sepsi possibile senza shock → valutazione rapida delle cause infettive e non infettive; se il sospetto di infezione persiste, antibiotico entro 3 ore dal riconoscimento. Questo evita antibiotici inutili senza ritardare quelli necessari.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-033",
+   "number": 33,
+   "question": "Un uomo di 70 anni in shock settico da polmonite ha vene difficili. Dopo 40 minuti di tentativi non si è riusciti a prelevare emocolture. Qual è la condotta corretta?",
+   "options": [
+    "Attendere il posizionamento di un catetere venoso centrale per prelevare le colture in sicurezza",
+    "Prelevare un solo set di emocolture da accesso arterioso e poi decidere sull'antibiotico",
+    "Somministrare subito l'antibiotico, senza ritardarlo ulteriormente",
+    "Rinviare l'antibiotico finché non si ottengono almeno due set di emocolture",
+    "Iniziare solo i fluidi e somministrare l'antibiotico dopo la broncoscopia con lavaggio"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Somministrare subito l'antibiotico, senza ritardarlo ulteriormente",
+   "explanation": "Le colture (almeno 2 set di emocolture, aerobi + anaerobi) vanno prelevate prima dell'antibiotico solo se non ne ritardano significativamente la somministrazione (orientativamente non oltre 45 minuti). In shock settico ogni ora di ritardo dell'antibiotico aumenta la mortalità: la terapia ha la precedenza. Le colture si possono prelevare appena possibile dopo.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-034",
+   "number": 34,
+   "question": "Un uomo di 70 kg con pielonefrite ha PA 82/45 mmHg e lattato 5,1 mmol/L. Quale rianimazione volemica iniziale è raccomandata?",
+   "options": [
+    "Circa 700 mL di soluzione fisiologica nella prima ora, poi rivalutazione",
+    "Circa 2.100 mL di cristalloidi nelle prime 3 ore",
+    "Circa 3.500 mL di cristalloidi distribuiti nelle prime 24 ore",
+    "1.000 mL di albumina al 20% come primo fluido",
+    "Circa 2.100 mL di glucosata al 5% nelle prime 3 ore"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Circa 2.100 mL di cristalloidi nelle prime 3 ore",
+   "explanation": "30 mL/kg × 70 kg = 2.100 mL di cristalloidi, da iniziare entro la prima ora e completare entro le prime 3 ore, se ipotensione o lattato ≥ 4 mmol/L. Preferiti i cristalloidi bilanciati. La glucosata non è un fluido di espansione (si distribuisce nell'acqua totale). L'albumina si aggiunge solo se servono grandi volumi di cristalloidi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-035",
+   "number": 35,
+   "question": "Una donna di 66 anni con shock settico da colangite ha ricevuto 1.500 mL di Ringer lattato; la PAM è 55 mmHg. Ha due accessi periferici da 18 G; il catetere venoso centrale sarà disponibile tra circa 2 ore. Qual è la condotta migliore?",
+   "options": [
+    "Proseguire con i cristalloidi fino a 60 mL/kg prima di qualunque vasopressore",
+    "Iniziare dopamina, vasopressore di prima scelta nello shock settico",
+    "Attendere il catetere centrale, perché la noradrenalina periferica è controindicata",
+    "Avviare noradrenalina da accesso periferico senza attendere il CVC",
+    "Somministrare boli di adrenalina da 1 mg ripetuti ogni 3–5 minuti"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Avviare noradrenalina da accesso periferico senza attendere il CVC",
+   "explanation": "La noradrenalina è il vasopressore di prima scelta. Le linee guida suggeriscono di iniziarla da una vena periferica (vena del braccio, ben funzionante, vicino alla fossa antecubitale) invece di ritardarla in attesa del CVC, monitorando lo stravaso. Non bisogna completare per forza volumi fissi prima del vasopressore se l'ipotensione è grave. La dopamina dà più aritmie.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-036",
+   "number": 36,
+   "question": "Qual è l'obiettivo pressorio iniziale raccomandato nell'adulto con shock settico trattato con vasopressori?",
+   "options": [
+    "PAM ≥ 65 mmHg",
+    "PAS ≥ 90 mmHg",
+    "PAM ≥ 80 mmHg",
+    "PAS ≥ 120 mmHg",
+    "PAD ≥ 60 mmHg"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "PAM ≥ 65 mmHg",
+   "explanation": "Target iniziale: PAM ≥ 65 mmHg. Nello studio SEPSISPAM un target di 80–85 mmHg non ha ridotto la mortalità e ha aumentato la fibrillazione atriale; un beneficio renale si è visto solo negli ipertesi cronici. Negli anziani (> 65 anni) anche un target di 60–65 è risultato sicuro (studio 65 trial).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-037",
+   "number": 37,
+   "question": "Un uomo con shock settico ha ricevuto 2.000 mL di cristalloidi. PAM 63 mmHg, crepitii bibasali lievi, PVC 11 mmHg. Si vuole capire se un altro bolo aumenterà la gittata cardiaca. Quale metodo è preferibile?",
+   "options": [
+    "Portare la PVC tra 8 e 12 mmHg, considerato il target ottimale di riempimento",
+    "Valutare la ScvO2 e infondere fluidi finché non supera il 70%",
+    "Eseguire una radiografia del torace per escludere l'edema",
+    "Pesare il paziente e confrontarlo con il peso all'ingresso",
+    "Sollevamento passivo delle gambe con misura della gittata"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Sollevamento passivo delle gambe con misura della gittata",
+   "explanation": "Le linee guida suggeriscono indici dinamici di risposta ai fluidi (sollevamento passivo delle gambe o fluid challenge con misura di gittata sistolica o cardiaca, variazione della pressione differenziale o della gittata sistolica nei ventilati) invece di parametri statici come la PVC, che predice male la risposta. Solo circa metà dei pazienti in shock risponde ai fluidi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-038",
+   "number": 38,
+   "question": "Una donna di 58 anni ha febbre a 39,5 °C, dolore al fianco destro, PA 85/50 mmHg nonostante 30 mL/kg di cristalloidi. La TC mostra un calcolo di 9 mm nell'uretere prossimale destro con idronefrosi di III grado. Antibiotico già iniziato. Qual è il passo successivo?",
+   "options": [
+    "Ureteroscopia con litotrissia laser nella stessa seduta",
+    "Litotrissia extracorporea in urgenza",
+    "Proseguire l'antibiotico per 72 ore e poi rivalutare con ecografia",
+    "Decompressione urgente della via escretrice (nefrostomia o stent)",
+    "Nefrectomia d'urgenza"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Decompressione urgente della via escretrice (nefrostomia o stent)",
+   "explanation": "Pionefrosi ostruttiva con shock settico: emergenza urologica. Oltre all'antibiotico serve il controllo della fonte con decompressione (nefrostomia percutanea o stent ureterale doppio J) il prima possibile, idealmente entro 6–12 ore. Il trattamento definitivo del calcolo si fa dopo la risoluzione dell'infezione: manipolarlo in fase settica rischia di peggiorare la batteriemia.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-039",
+   "number": 39,
+   "question": "In un paziente con shock settico uno specializzando propone di posizionare un CVC per guidare la rianimazione verso PVC 8–12 mmHg e ScvO2 ≥ 70% secondo la early goal-directed therapy (EGDT). Quale affermazione è corretta?",
+   "options": [
+    "È il protocollo raccomandato e riduce la mortalità di circa un terzo rispetto alla terapia standard",
+    "Non è raccomandata: nei grandi trial non ha ridotto la mortalità",
+    "È raccomandata solo se il lattato iniziale supera 4 mmol/L e c'è ipotensione refrattaria",
+    "La PVC è il miglior indice per predire la risposta ai fluidi e va sempre misurata",
+    "È obbligatoria in tutti i pazienti in terapia intensiva con vasopressori in corso"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Non è raccomandata: nei grandi trial non ha ridotto la mortalità",
+   "explanation": "La EGDT (Rivers, 2001) prevedeva target di PVC 8–12 mmHg, PAM ≥ 65 mmHg, ScvO2 ≥ 70%. Tre grandi trial (ProCESS, ARISE, ProMISe) non hanno mostrato beneficio rispetto alla terapia standard, per cui le linee guida non la raccomandano più. Il CVC resta utile per farmaci e prelievi, non per inseguire quei target.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-040",
+   "number": 40,
+   "question": "Un uomo non diabetico in shock settico ha glicemia 232 mg/dL e poi 228 mg/dL a distanza di 4 ore. Qual è la gestione corretta?",
+   "options": [
+    "Iniziare insulina e.v. con obiettivo 144–180 mg/dL",
+    "Iniziare insulina con obiettivo stretto 80–110 mg/dL per ridurre le infezioni",
+    "Non trattare finché la glicemia non supera 300 mg/dL in almeno due controlli",
+    "Somministrare metformina per via sondino nasogastrico",
+    "Sospendere la nutrizione e gli steroidi per tutta la durata dello shock"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Iniziare insulina e.v. con obiettivo 144–180 mg/dL",
+   "explanation": "Le linee guida raccomandano di iniziare insulina quando la glicemia è ≥ 180 mg/dL, con obiettivo 144–180 mg/dL. Il controllo stretto (80–110 mg/dL) aumenta le ipoglicemie e la mortalità (studio NICE-SUGAR). L'iperglicemia è frequente in sepsi (stress, catecolamine, steroidi) anche nel non diabetico. Glicemia normale a digiuno 70–100 mg/dL.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Bundle della prima ora e gestione iniziale",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-041",
+   "number": 41,
+   "question": "Qual è il vasopressore di prima scelta nell'adulto con shock settico?",
+   "options": [
+    "Dopamina",
+    "Noradrenalina",
+    "Adrenalina",
+    "Fenilefrina",
+    "Vasopressina"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Noradrenalina",
+   "explanation": "Noradrenalina: agonista α1 con lieve effetto β1, aumenta le resistenze con poca tachicardia. Rispetto alla dopamina ha meno aritmie e mortalità più bassa. Adrenalina e vasopressina sono farmaci di seconda linea, da aggiungere; la fenilefrina (α puro) non è raccomandata di routine.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-042",
+   "number": 42,
+   "question": "Un uomo di 64 anni in shock settico da peritonite ha ricevuto 3 litri di cristalloidi ed è in noradrenalina a 0,35 µg/kg/min, con PAM 60 mmHg. L'ecocardiogramma mostra buona funzione biventricolare. Quale intervento è suggerito per primo?",
+   "options": [
+    "Aggiungere vasopressina a dose fissa",
+    "Aumentare la noradrenalina fino a 2 µg/kg/min prima di aggiungere qualsiasi altro farmaco",
+    "Sostituire la noradrenalina con dopamina ad alte dosi",
+    "Aggiungere dobutamina per aumentare la gittata cardiaca",
+    "Somministrare altri 3 litri di cristalloidi in bolo rapido"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Aggiungere vasopressina a dose fissa",
+   "explanation": "Le linee guida suggeriscono di aggiungere vasopressina (fino a 0,03 U/min) invece di aumentare ancora la noradrenalina, quando la noradrenalina è nell'intervallo 0,25–0,5 µg/kg/min. Risparmia catecolamine e corregge il deficit relativo di vasopressina dello shock settico. Se la PAM resta bassa, il terzo farmaco è l'adrenalina. La dobutamina serve se c'è disfunzione cardiaca, non qui.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-043",
+   "number": 43,
+   "question": "Una donna di 59 anni con shock settico da polmonite è in noradrenalina a 0,3 µg/kg/min da 5 ore, con PAM 66 mmHg. Non assumeva steroidi a domicilio. Quale terapia aggiuntiva è suggerita?",
+   "options": [
+    "Desametasone 6 mg/die per 10 giorni",
+    "Metilprednisolone 1 g/die in bolo per 3 giorni",
+    "Test di stimolo con ACTH e steroidi solo se il cortisolo non aumenta",
+    "Idrocortisone 200 mg/die e.v.",
+    "Fludrocortisone da solo per via enterale"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Idrocortisone 200 mg/die e.v.",
+   "explanation": "Nello shock settico con fabbisogno persistente di vasopressori (noradrenalina o adrenalina ≥ 0,25 µg/kg/min per almeno 4 ore) è suggerito idrocortisone 200 mg/die (50 mg ogni 6 ore o in infusione continua). Accelera la risoluzione dello shock. Il test con ACTH non serve per decidere. Il desametasone 6 mg è la terapia della COVID-19 con ipossiemia.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-044",
+   "number": 44,
+   "question": "Un uomo di 70 anni con shock settico da colangite ha ricevuto 30 mL/kg di cristalloidi ed è in noradrenalina con PAM 68 mmHg. Persistono lattato 4,8 mmol/L, cute fredda e marezzata, ScvO2 52%. L'ecocardiogramma mostra frazione di eiezione del 25%, nuova rispetto a un controllo di 6 mesi prima. Qual è il passo successivo più appropriato?",
+   "options": [
+    "Aumentare la noradrenalina per portare la PAM a 85 mmHg",
+    "Somministrare altri 2 litri di cristalloidi in 30 minuti",
+    "Aggiungere vasopressina per ridurre la dose di noradrenalina",
+    "Trasfondere emazie fino a emoglobina 10 g/dL in ogni caso",
+    "Aggiungere dobutamina"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Aggiungere dobutamina",
+   "explanation": "Ipoperfusione persistente (lattato alto, ScvO2 bassa < 70%, marezzatura) nonostante PAM e volemia adeguate, con disfunzione ventricolare sinistra: cardiomiopatia settica. Si suggerisce di aggiungere dobutamina alla noradrenalina (o di passare all'adrenalina). Aumentare la PAM non migliora la portata; altri fluidi peggiorerebbero la congestione.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-045",
+   "number": 45,
+   "question": "Quale fluido è sconsigliato nella rianimazione del paziente settico perché aumenta il rischio di danno renale e di mortalità?",
+   "options": [
+    "Ringer lattato",
+    "Plasma-Lyte",
+    "Amidi idrossietilici (HES)",
+    "Albumina al 4–5%",
+    "Soluzione fisiologica 0,9%"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Amidi idrossietilici (HES)",
+   "explanation": "Gli amidi idrossietilici (HES) aumentano AKI, necessità di dialisi e mortalità nei settici (studi 6S, CHEST): sono sconsigliati. Prima scelta: cristalloidi bilanciati (Ringer lattato, Plasma-Lyte), preferiti alla fisiologica. Le gelatine sono sconsigliate rispetto ai cristalloidi. L'albumina è un'opzione aggiuntiva.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-046",
+   "number": 46,
+   "question": "Un paziente in shock settico ha già ricevuto 6 litri di cristalloidi bilanciati nelle prime 12 ore, continua a rispondere ai fluidi e ha albumina sierica 2,1 g/dL. Quale fluido è suggerito per proseguire la rianimazione?",
+   "options": [
+    "Albumina",
+    "Gelatine succinilate",
+    "Amidi idrossietilici a basso peso molecolare",
+    "Glucosata al 5% per ridurre l'ipercloremia",
+    "Plasma fresco congelato, anche senza coagulopatia"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Albumina",
+   "explanation": "L'albumina è suggerita nei pazienti che hanno ricevuto grandi volumi di cristalloidi (studio ALBIOS: nessun beneficio globale, possibile beneficio nello shock settico). Albumina normale 3,5–5 g/dL. Gelatine e HES sono sconsigliati; la glucosata non espande il volume; il plasma si usa solo per coagulopatia con sanguinamento o procedure.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-047",
+   "number": 47,
+   "question": "Un uomo di 68 anni è al quarto giorno di ricovero in terapia intensiva per shock settico da polmonite. Vasopressori sospesi da 36 ore, lattato 1,1 mmol/L, bilancio idrico cumulativo +8 litri, edemi declivi, P/F sceso da 280 a 190. Creatinina in miglioramento. Qual è la strategia più appropriata?",
+   "options": [
+    "Mantenere fluidi di mantenimento a 2 mL/kg/h per proteggere il rene",
+    "Riprendere la noradrenalina per aumentare la perfusione renale",
+    "Somministrare albumina e continuare i boli di cristalloidi",
+    "Intubare subito senza modificare la gestione dei fluidi",
+    "Bilancio negativo con diuretici (de-resuscitation)"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Bilancio negativo con diuretici (de-resuscitation)",
+   "explanation": "Dopo la fase di rianimazione e stabilizzazione si passa alla de-resuscitation: un bilancio cumulativo molto positivo si associa a peggior ossigenazione, più giorni di ventilazione e mortalità più alta. Con shock risolto, lattato normale e peggioramento respiratorio da sovraccarico, il passo corretto è rimuovere liquidi con diuretici (o ultrafiltrazione se la diuresi non risponde).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-048",
+   "number": 48,
+   "question": "Una paziente in noradrenalina da vena periferica dell'avambraccio sviluppa pallore, freddezza e gonfiore attorno al punto di infusione. Oltre a interrompere l'infusione in quella sede, quale trattamento locale è indicato?",
+   "options": [
+    "Impacchi caldi e ripresa dell'infusione nella stessa vena",
+    "Infiltrazione di ialuronidasi, come per tutti gli stravasi",
+    "Infiltrazione di lidocaina per controllare il dolore",
+    "Infiltrazione locale di fentolamina",
+    "Applicazione di bicarbonato topico"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Infiltrazione locale di fentolamina",
+   "explanation": "La fentolamina (α-bloccante) infiltrata localmente antagonizza la vasocostrizione e riduce il rischio di necrosi da stravaso di noradrenalina, adrenalina, dopamina. Gli impacchi caldi da soli non bastano e non si riprende l'infusione nella stessa vena. La ialuronidasi si usa per stravasi di farmaci non vasopressori (calcio, soluzioni iperosmolari).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-049",
+   "number": 49,
+   "question": "Un uomo in shock settico è in noradrenalina 0,4 µg/kg/min e vasopressina 0,03 U/min da 24 ore. Compaiono cianosi e freddezza delle dita di entrambe le mani, con polsi radiali presenti; sodio 129 mEq/L. Qual è la complicanza più probabile?",
+   "options": [
+    "Embolia settica da endocardite",
+    "Ischemia digitale da vasopressina",
+    "Fenomeno di Raynaud primitivo",
+    "Trombosi arteriosa da eparina (HIT)",
+    "Crioglobulinemia mista"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Ischemia digitale da vasopressina",
+   "explanation": "La vasopressina agisce sui recettori V1 (vasocostrizione) e V2 (riassorbimento di acqua libera). Effetti avversi: ischemia digitale, mesenterica e miocardica, iponatriemia. Polsi presenti e lesioni bilaterali simmetriche alle dita in corso di vasopressori orientano verso ischemia da vasocostrittori, non verso emboli. Si riduce o sospende il farmaco se possibile.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-050",
+   "number": 50,
+   "question": "Quale affermazione sulla dopamina nello shock settico è corretta?",
+   "options": [
+    "È preferita alla noradrenalina perché aumenta anche la contrattilità",
+    "È il farmaco di scelta nei pazienti con tachiaritmie",
+    "A basse dosi non protegge il rene e non va usata a questo scopo",
+    "Ha minor rischio aritmico della noradrenalina",
+    "Si usa a basse dosi in tutti i pazienti oligurici"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "A basse dosi non protegge il rene e non va usata a questo scopo",
+   "explanation": "La dopamina «renale» a basse dosi non previene l'AKI e non riduce la dialisi: le linee guida la sconsigliano a questo scopo. Rispetto alla noradrenalina causa più aritmie (tachicardia, FA). Si può considerare solo in pazienti selezionati con basso rischio di tachiaritmie e bradicardia assoluta o relativa.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Fluidi, vasopressori e steroidi",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-051",
+   "number": 51,
+   "question": "In un paziente con sepsi, quale dei seguenti è un fattore di rischio per MRSA che giustifica una copertura empirica specifica?",
+   "options": [
+    "Età superiore a 65 anni, anche in assenza di altri fattori",
+    "Diabete mellito ben compensato con terapia orale",
+    "Colonizzazione nota da MRSA",
+    "Allergia documentata alle penicilline",
+    "Viaggio recente in un Paese ad alta prevalenza di malaria"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Colonizzazione nota da MRSA",
+   "explanation": "Fattori di rischio MRSA: colonizzazione o infezione pregressa da MRSA, antibiotici e.v. recenti (ultimi 90 giorni), ricovero recente, dialisi, dispositivi invasivi (CVC), residenza in RSA, uso di droghe e.v., alta prevalenza locale. Se presenti in sepsi o shock, si aggiunge vancomicina (o linezolid). Le linee guida sconsigliano la copertura anti-MRSA quando il rischio è basso.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-052",
+   "number": 52,
+   "question": "Un uomo di 72 anni, ricoverato da 9 giorni in medicina per scompenso cardiaco, sviluppa febbre, nuovo infiltrato polmonare e shock. Un tampone nasale di screening all'ingresso era positivo per MRSA. Ha ricevuto ceftriaxone 10 giorni prima. Quale terapia empirica è più appropriata?",
+   "options": [
+    "Amoxicillina/clavulanato e.v. in monoterapia",
+    "Piperacillina/tazobactam + vancomicina",
+    "Ceftriaxone + azitromicina, come nella polmonite comunitaria",
+    "Levofloxacina in monoterapia per os",
+    "Ceftriaxone + metronidazolo per coprire i germi anaerobi"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Piperacillina/tazobactam + vancomicina",
+   "explanation": "Polmonite nosocomiale (insorta dopo 48 ore di ricovero) con shock, antibiotici recenti e colonizzazione da MRSA: servono copertura antipseudomonas (piperacillina/tazobactam, cefepime o meropenem) e anti-MRSA (vancomicina o linezolid). Ceftriaxone, amoxicillina/clavulanato e levofloxacina da sola non coprono adeguatamente né Pseudomonas né MRSA.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-053",
+   "number": 53,
+   "question": "Una donna di 42 anni, senza comorbidità né ricoveri o antibiotici recenti, si presenta con polmonite lobare comunitaria, PA 84/50 mmHg dopo fluidi e FR 30/min. Non ha fattori di rischio per MRSA o Pseudomonas. Quale schema empirico è più appropriato?",
+   "options": [
+    "Meropenem + vancomicina + caspofungina",
+    "Ceftriaxone + azitromicina",
+    "Amoxicillina per os 1 g ogni 8 ore",
+    "Levofloxacina + linezolid + amfotericina B",
+    "Piperacillina/tazobactam + vancomicina + amikacina"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Ceftriaxone + azitromicina",
+   "explanation": "Polmonite comunitaria grave senza fattori di rischio per germi resistenti: β-lattamico (ceftriaxone o amoxicillina/clavulanato e.v.) + macrolide (azitromicina) per i patogeni atipici (Legionella, Mycoplasma); in alternativa β-lattamico + fluorochinolone. Gli schemi con tre farmaci ad ampio spettro sono eccessivi e favoriscono le resistenze.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-054",
+   "number": 54,
+   "question": "Un ragazzo di 24 anni ha un'appendicite perforata con peritonite localizzata, febbre a 39 °C, FC 120 bpm, PA 100/60 mmHg. Non ha fattori di rischio per germi multiresistenti. Oltre alla chirurgia, quale schema antibiotico copre i patogeni attesi?",
+   "options": [
+    "Ceftriaxone + metronidazolo",
+    "Ceftriaxone in monoterapia ad alte dosi",
+    "Vancomicina e.v. in monoterapia",
+    "Azitromicina + doxiciclina",
+    "Gentamicina in monoterapia una volta al giorno"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ceftriaxone + metronidazolo",
+   "explanation": "Le infezioni intra-addominali comunitarie sono polimicrobiche: enterobatteri (E. coli, Klebsiella) e anaerobi (Bacteroides fragilis). Ceftriaxone copre i Gram negativi ma non gli anaerobi: va associato metronidazolo (in alternativa amoxicillina/clavulanato o piperacillina/tazobactam nei casi gravi). Il pilastro resta il controllo chirurgico della fonte.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-055",
+   "number": 55,
+   "question": "Un uomo di 63 anni, alla terza laparotomia per deiscenza anastomotica, è in nutrizione parenterale totale con CVC da 3 settimane e in terapia con meropenem da 10 giorni. Sviluppa nuovo shock settico. Il Candida è isolato da tampone rettale, urine e drenaggio. Quale modifica terapeutica è più appropriata?",
+   "options": [
+    "Fluconazolo per os 200 mg/die, da iniziare dopo la rimozione del CVC",
+    "Nessun antifungino finché le emocolture non risultano positive per lieviti",
+    "Sostituire meropenem con colistina in monoterapia",
+    "Aggiungere un'echinocandina",
+    "Sospendere tutti gli antibiotici per favorire il ripristino della flora"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Aggiungere un'echinocandina",
+   "explanation": "Rischio alto di candidosi invasiva: chirurgia addominale ripetuta con deiscenza, nutrizione parenterale, CVC, antibiotici ad ampio spettro prolungati, colonizzazione multisito (indice di colonizzazione elevato). In shock settico con questi fattori si aggiunge un antifungino empirico: echinocandina (caspofungina, anidulafungina, micafungina), preferita al fluconazolo per lo spettro (C. glabrata, C. krusei). Le emocolture sono positive in meno della metà delle candidosi invasive.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-056",
+   "number": 56,
+   "question": "Una donna di 70 anni con urosepsi ha iniziato piperacillina/tazobactam + vancomicina. Dopo 48 ore è sfebbrata, i vasopressori sono sospesi e le emocolture crescono Escherichia coli sensibile a ceftriaxone, amoxicillina/clavulanato e ciprofloxacina. Qual è la condotta corretta?",
+   "options": [
+    "Passare a ceftriaxone e sospendere la vancomicina",
+    "Proseguire lo schema in corso per 14 giorni, perché il paziente sta migliorando",
+    "Aggiungere meropenem per coprire eventuali ESBL",
+    "Sospendere tutti gli antibiotici, dato il miglioramento clinico",
+    "Sostituire la vancomicina con linezolid e proseguire piperacillina/tazobactam"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Passare a ceftriaxone e sospendere la vancomicina",
+   "explanation": "De-escalation: con un isolato sensibile e il paziente in miglioramento si passa all'antibiotico a spettro più stretto efficace e si sospende la copertura non necessaria (vancomicina senza Gram positivi isolati). Le linee guida suggeriscono di rivalutare ogni giorno la de-escalation. Sospendere tutto alla 48ª ora sarebbe prematuro per una batteriemia.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-057",
+   "number": 57,
+   "question": "Quale affermazione sulla durata della terapia antibiotica nella sepsi è corretta?",
+   "options": [
+    "Va proseguita sempre per almeno 14 giorni, indipendentemente dal focolaio",
+    "Va sospesa appena le emocolture risultano negative, anche dopo 24 ore",
+    "La procalcitonina va usata per decidere se iniziare l'antibiotico, non per sospenderlo",
+    "È determinata dal valore della PCR, che deve tornare normale prima di sospendere",
+    "Con fonte controllata, in genere bastano circa 7 giorni"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Con fonte controllata, in genere bastano circa 7 giorni",
+   "explanation": "Le linee guida suggeriscono durate brevi (circa 7 giorni) quando la fonte è controllata e la risposta è buona; esistono eccezioni (endocardite, osteomielite, ascessi non drenati, S. aureus batteriemico, Candida). La procalcitonina, insieme alla clinica, si usa per decidere quando sospendere, non per iniziare. La PCR non decide la durata.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-058",
+   "number": 58,
+   "question": "Durante l'infusione di vancomicina 1,5 g in 30 minuti, un uomo sviluppa eritema e prurito al volto, al collo e alla parte alta del tronco, con PA scesa da 130/80 a 105/65 mmHg. Non ha broncospasmo né edema della glottide. Qual è la diagnosi più probabile?",
+   "options": [
+    "Anafilassi IgE-mediata, che controindica per sempre la vancomicina",
+    "Sindrome DRESS da glicopeptidi",
+    "Reazione da infusione rapida di vancomicina",
+    "Sindrome di Stevens-Johnson in fase iniziale",
+    "Shock settico in peggioramento da batteriemia non coperta"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Reazione da infusione rapida di vancomicina",
+   "explanation": "Infusione troppo rapida di vancomicina: liberazione di istamina non IgE-mediata, con eritema di volto, collo e tronco superiore, prurito, a volte ipotensione (un tempo «sindrome dell'uomo rosso»). Si sospende l'infusione, si dà un antistaminico e si riprende più lentamente (almeno 60 minuti per 1 g; 10–15 mg/min). Non è un'allergia e non controindica il farmaco.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-059",
+   "number": 59,
+   "question": "Un uomo di 35 anni, 90 kg, in shock settico da polmonite ha clearance della creatinina misurata di 160 mL/min. Riceve piperacillina/tazobactam. Come si può ottimizzare l'efficacia del β-lattamico?",
+   "options": [
+    "Ridurre la dose per il rischio di neurotossicità da accumulo",
+    "Somministrare la dose giornaliera in un unico bolo rapido",
+    "Associare sempre un aminoglicoside per tutta la durata della terapia",
+    "Sostituirlo con un fluorochinolone per os, con migliore biodisponibilità",
+    "Infusione prolungata o continua dopo una dose di carico"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Infusione prolungata o continua dopo una dose di carico",
+   "explanation": "I β-lattamici hanno attività tempo-dipendente (conta il tempo sopra la MIC). Nel paziente settico con aumentata clearance renale (> 130 mL/min) i livelli sono spesso insufficienti. Le linee guida suggeriscono infusione prolungata (3–4 ore) o continua dopo un carico. Gli aminoglicosidi invece sono concentrazione-dipendenti (dose unica giornaliera).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-060",
+   "number": 60,
+   "question": "Una paziente oncologica con port-a-cath da 2 anni e catetere venoso centrale femorale posizionato 6 giorni fa sviluppa brivido durante le infusioni, febbre e shock. Il sito femorale è arrossato e secernente. Non ci sono altri focolai. Oltre all'antibiotico, cosa va fatto?",
+   "options": [
+    "Lock antibiotico del catetere femorale e proseguire l'uso",
+    "Sostituire il catetere femorale su filo guida nella stessa sede",
+    "Lasciare il catetere e attendere l'esito delle emocolture",
+    "Rimuovere il catetere venoso centrale femorale",
+    "Aggiungere un antifungino lasciando in sede il catetere"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Rimuovere il catetere venoso centrale femorale",
+   "explanation": "Infezione correlata a catetere con shock settico o segni locali di infezione del tunnel o dell'emergenza: il CVC va rimosso (controllo della fonte), con coltura della punta e nuove emocolture. Non si sostituisce su filo guida nella stessa sede infetta. Il lock antibiotico è un'opzione solo per cateteri a lungo termine non sostituibili, senza shock né infezione locale.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Antibiotici empirici, MRSA, Pseudomonas e controllo della fonte",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-061",
+   "number": 61,
+   "question": "Quale definizione descrive meglio lo shock?",
+   "options": [
+    "Squilibrio tra apporto e consumo di ossigeno a livello cellulare",
+    "Pressione sistolica inferiore a 90 mmHg per almeno 30 minuti, indipendentemente dalla perfusione",
+    "Lattato superiore a 4 mmol/L associato a qualsiasi infezione documentata",
+    "PAM inferiore a 65 mmHg per oltre un'ora nonostante i vasopressori",
+    "Tachicardia superiore a 120 bpm con pressione differenziale ridotta"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Squilibrio tra apporto e consumo di ossigeno a livello cellulare",
+   "explanation": "Lo shock è un'insufficienza circolatoria acuta in cui l'apporto di O2 non soddisfa il fabbisogno cellulare (o le cellule non riescono a utilizzarlo). L'ipotensione è frequente ma non obbligatoria: esiste lo shock «criptico» con PA normale e lattato alto. I segni di ipoperfusione sono tre «finestre»: cute (marezzatura, CRT), rene (oliguria), cervello (alterazione mentale).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-062",
+   "number": 62,
+   "question": "Un uomo di 50 anni con diarrea profusa da 4 giorni ha PA 82/60 mmHg, FC 128 bpm, cute fredda. Dati emodinamici: PVC 1 mmHg, PCWP 4 mmHg, IC 1,8 L/min/m², SVR 1.800 dyn·s·cm⁻⁵, SvO2 55%. Qual è il tipo di shock?",
+   "options": [
+    "Distributivo",
+    "Ipovolemico",
+    "Cardiogeno",
+    "Ostruttivo da tamponamento",
+    "Neurogeno"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Ipovolemico",
+   "explanation": "Pressioni di riempimento basse (PVC, PCWP), portata bassa e resistenze alte (vasocostrizione compensatoria), SvO2 bassa per aumentata estrazione: profilo ipovolemico, qui da perdite gastrointestinali. Si tratta con il ripristino del volume.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-063",
+   "number": 63,
+   "question": "Una donna di 68 anni, 10 ore dopo un dolore toracico, ha PA 78/56 mmHg, rantoli fino ai campi medi, estremità fredde. Dati: PVC 14 mmHg, PCWP 26 mmHg, IC 1,6 L/min/m², SVR 1.700 dyn·s·cm⁻⁵, SvO2 48%. Qual è l'interpretazione?",
+   "options": [
+    "Shock distributivo con edema polmonare non cardiogeno",
+    "Shock ipovolemico in paziente con BPCO",
+    "Shock ostruttivo da embolia polmonare massiva",
+    "Shock cardiogeno da insufficienza ventricolare sinistra",
+    "Quadro normale per l'età, compensato"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Shock cardiogeno da insufficienza ventricolare sinistra",
+   "explanation": "PCWP molto alta (> 18 mmHg), IC < 2,2 L/min/m², SVR alte e SvO2 bassa: shock cardiogeno da insufficienza del VS, probabilmente da infarto esteso. È il profilo «freddo e umido» della classificazione di Forrester/Stevenson. L'edema polmonare è cardiogeno (PCWP alta).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-064",
+   "number": 64,
+   "question": "Un uomo di 60 anni con polmonite, dopo 3 litri di cristalloidi, ha PA 84/40 mmHg, FC 115 bpm, cute calda. Dati: PVC 6 mmHg, PCWP 9 mmHg, IC 4,8 L/min/m², SVR 520 dyn·s·cm⁻⁵, SvO2 80%. Qual è il profilo emodinamico?",
+   "options": [
+    "Cardiogeno, per la SvO2 elevata da ridotta estrazione miocardica",
+    "Ipovolemico non ancora corretto",
+    "Ostruttivo, con disaccoppiamento delle pressioni di riempimento",
+    "Cardiogeno destro con sovraccarico di volume",
+    "Distributivo iperdinamico"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Distributivo iperdinamico",
+   "explanation": "Resistenze molto basse, portata alta, pressioni di riempimento normali dopo i fluidi, SvO2 alta per ridotta estrazione periferica: shock distributivo iperdinamico, tipico dello shock settico rianimato. Prima dei fluidi la portata può essere bassa (componente ipovolemica relativa).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-065",
+   "number": 65,
+   "question": "Una donna di 45 anni, al quinto giorno dopo protesi d'anca, ha dispnea improvvisa, PA 80/55 mmHg, turgore giugulare, polmoni puliti. ECG: tachicardia sinusale, S1Q3T3, nessun sopraslivellamento ST nemmeno in V4R. Dati: PVC 18 mmHg, PCWP 7 mmHg, IC 1,7 L/min/m², SVR 1.600 dyn·s·cm⁻⁵. Qual è la diagnosi più probabile?",
+   "options": [
+    "Shock cardiogeno da infarto del ventricolo sinistro",
+    "Shock ostruttivo da embolia polmonare massiva",
+    "Shock distributivo da sepsi della ferita chirurgica",
+    "Shock ipovolemico da ematoma della coscia",
+    "Shock anafilattico da antibiotico perioperatorio"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Shock ostruttivo da embolia polmonare massiva",
+   "explanation": "PVC alta con PCWP bassa («disaccoppiamento»: il VD non riesce a riempire il VS), portata bassa, SVR alte: shock ostruttivo da ostacolo al circolo polmonare. Il contesto (postoperatorio ortopedico, S1Q3T3, polmoni puliti) indica embolia polmonare massiva. L'infarto del VD dà un profilo simile, ma con ST sopraslivellato in V4R.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-066",
+   "number": 66,
+   "question": "Un uomo con carcinoma polmonare ha dispnea ingravescente, PA 85/70 mmHg con polso paradosso di 18 mmHg, giugulari turgide, toni cardiaci ovattati. Dati: PVC 19 mmHg, pressione diastolica in arteria polmonare 19 mmHg, PCWP 19 mmHg, IC 1,5 L/min/m². Qual è la diagnosi?",
+   "options": [
+    "Pneumotorace iperteso",
+    "Embolia polmonare massiva",
+    "Tamponamento cardiaco",
+    "Infarto del ventricolo destro",
+    "Pericardite costrittiva cronica stabile"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Tamponamento cardiaco",
+   "explanation": "Equalizzazione delle pressioni diastoliche (PVC = PAD polmonare = PCWP, circa 15–20 mmHg), polso paradosso > 10 mmHg, triade di Beck (ipotensione, giugulari turgide, toni ovattati): tamponamento cardiaco, qui probabilmente neoplastico. Terapia: pericardiocentesi; nel frattempo fluidi, evitare vasodilatatori e ventilazione a pressione positiva se possibile.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-067",
+   "number": 67,
+   "question": "In quale delle seguenti forme di shock le resistenze vascolari sistemiche sono tipicamente ridotte?",
+   "options": [
+    "Shock cardiogeno",
+    "Shock ipovolemico",
+    "Shock emorragico",
+    "Tamponamento cardiaco",
+    "Shock neurogeno"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Shock neurogeno",
+   "explanation": "SVR ridotte (< 800) negli shock distributivi: settico, anafilattico, neurogeno, da insufficienza surrenalica, da farmaci vasodilatatori. Negli altri (ipovolemico, emorragico, cardiogeno, ostruttivo) le SVR aumentano per la vasocostrizione compensatoria.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-068",
+   "number": 68,
+   "question": "All'esame obiettivo un paziente ipoteso ha cute calda e arrossata, polsi periferici ampi e scattanti, pressione differenziale ampia (PA 90/38 mmHg) e riempimento capillare di 1 secondo. A quale categoria di shock è compatibile il quadro?",
+   "options": [
+    "Cardiogeno",
+    "Ipovolemico",
+    "Distributivo",
+    "Ostruttivo",
+    "Nessuno: la perfusione periferica è normale"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Distributivo",
+   "explanation": "Shock «caldo»: vasodilatazione con cute calda, polsi scattanti, diastolica bassa e differenziale ampia, CRT rapido. È tipico della fase iperdinamica dello shock settico e dell'anafilassi. Negli altri tipi di shock la cute è fredda e marezzata e il CRT allungato (> 3 s). Un CRT normale non esclude lo shock se l'ipotensione è presente.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-069",
+   "number": 69,
+   "question": "Un uomo di 28 anni cade da una moto e riporta frattura-lussazione di C5 con tetraplegia. PA 76/40 mmHg, FC 46 bpm, cute calda e asciutta sotto la lesione, FAST negativa, emoglobina stabile. Qual è la causa più probabile dell'ipotensione?",
+   "options": [
+    "Shock neurogeno",
+    "Shock emorragico da lesione splenica occulta",
+    "Contusione miocardica con shock cardiogeno",
+    "Pneumotorace iperteso",
+    "Shock spinale, che equivale allo shock neurogeno"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Shock neurogeno",
+   "explanation": "Lesione midollare sopra T6: interruzione del simpatico con vasodilatazione (cute calda sotto la lesione) e bradicardia (vago non contrastato). Ipotensione + bradicardia nel trauma orienta allo shock neurogeno, ma prima va sempre esclusa l'emorragia. Lo shock spinale è diverso: è la perdita transitoria dei riflessi sotto la lesione, non un problema emodinamico.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-070",
+   "number": 70,
+   "question": "In un paziente ipoteso l'ecografia clinica al letto (POCUS) mostra vena cava inferiore di 0,8 cm con collasso inspiratorio > 50%, ventricolo sinistro piccolo e iperdinamico con contatto delle pareti in sistole, assenza di versamento pericardico, sliding pleurico bilaterale e linee A. Qual è l'interpretazione?",
+   "options": [
+    "Tamponamento cardiaco in fase iniziale",
+    "Shock cardiogeno con funzione sistolica ridotta",
+    "Pneumotorace iperteso sinistro",
+    "Ipovolemia: probabile risposta ai fluidi",
+    "Embolia polmonare massiva con dilatazione del ventricolo destro"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Ipovolemia: probabile risposta ai fluidi",
+   "explanation": "VCI piccola e collassabile (< 1–1,5 cm, collasso > 50%) e VS iperdinamico «kissing walls» indicano ipovolemia (o distributivo con ipovolemia relativa): probabile risposta ai fluidi. Il tamponamento dà versamento con VCI dilatata, l'EP dà VD dilatato e VCI piena, il pneumotorace dà assenza di sliding. È lo schema del protocollo RUSH (pompa, serbatoio, tubi).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Classificazione degli shock e profili emodinamici",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-071",
+   "number": 71,
+   "question": "Quale combinazione di criteri definisce classicamente lo shock cardiogeno?",
+   "options": [
+    "PAS < 90 mmHg, indice cardiaco > 4 L/min/m², PCWP < 8 mmHg",
+    "PAM < 65 mmHg, resistenze sistemiche < 800 dyn·s·cm⁻⁵, SvO2 > 80%",
+    "PAS < 100 mmHg, FR ≥ 22/min, alterazione dello stato mentale",
+    "PAS < 90 mmHg, IC < 2,2 L/min/m², PCWP > 15 mmHg",
+    "Troponina > 99° percentile con frazione di eiezione < 40%, anche senza ipotensione"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "PAS < 90 mmHg, IC < 2,2 L/min/m², PCWP > 15 mmHg",
+   "explanation": "Criteri classici (SHOCK trial): PAS < 90 mmHg per ≥ 30 minuti (o vasopressori per mantenerla), segni di ipoperfusione (oliguria, alterazione mentale, cute fredda, lattato > 2), indice cardiaco ridotto (< 1,8 senza supporto, < 2,2 con supporto) e pressioni di riempimento elevate (PCWP > 15–18 mmHg). La causa più frequente è l'infarto esteso del VS.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-072",
+   "number": 72,
+   "question": "Un uomo di 61 anni ha dolore toracico da 2 ore, sopraslivellamento ST da V1 a V5, PA 78/50 mmHg, estremità fredde, rantoli bibasali, lattato 5,2 mmol/L. Il centro ha un laboratorio di emodinamica attivo h24. Qual è la priorità?",
+   "options": [
+    "Fibrinolisi sistemica e coronarografia elettiva dopo 24 ore",
+    "Coronarografia e angioplastica immediata",
+    "Contropulsatore aortico di routine prima di qualsiasi altra procedura",
+    "Infusione di 2 litri di cristalloidi e rivalutazione dopo 6 ore",
+    "Angioplastica immediata di tutte le stenosi coronariche significative, anche non colpevoli"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Coronarografia e angioplastica immediata",
+   "explanation": "Nello shock cardiogeno da sindrome coronarica acuta la rivascolarizzazione immediata (PCI) migliora la sopravvivenza (SHOCK trial). Si tratta solo la lesione colpevole in acuto: trattare subito anche le altre aumenta morte e dialisi (CULPRIT-SHOCK). Il contropulsatore di routine non serve (IABP-SHOCK II). La fibrinolisi è un'alternativa solo se la PCI non è disponibile in tempi utili.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-073",
+   "number": 73,
+   "question": "Una donna di 72 anni con infarto anteriore esteso ha PA 72/48 mmHg, FC 110 bpm, cute fredda e sudata, rantoli fino ai campi medi, oliguria. Non risponde a un piccolo bolo di fluidi. Quale supporto farmacologico è più appropriato?",
+   "options": [
+    "Dobutamina da sola, perché aumenta la contrattilità senza effetti sulla pressione",
+    "Nitroglicerina e.v. ad alte dosi per ridurre il precarico",
+    "Furosemide 250 mg e.v. come unico trattamento",
+    "Noradrenalina, eventualmente associata a dobutamina",
+    "Dopamina a basse dosi per l'effetto renale protettivo"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Noradrenalina, eventualmente associata a dobutamina",
+   "explanation": "Con ipotensione marcata serve prima un vasopressore: la noradrenalina è preferita (meno aritmie e mortalità più bassa rispetto alla dopamina). Se persiste bassa portata si aggiunge un inotropo (dobutamina). La dobutamina da sola può peggiorare l'ipotensione (vasodilatazione β2). Nitrati e diuretici ad alte dosi sono controindicati con PA così bassa.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-074",
+   "number": 74,
+   "question": "Un uomo di 66 anni con STEMI inferiore diventa ipoteso (PA 76/50 mmHg) dopo una compressa di nitroglicerina sublinguale. Giugulari turgide, polmoni puliti. ECG: sopraslivellamento ST in V4R. Qual è la condotta corretta?",
+   "options": [
+    "Furosemide e.v. per ridurre la congestione venosa",
+    "Altra nitroglicerina e.v. per il dolore persistente",
+    "Fluidi e.v. e niente nitrati",
+    "Morfina ad alte dosi e posizione seduta",
+    "Contropulsatore aortico e restrizione dei fluidi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Fluidi e.v. e niente nitrati",
+   "explanation": "Infarto del ventricolo destro (circa un terzo degli infarti inferiori): ipotensione, giugulari turgide, polmoni puliti, ST sopraslivellato in V4R. Il VD dipende dal precarico: si danno fluidi e si evitano nitrati, diuretici e morfina, che lo riducono. Se l'ipotensione persiste: inotropi e riperfusione precoce.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-075",
+   "number": 75,
+   "question": "Un uomo di 70 anni, al quarto giorno da un infarto inferiore non riperfuso, sviluppa improvvisamente edema polmonare acuto e PA 80/50 mmHg. Si ausculta un soffio olosistolico apicale irradiato all'ascella, senza fremito. La curva di incuneamento mostra onde v giganti; la saturazione di O2 non aumenta passando dall'atrio al ventricolo destro. Qual è la diagnosi?",
+   "options": [
+    "Rottura del setto interventricolare",
+    "Rottura della parete libera con tamponamento",
+    "Reinfarto esteso della parete anteriore",
+    "Pericardite post-infartuale (sindrome di Dressler)",
+    "Rottura di muscolo papillare con insufficienza mitralica acuta"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Rottura di muscolo papillare con insufficienza mitralica acuta",
+   "explanation": "Complicanze meccaniche (giorni 2–7): rottura di muscolo papillare (più spesso il posteromediale, irrorato solo dalla coronaria destra → infarti inferiori): soffio apicale irradiato all'ascella, edema polmonare, onde v giganti. Rottura del setto: soffio con fremito parasternale e salto di saturazione tra atrio e ventricolo destro. Rottura di parete libera: tamponamento e dissociazione elettromeccanica. Tutte richiedono chirurgia urgente.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-076",
+   "number": 76,
+   "question": "Una donna di 56 anni in shock settico da pielonefrite ha troponina T ad alta sensibilità 62 ng/L (riferimento < 14), ECG con tachicardia sinusale senza sopraslivellamento ST, ecocardiogramma con ipocinesia globale e frazione di eiezione 35%. Coronarie non note. Qual è l'interpretazione più probabile?",
+   "options": [
+    "Cardiomiopatia settica, in genere reversibile",
+    "STEMI equivalente da trattare con angioplastica immediata",
+    "Miocardite virale che richiede biopsia endomiocardica urgente",
+    "Dissezione aortica con coinvolgimento coronarico",
+    "Errore analitico, perché la troponina non sale nella sepsi"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Cardiomiopatia settica, in genere reversibile",
+   "explanation": "In sepsi la troponina sale spesso (danno da domanda, citochine) e circa metà dei pazienti ha disfunzione miocardica (sistolica o diastolica, ventricolo sinistro o destro), reversibile in 7–10 giorni. Senza sopraslivellamento ST né quadro di sindrome coronarica, l'interpretazione più probabile è la cardiomiopatia settica. Troponina hs normale < 99° percentile (circa < 14 ng/L per la troponina T).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-077",
+   "number": 77,
+   "question": "Un uomo di 62 anni con febbre, tosse e dispnea ha NT-proBNP 90 pg/mL. Come si interpreta il dato?",
+   "options": [
+    "Elevato: conferma uno scompenso cardiaco acuto",
+    "Non interpretabile in presenza di febbre",
+    "Rende improbabile uno scompenso acuto come causa",
+    "Indica shock cardiogeno imminente",
+    "Indica embolia polmonare con sovraccarico del ventricolo destro"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Rende improbabile uno scompenso acuto come causa",
+   "explanation": "NT-proBNP: in acuto valori < 300 pg/mL escludono con buona affidabilità uno scompenso (cut-off ambulatoriale < 125 pg/mL); per il BNP < 100 pg/mL. Valori alti orientano ma vanno corretti per età, funzione renale (aumentano nell'insufficienza renale) e obesità (diminuiscono). Sale anche in EP, sepsi, FA.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-078",
+   "number": 78,
+   "question": "Una donna di 75 anni con cardiopatia ischemica nota ha dispnea a riposo, ortopnea, rantoli bilaterali, edemi declivi. PA 150/90 mmHg, estremità calde, riempimento capillare 2 secondi, lattato 1,3 mmol/L. In quale profilo emodinamico rientra e come si tratta?",
+   "options": [
+    "Caldo e umido: diuretico e.v. e vasodilatatore",
+    "Freddo e umido: noradrenalina e dobutamina",
+    "Freddo e asciutto: fluidi e.v. cauti",
+    "Caldo e asciutto: nessuna terapia",
+    "Shock cardiogeno: contropulsatore e intubazione immediata"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Caldo e umido: diuretico e.v. e vasodilatatore",
+   "explanation": "Classificazione clinica di Stevenson: congestione (umido/asciutto) e perfusione (caldo/freddo). Caldo e umido (il più frequente): diuretici e.v., vasodilatatori se la PA lo permette. Freddo e umido: inotropi e/o vasopressori, poi diuretici. Freddo e asciutto: fluidi cauti. Caldo e asciutto: compenso. Qui c'è congestione con perfusione conservata (cute calda, lattato normale).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-079",
+   "number": 79,
+   "question": "Quale affermazione sul contropulsatore aortico (IABP) nello shock cardiogeno da infarto è corretta?",
+   "options": [
+    "Va posizionato in tutti i pazienti perché riduce la mortalità a 30 giorni",
+    "Non è raccomandato di routine perché non riduce la mortalità",
+    "È controindicato solo nell'infarto del ventricolo destro",
+    "Aumenta il postcarico e la pressione diastolica, e per questo peggiora la perfusione coronarica",
+    "È indicato nell'insufficienza aortica grave associata a shock"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Non è raccomandato di routine perché non riduce la mortalità",
+   "explanation": "Lo studio IABP-SHOCK II non ha mostrato riduzione della mortalità con il contropulsatore nello shock da infarto: non va usato di routine. Può servire nelle complicanze meccaniche (rottura del setto, insufficienza mitralica acuta) come ponte alla chirurgia. Funziona riducendo il postcarico in sistole e aumentando la pressione diastolica; è controindicato nell'insufficienza aortica grave.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-080",
+   "number": 80,
+   "question": "Un uomo in shock cardiogeno inizia dobutamina. Prima: SvO2 45%, lattato 5,0 mmol/L, Hb 13 g/dL, SaO2 97%. Dopo 3 ore: SvO2 63%, lattato 2,8 mmol/L, Hb e SaO2 invariate. Come si interpreta?",
+   "options": [
+    "Peggioramento: la SvO2 che sale indica ridotta estrazione da danno mitocondriale",
+    "Errore di misura, perché la SvO2 non varia con la portata",
+    "Comparsa di uno shunt intracardiaco sinistro-destro",
+    "Nessuna variazione significativa, perché la SvO2 resta sotto il 65%",
+    "Aumento della portata con miglior apporto di O2"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Aumento della portata con miglior apporto di O2",
+   "explanation": "Per il principio di Fick, a parità di Hb, SaO2 e consumo di O2, la SvO2 varia con la portata cardiaca. Salire da 45% a 63% e il calo del lattato indicano una portata migliorata e un miglior apporto di O2. SvO2 normale 65–75%: c'è ancora margine. In sepsi una SvO2 alta può invece indicare difetto di estrazione, ma qui il contesto è cardiogeno.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock cardiogeno",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-081",
+   "number": 81,
+   "question": "Un motociclista di 30 anni, dopo un impatto toracico, ha dispnea ingravescente, SpO2 82%, PA 70/40 mmHg, FC 140 bpm, giugulari turgide, trachea deviata a sinistra, murmure assente e ipertimpanismo a destra. Qual è il primo intervento?",
+   "options": [
+    "Radiografia del torace urgente per confermare la diagnosi prima di agire",
+    "Decompressione immediata dell'emitorace destro",
+    "Pericardiocentesi ecoguidata",
+    "Intubazione e ventilazione a pressione positiva come prima manovra",
+    "Infusione di 2 litri di cristalloidi e trasfusione di emazie"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Decompressione immediata dell'emitorace destro",
+   "explanation": "Pneumotorace iperteso: diagnosi clinica (distress, ipotensione, giugulari turgide, trachea deviata controlateralmente, murmure assente, ipertimpanismo). Si decomprime subito, senza attendere la radiografia: ago nel 4°–5° spazio intercostale sulla linea ascellare media (adulti) o nel 2° spazio sull'emiclaveare, poi drenaggio toracico. La ventilazione a pressione positiva prima della decompressione peggiora il quadro.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-082",
+   "number": 82,
+   "question": "Una donna di 52 anni con embolia polmonare confermata alla angio-TC ha PA 78/50 mmHg da 30 minuti nonostante un piccolo bolo di fluidi, ventricolo destro dilatato e ipocinetico. Non ha controindicazioni al trattamento. Qual è la terapia indicata?",
+   "options": [
+    "Eparina a basso peso molecolare e osservazione in reparto",
+    "Filtro cavale inferiore come terapia primaria",
+    "Anticoagulante orale diretto per os e dimissione precoce",
+    "Cristalloidi 40 mL/kg per sostenere il ventricolo destro",
+    "Trombolisi sistemica con alteplase"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Trombolisi sistemica con alteplase",
+   "explanation": "EP ad alto rischio (shock): la trombolisi sistemica (alteplase 100 mg in 2 ore) riduce mortalità e recidive. In caso di controindicazioni o fallimento: embolectomia chirurgica o trattamento percutaneo con catetere. Il filtro cavale serve solo se l'anticoagulazione è controindicata. L'eparina non frazionata si usa insieme, perché è facilmente reversibile.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-083",
+   "number": 83,
+   "question": "Secondo le linee guida europee, cosa definisce un'embolia polmonare ad alto rischio?",
+   "options": [
+    "Troponina elevata con ventricolo destro dilatato all'ecocardiogramma",
+    "Instabilità emodinamica (arresto, shock o PAS < 90 mmHg persistente)",
+    "Punteggio sPESI ≥ 1, indipendentemente dalla pressione",
+    "D-dimero superiore a 5.000 ng/mL",
+    "Embolo a sella sulla biforcazione dell'arteria polmonare alla TC"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Instabilità emodinamica (arresto, shock o PAS < 90 mmHg persistente)",
+   "explanation": "Classificazione ESC: alto rischio = instabilità emodinamica (arresto cardiaco, shock ostruttivo, ipotensione persistente con PAS < 90 mmHg o calo ≥ 40 mmHg per > 15 minuti). Rischio intermedio-alto: emodinamica stabile ma con disfunzione del VD all'imaging E troponina elevata. Intermedio-basso: uno solo dei due o sPESI ≥ 1. Basso: sPESI 0 e nessun segno di danno del VD.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-084",
+   "number": 84,
+   "question": "Un uomo di 64 anni, 2 giorni dopo cardiochirurgia, diventa ipoteso (PA 80/60 mmHg) con FC 125 bpm e drenaggi poco produttivi. All'ecocardiogramma: versamento pericardico con collasso diastolico del ventricolo destro e vena cava inferiore dilatata senza variazioni respiratorie. Qual è il trattamento?",
+   "options": [
+    "Furosemide e.v. per ridurre il versamento",
+    "Nitroglicerina e.v. per ridurre il precarico",
+    "Aumento della PEEP per migliorare l'ossigenazione",
+    "Evacuazione del versamento (pericardiocentesi o revisione chirurgica)",
+    "Dobutamina e osservazione per 24 ore"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Evacuazione del versamento (pericardiocentesi o revisione chirurgica)",
+   "explanation": "Tamponamento cardiaco postoperatorio (spesso da coagulo localizzato, i drenaggi possono non essere produttivi): collasso diastolico delle camere destre, VCI pletorica. Terapia: evacuazione (pericardiocentesi o, dopo cardiochirurgia, revisione chirurgica). Nell'attesa: fluidi, evitare diuretici, nitrati e PEEP alta che riducono il ritorno venoso.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-085",
+   "number": 85,
+   "question": "Un uomo con embolia polmonare ad alto rischio, in attesa della trombolisi, ha PA 82/55 mmHg, VCI dilatata, ventricolo destro molto dilatato con setto spostato verso sinistra. Quale supporto emodinamico è più appropriato nel frattempo?",
+   "options": [
+    "Boli rapidi di cristalloidi fino a 30 mL/kg per aumentare il precarico",
+    "Intubazione immediata con PEEP elevata per ridurre il lavoro respiratorio",
+    "Nitroglicerina e.v. per ridurre la pressione polmonare",
+    "Furosemide ad alte dosi per scaricare il ventricolo destro",
+    "Noradrenalina e fluidi solo con cautela"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Noradrenalina e fluidi solo con cautela",
+   "explanation": "Nello shock da EP il VD sovraccarico non tollera grandi volumi: fluidi eccessivi dilatano ancora il VD, spostano il setto e riducono il riempimento del VS. Si danno al massimo boli cauti (≤ 500 mL) se la VCI non è piena; il farmaco di scelta per mantenere la pressione di perfusione coronarica del VD è la noradrenalina, con eventuale dobutamina. L'intubazione va evitata se possibile (l'induzione e la PEEP possono precipitare l'arresto).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-086",
+   "number": 86,
+   "question": "Una donna di 34 anni in terapia estroprogestinica ha dispnea improvvisa. Emogasanalisi in aria ambiente a livello del mare: pH 7,48, PaCO2 30 mmHg, PaO2 62 mmHg, HCO3⁻ 22 mEq/L. Come si interpreta?",
+   "options": [
+    "Alcalosi respiratoria con gradiente alveolo-arterioso aumentato (circa 50 mmHg)",
+    "Alcalosi metabolica con ipossiemia da ipoventilazione",
+    "Alcalosi respiratoria con gradiente alveolo-arterioso normale, compatibile con ansia",
+    "Acidosi respiratoria acuta con ipossiemia lieve",
+    "Equilibrio acido-base normale con lieve ipossiemia"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Alcalosi respiratoria con gradiente alveolo-arterioso aumentato (circa 50 mmHg)",
+   "explanation": "pH alto con PaCO2 bassa = alcalosi respiratoria (HCO3⁻ ancora normale: forma acuta). Gradiente A-a: PAO2 = 0,21 × (760 − 47) − PaCO2/0,8 = 150 − 37,5 ≈ 112 mmHg; A-a = 112 − 62 = 50 mmHg. Normale circa (età/4) + 4, quindi < 15 mmHg nei giovani. Un gradiente aumentato indica un'alterazione del rapporto ventilazione/perfusione, come nell'EP; nell'iperventilazione da ansia il gradiente è normale.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-087",
+   "number": 87,
+   "question": "Un uomo di 75 anni con bassa probabilità clinica di embolia polmonare (Wells 1) ha D-dimero 650 ng/mL FEU. Come si interpreta?",
+   "options": [
+    "Positivo: va eseguita una angio-TC polmonare",
+    "Positivo: va iniziata subito l'anticoagulazione a dose piena",
+    "Non interpretabile oltre i 70 anni",
+    "Sotto il cut-off per l'età (750 ng/mL): EP esclusa",
+    "Positivo: va ripetuto dopo 24 ore prima di decidere"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Sotto il cut-off per l'età (750 ng/mL): EP esclusa",
+   "explanation": "D-dimero normale < 500 ng/mL FEU. Sopra i 50 anni si usa il cut-off aggiustato per l'età: età × 10 ng/mL (75 anni → 750). Con probabilità clinica bassa o intermedia, un D-dimero sotto il cut-off esclude l'EP senza imaging. Con probabilità alta il D-dimero non si usa: si va direttamente all'angio-TC.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-088",
+   "number": 88,
+   "question": "Un uomo con BPCO grave, intubato per riacutizzazione, è ventilato con frequenza 24/min e volume corrente 600 mL. Pochi minuti dopo diventa ipoteso (PA 65/40 mmHg), con pressione di picco elevata e curva di flusso che non torna a zero a fine espirazione. Murmure presente bilateralmente. Qual è la prima manovra?",
+   "options": [
+    "Drenaggio toracico bilaterale alla cieca",
+    "Aumento della PEEP a 15 cmH2O",
+    "Staccare il paziente dal ventilatore e lasciarlo espirare",
+    "Trombolisi empirica per sospetta embolia polmonare",
+    "Aumento della frequenza respiratoria per ridurre la PaCO2"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Staccare il paziente dal ventilatore e lasciarlo espirare",
+   "explanation": "Iperinflazione dinamica (auto-PEEP): con frequenza e volumi elevati in un paziente ostruttivo l'aria resta intrappolata, la pressione intratoracica sale e riduce il ritorno venoso fino allo shock ostruttivo. La prima manovra è staccare il ventilatore per alcuni secondi e lasciar espirare (con compressione toracica delicata), poi ridurre frequenza e volume e allungare il tempo espiratorio. Murmure presente bilaterale rende meno probabile il pneumotorace.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-089",
+   "number": 89,
+   "question": "Un uomo con pancreatite acuta grave ha ricevuto 14 litri di fluidi in 36 ore. Addome teso e disteso, diuresi 10 mL/h, pressioni di picco in aumento, PA 85/50 mmHg. La pressione intravescicale è 26 mmHg. Qual è la diagnosi?",
+   "options": [
+    "Sindrome compartimentale addominale",
+    "Ipertensione intra-addominale di grado I, fisiologica dopo i fluidi",
+    "Shock settico da necrosi pancreatica infetta",
+    "Ileo paralitico senza ripercussioni emodinamiche",
+    "Insufficienza renale da mezzo di contrasto"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Sindrome compartimentale addominale",
+   "explanation": "Pressione intra-addominale normale 5–7 mmHg (in terapia intensiva fino a circa 12). Ipertensione intra-addominale ≥ 12 mmHg; sindrome compartimentale addominale = PIA > 20 mmHg con nuova disfunzione d'organo. Causa shock ostruttivo (compressione della cava), oliguria, aumento delle pressioni ventilatorie. Fattori di rischio: grandi volumi di fluidi, pancreatite, chirurgia addominale. Terapia: decompressione, fino alla laparotomia.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-090",
+   "number": 90,
+   "question": "Quali segni compongono la triade di Beck?",
+   "options": [
+    "Ipertensione, bradicardia, respiro irregolare",
+    "Febbre, ittero, dolore in ipocondrio destro",
+    "Ipotensione, turgore giugulare, toni cardiaci ovattati",
+    "Polso paradosso, segno di Kussmaul, knock pericardico",
+    "Ipotensione, bradicardia, cute calda"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Ipotensione, turgore giugulare, toni cardiaci ovattati",
+   "explanation": "Triade di Beck (tamponamento): ipotensione, turgore giugulare, toni cardiaci ovattati. Altri segni: polso paradosso (calo della PAS > 10 mmHg in inspirazione), bassi voltaggi e alternanza elettrica all'ECG. Il segno di Kussmaul e il knock pericardico sono tipici della pericardite costrittiva. La triade di Cushing (ipertensione, bradicardia, respiro irregolare) indica ipertensione endocranica; la triade di Charcot riguarda la colangite.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock ostruttivo",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-091",
+   "number": 91,
+   "question": "Una donna di 34 anni, 10 minuti dopo aver mangiato un dolce con arachidi, ha orticaria diffusa, edema delle labbra, sibili, PA 78/40 mmHg e FC 130 bpm. Pesa 65 kg. Qual è il primo farmaco da somministrare?",
+   "options": [
+    "Adrenalina 1 mg e.v. in bolo rapido, come nell'arresto cardiaco",
+    "Clorfenamina 10 mg e.v. come prima scelta",
+    "Adrenalina 0,5 mg i.m. nella coscia",
+    "Metilprednisolone 125 mg e.v.",
+    "Salbutamolo per aerosol e rivalutazione dopo 15 minuti"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Adrenalina 0,5 mg i.m. nella coscia",
+   "explanation": "Il primo farmaco nell'anafilassi è l'adrenalina intramuscolare nella faccia anterolaterale della coscia: 0,01 mg/kg, massimo 0,5 mg nell'adulto, ripetibile ogni 5 minuti. Il bolo di 1 mg e.v. è la dose dell'arresto cardiaco e in un paziente con circolo può dare aritmie e crisi ipertensive. Antistaminici e steroidi sono terapie aggiuntive, non sostituiscono l'adrenalina.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-092",
+   "number": 92,
+   "question": "Nell'adulto con anafilassi, quale dose e concentrazione di adrenalina si usa per via intramuscolare?",
+   "options": [
+    "0,5 mg della soluzione 0,1 mg/mL (1:10.000) per via endovenosa",
+    "1 mg della soluzione 1 mg/mL, ripetuto ogni minuto",
+    "0,05 mg, ripetibile dopo 30 minuti",
+    "5 mg della soluzione 1 mg/mL in un'unica dose",
+    "0,5 mg della soluzione 1 mg/mL (1:1.000)"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "0,5 mg della soluzione 1 mg/mL (1:1.000)",
+   "explanation": "Adrenalina i.m.: soluzione 1 mg/mL (1:1.000), 0,5 mg nell'adulto (0,3 mg da 6 a 12 anni, 0,15 mg sotto i 6 anni). La soluzione 0,1 mg/mL (1:10.000) si usa e.v. nell'arresto cardiaco. Per via e.v. in anafilassi si usa solo in infusione titolata da personale esperto.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-093",
+   "number": 93,
+   "question": "Un uomo di 68 anni in terapia con bisoprololo ha anafilassi da mezzo di contrasto. Dopo tre dosi di adrenalina i.m., 2 litri di cristalloidi e un'infusione di adrenalina, resta ipoteso (PA 75/45 mmHg) e bradicardico (FC 52 bpm). Quale farmaco va considerato?",
+   "options": [
+    "Glucagone e.v.",
+    "Altri 4 litri di cristalloidi in bolo rapido",
+    "Metoprololo e.v. per controllare la frequenza",
+    "Ranitidina e.v. come unico trattamento aggiuntivo",
+    "Calcio gluconato e.v. come antidoto dei β-bloccanti"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Glucagone e.v.",
+   "explanation": "I β-bloccanti rendono l'anafilassi più grave e refrattaria all'adrenalina. Il glucagone attiva l'adenilato ciclasi indipendentemente dai recettori β e ha effetto inotropo e cronotropo: 1–5 mg e.v. in 5 minuti, poi infusione. Effetto collaterale frequente: vomito (proteggere le vie aeree).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-094",
+   "number": 94,
+   "question": "Un paziente ha avuto un episodio di ipotensione e orticaria durante l'induzione dell'anestesia. Si vuole documentare che si è trattato di anafilassi. Quale esame va richiesto e quando?",
+   "options": [
+    "IgE totali entro 10 minuti dall'esordio",
+    "Istamina urinaria nelle 24 ore successive",
+    "Triptasi sierica tra 1 e 2 ore dall'esordio",
+    "Prick test cutanei subito dopo la stabilizzazione",
+    "Complemento C3 e C4 a 6 ore dall'esordio"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Triptasi sierica tra 1 e 2 ore dall'esordio",
+   "explanation": "La triptasi (rilasciata dai mastociti) raggiunge il picco 1–2 ore dopo l'esordio e torna al basale in circa 24 ore. Si preleva appena possibile, a 1–2 ore e dopo 24 ore (valore basale). Un aumento rispetto al basale conferma l'attivazione mastocitaria. I test cutanei si fanno a distanza di 4–6 settimane.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-095",
+   "number": 95,
+   "question": "Un ragazzo di 19 anni ha avuto anafilassi da puntura di imenottero, risolta con una dose di adrenalina i.m. Dopo 6 ore di osservazione è asintomatico con parametri normali. Qual è la condotta corretta alla dimissione?",
+   "options": [
+    "Prescrizione di due autoiniettori di adrenalina e invio all'allergologo",
+    "Nessuna prescrizione, perché l'episodio è risolto con una sola dose",
+    "Prednisone per os per un mese per prevenire recidive",
+    "Antistaminico al bisogno come unica terapia in caso di nuova puntura",
+    "Controindicazione permanente all'immunoterapia specifica"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Prescrizione di due autoiniettori di adrenalina e invio all'allergologo",
+   "explanation": "Dopo un'anafilassi: osservazione (la reazione bifasica compare in circa il 5% dei casi, di solito entro 12 ore), prescrizione di due autoiniettori di adrenalina con istruzioni d'uso, piano d'azione scritto, invio all'allergologo. Nell'allergia al veleno di imenottero l'immunoterapia specifica riduce molto il rischio di recidive.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-096",
+   "number": 96,
+   "question": "Una donna di 60 anni con artrite reumatoide assume prednisone 20 mg/die da un anno; lo ha sospeso 5 giorni fa per vomito. Arriva con polmonite, PA 70/40 mmHg nonostante 3 litri di cristalloidi e noradrenalina in aumento. Na⁺ 128 mEq/L, K⁺ 5,4 mEq/L, glicemia 58 mg/dL. Qual è il provvedimento più urgente oltre all'antibiotico?",
+   "options": [
+    "Test di stimolo con ACTH e attesa del risultato prima di dare steroidi",
+    "Idrocortisone 100 mg e.v. subito",
+    "Fludrocortisone per os come unico steroide",
+    "Soluzione ipertonica al 3% per correggere rapidamente il sodio",
+    "Insulina e glucosio per l'iperkaliemia, senza steroidi"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Idrocortisone 100 mg e.v. subito",
+   "explanation": "Crisi surrenalica in paziente con soppressione dell'asse (più di 5 mg/die di prednisone per oltre 3–4 settimane) che ha sospeso lo steroide: shock refrattario, iponatriemia, iperkaliemia, ipoglicemia. Si dà subito idrocortisone 100 mg e.v. (poi 200 mg/die), senza attendere test. Il fludrocortisone non serve con dosi alte di idrocortisone, che ha già effetto mineralcorticoide.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-097",
+   "number": 97,
+   "question": "Una donna di 41 anni ha astenia, iperpigmentazione cutanea, ipotensione ortostatica e desiderio di sale. Quale profilo di laboratorio è compatibile con un'insufficienza surrenalica primitiva?",
+   "options": [
+    "Cortisolo alto, ACTH basso, Na⁺ alto, K⁺ basso",
+    "Cortisolo basso, ACTH basso, Na⁺ normale, K⁺ normale",
+    "Cortisolo normale, ACTH alto, Na⁺ alto, K⁺ alto",
+    "Cortisolo basso, ACTH alto, Na⁺ basso, K⁺ alto",
+    "Cortisolo alto, ACTH alto, Na⁺ basso, K⁺ basso"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Cortisolo basso, ACTH alto, Na⁺ basso, K⁺ alto",
+   "explanation": "Malattia di Addison: il surrene non produce cortisolo né aldosterone → cortisolo basso, ACTH alto (perdita del feedback, iperpigmentazione per l'azione della POMC), iponatriemia e iperkaliemia, a volte acidosi metabolica. Nella forma secondaria (ipofisaria) l'ACTH è basso, manca l'iperpigmentazione e il potassio è normale (aldosterone conservato). Cortisolo del mattino normale circa 5–25 µg/dL; < 3 µg/dL è diagnostico.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-098",
+   "number": 98,
+   "question": "Un ragazzo di 17 anni ha febbre alta da 12 ore, porpora che si estende rapidamente e non scompare alla digitopressione, PA 60/30 mmHg refrattaria a fluidi e noradrenalina. La TC mostra emorragia surrenalica bilaterale. Quale sindrome è e qual è il patogeno più probabile?",
+   "options": [
+    "Sindrome da shock tossico da Staphylococcus aureus",
+    "Sindrome di Waterhouse-Friderichsen da Neisseria meningitidis",
+    "Sindrome emolitico-uremica da Escherichia coli O157:H7",
+    "Porpora di Schoenlein-Henoch post-streptococcica",
+    "Febbre bottonosa da Rickettsia conorii"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Sindrome di Waterhouse-Friderichsen da Neisseria meningitidis",
+   "explanation": "Sepsi meningococcica fulminante con porpora, CID e shock; l'emorragia surrenalica bilaterale definisce la sindrome di Waterhouse-Friderichsen. Terapia: ceftriaxone o cefotaxime subito (anche prima delle colture se c'è ritardo), supporto, idrocortisone. Profilassi dei contatti stretti con ciprofloxacina, rifampicina o ceftriaxone.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-099",
+   "number": 99,
+   "question": "Un uomo con lesione midollare cervicale completa ha PA 80/45 mmHg e FC 44 bpm; un'emorragia è stata esclusa con FAST, TC e Hb stabile. Qual è la gestione emodinamica corretta?",
+   "options": [
+    "Restrizione dei fluidi per prevenire l'edema midollare",
+    "Solo osservazione, perché l'ipotensione si risolve sempre spontaneamente",
+    "Metilprednisolone ad alte dosi come terapia emodinamica",
+    "Fluidi, poi vasopressore; atropina se bradicardia sintomatica",
+    "Nitroprussiato per ridurre il postcarico"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Fluidi, poi vasopressore; atropina se bradicardia sintomatica",
+   "explanation": "Shock neurogeno: dopo aver escluso l'emorragia si danno fluidi; se non bastano, vasopressori con effetto α e β (noradrenalina; dopamina se prevale la bradicardia). Atropina o pacing per bradicardia sintomatica. Molti centri mantengono PAM 85–90 mmHg per circa 7 giorni per proteggere la perfusione midollare. Il metilprednisolone ad alte dosi non è raccomandato di routine.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-100",
+   "number": 100,
+   "question": "Quale affermazione sull'anafilassi è corretta?",
+   "options": [
+    "L'ipotensione è necessaria per porre la diagnosi",
+    "Gli antistaminici e.v. sono il trattamento di prima linea",
+    "I corticosteroidi prevengono con certezza la reazione bifasica",
+    "L'adrenalina è controindicata nei pazienti cardiopatici",
+    "Può presentarsi senza manifestazioni cutanee"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Può presentarsi senza manifestazioni cutanee",
+   "explanation": "L'anafilassi può manifestarsi senza orticaria o angioedema (fino al 10–20% dei casi), per esempio con ipotensione isolata dopo esposizione a un allergene noto, o con interessamento respiratorio e gastrointestinale. Non serve l'ipotensione per la diagnosi. L'adrenalina non ha controindicazioni assolute in anafilassi, nemmeno nei cardiopatici. Gli steroidi non prevengono in modo affidabile la reazione bifasica.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Anafilassi, shock neurogeno e crisi surrenalica",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-101",
+   "number": 101,
+   "question": "Secondo la classificazione ATLS, a quale classe di shock emorragico corrisponde una perdita del 30–40% della volemia, con FC 120–140 bpm, PA ridotta e paziente ansioso e confuso?",
+   "options": [
+    "Classe I",
+    "Classe II",
+    "Classe III",
+    "Classe IV",
+    "Classe V"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Classe III",
+   "explanation": "ATLS: classe I < 15% (< 750 mL), parametri quasi normali; classe II 15–30% (750–1.500 mL), FC 100–120, PA normale, differenziale ridotta; classe III 30–40% (1.500–2.000 mL), FC 120–140, PA ridotta, diuresi 5–15 mL/h, ansioso e confuso; classe IV > 40% (> 2.000 mL), FC > 140, PA molto ridotta, letargia. Volemia dell'adulto circa 70 mL/kg.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-102",
+   "number": 102,
+   "question": "Un uomo di 40 anni, dopo un incidente stradale, ha FC 120 bpm e PA 100/70 mmHg. Quanto vale lo shock index e come si interpreta?",
+   "options": [
+    "1,2: suggerisce un'emorragia significativa",
+    "0,8: nei limiti di norma, nessuna perdita rilevante",
+    "0,6: valore normale, che esclude lo shock",
+    "1,2: normale nei pazienti giovani e allenati, nessun intervento",
+    "20: indica shock irreversibile"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "1,2: suggerisce un'emorragia significativa",
+   "explanation": "Shock index = FC / PAS = 120 / 100 = 1,2. Normale 0,5–0,7. Valori > 0,9–1 indicano instabilità e rischio di trasfusione massiva, anche quando la PAS è ancora «normale». È un indicatore precoce, più sensibile della sola PA.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-103",
+   "number": 103,
+   "question": "Una donna di 35 anni arriva 20 minuti dopo una ferita da taglio alla coscia con abbondante sanguinamento. FC 132 bpm, PA 88/60 mmHg, cute fredda. L'emocromo all'arrivo mostra Hb 13,4 g/dL. Come si interpreta il valore di emoglobina?",
+   "options": [
+    "Esclude una perdita ematica significativa",
+    "Indica che la tachicardia è dovuta al dolore",
+    "Richiede di ripetere l'esame prima di qualsiasi trasfusione",
+    "Suggerisce un'emoconcentrazione da disidratazione cronica",
+    "Un'Hb normale non esclude un'emorragia acuta importante"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Un'Hb normale non esclude un'emorragia acuta importante",
+   "explanation": "Nelle prime ore di un'emorragia acuta si perde sangue intero: l'Hb resta inizialmente normale e scende solo con l'emodiluizione (fluidi, richiamo di liquido interstiziale). La decisione trasfusionale nel paziente instabile si basa su clinica e parametri emodinamici, non sull'Hb iniziale. Hb normale 13–17 g/dL nell'uomo, 12–16 nella donna.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-104",
+   "number": 104,
+   "question": "Un uomo di 25 anni con ferita da arma da taglio all'addome è in attesa della laparotomia, che avverrà tra 15 minuti. PA 78/50 mmHg, FC 130 bpm, vigile. Nessun trauma cranico. Quale obiettivo pressorio è appropriato prima del controllo chirurgico dell'emorragia?",
+   "options": [
+    "PAM ≥ 90 mmHg con cristalloidi in grandi volumi",
+    "PAS circa 80–90 mmHg (ipotensione permissiva)",
+    "PAS ≥ 120 mmHg per proteggere la perfusione renale",
+    "Nessun fluido né emoderivato fino alla sala operatoria",
+    "PAM ≥ 80 mmHg con noradrenalina come prima scelta"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "PAS circa 80–90 mmHg (ipotensione permissiva)",
+   "explanation": "Nel trauma penetrante senza trauma cranico si accetta un'ipotensione permissiva (PAS 80–90 mmHg, PAM 50–65) fino al controllo dell'emorragia: pressioni più alte e grandi volumi di cristalloidi aumentano il sanguinamento, diluiscono i fattori e peggiorano la coagulopatia. Nel trauma cranico invece si mantiene PAS ≥ 100–110 mmHg per la perfusione cerebrale.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-105",
+   "number": 105,
+   "question": "Un politraumatizzato con frattura di bacino instabile ha PA 70/40 mmHg, FC 140 bpm. È stato attivato il protocollo di trasfusione massiva; il trauma è avvenuto 50 minuti fa. Quale strategia è più appropriata?",
+   "options": [
+    "3 litri di cristalloidi prima di qualsiasi emoderivato",
+    "Solo emazie fino a Hb 10 g/dL, plasma dopo il risultato della coagulazione",
+    "Albumina al 20% e colloidi per ripristinare la pressione oncotica",
+    "Emazie, plasma e piastrine in rapporto 1:1:1 e acido tranexamico",
+    "Fattore VII attivato ricombinante come prima linea"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Emazie, plasma e piastrine in rapporto 1:1:1 e acido tranexamico",
+   "explanation": "Rianimazione emostatica (damage control resuscitation): emoderivati in rapporto bilanciato 1:1:1 (o 1:1:2), limitando i cristalloidi; acido tranexamico 1 g in 10 minuti + 1 g in 8 ore, entro 3 ore dal trauma (oltre le 3 ore aumenta la mortalità, studio CRASH-2). Stabilizzazione del bacino e controllo della fonte (angioembolizzazione, packing). Il fattore VII non è di prima linea.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-106",
+   "number": 106,
+   "question": "Quale combinazione costituisce la «triade letale» del paziente traumatizzato emorragico?",
+   "options": [
+    "Ipotermia, acidosi, coagulopatia",
+    "Ipotensione, bradicardia, respiro irregolare",
+    "Ipossiemia, ipercapnia, acidosi",
+    "Ipocalcemia, iperkaliemia, ipomagnesiemia",
+    "Tachicardia, oliguria, confusione"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Ipotermia, acidosi, coagulopatia",
+   "explanation": "Ipotermia (< 35 °C), acidosi (pH < 7,2) e coagulopatia si alimentano a vicenda: l'ipotermia riduce l'attività enzimatica della coagulazione, l'acidosi la peggiora, la coagulopatia aumenta il sanguinamento e quindi lo shock. Molti autori aggiungono l'ipocalcemia («diamante letale»). La triade di Cushing (ipertensione, bradicardia, respiro irregolare) indica ipertensione endocranica.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-107",
+   "number": 107,
+   "question": "Durante una trasfusione massiva (14 unità di emazie in 2 ore) un paziente sviluppa ipotensione resistente, parestesie periorali e QT allungato. Ca²⁺ ionizzato 0,78 mmol/L, K⁺ 4,9 mEq/L. Qual è la causa e la terapia?",
+   "options": [
+    "Iperkaliemia da emolisi: insulina e glucosio",
+    "Reazione emolitica acuta da incompatibilità AB0: sospendere tutto",
+    "Sovraccarico circolatorio (TACO): diuretico e.v.",
+    "Ipocalcemia da citrato: somministrare calcio",
+    "Ipomagnesiemia da diluizione: solfato di magnesio come unica terapia"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Ipocalcemia da citrato: somministrare calcio",
+   "explanation": "Il citrato degli emoderivati chela il calcio: con trasfusioni rapide e massive, soprattutto se c'è insufficienza epatica, il Ca²⁺ ionizzato scende (normale 1,1–1,3 mmol/L) con ipotensione, ridotta contrattilità, QT lungo, parestesie e coagulopatia. Si somministra calcio cloruro o gluconato e.v. e si monitora il Ca²⁺ ionizzato. Il potassio qui è normale (3,5–5 mEq/L).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-108",
+   "number": 108,
+   "question": "Un uomo di 55 anni senza cardiopatia ha un'ulcera duodenale sanguinante trattata endoscopicamente. Dopo la rianimazione è stabile, FC 88 bpm, PA 120/75 mmHg; Hb 7,8 g/dL. Qual è la condotta trasfusionale?",
+   "options": [
+    "Trasfondere 2 unità per portare l'Hb sopra 10 g/dL",
+    "Non trasfondere: la soglia è 7 g/dL",
+    "Trasfondere 1 unità perché ogni sanguinamento richiede trasfusione",
+    "Trasfondere plasma fresco congelato per prevenire il risanguinamento",
+    "Trasfondere fino a Hb 12 g/dL nei maschi"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Non trasfondere: la soglia è 7 g/dL",
+   "explanation": "Strategia trasfusionale restrittiva: soglia Hb 7 g/dL (target 7–9) nell'emorragia digestiva superiore e nella maggior parte dei pazienti critici, inclusi i settici; 8 g/dL nei cardiopatici. Trasfondere di più aumenta il risanguinamento (soprattutto da varici) e la mortalità. Le eccezioni sono l'emorragia attiva massiva e l'ischemia miocardica acuta.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-109",
+   "number": 109,
+   "question": "Una donna di 80 anni ha vomito da 3 giorni e oliguria. Creatinina 2,4 mg/dL (basale 0,9), azotemia 120 mg/dL, Na⁺ urinario 10 mEq/L, frazione di escrezione del sodio 0,4%, peso specifico urinario 1.030. Qual è l'interpretazione?",
+   "options": [
+    "Necrosi tubulare acuta già instaurata",
+    "Nefrite interstiziale acuta da farmaci",
+    "Insufficienza renale prerenale da ipovolemia",
+    "Ostruzione delle vie urinarie bilaterale",
+    "Glomerulonefrite rapidamente progressiva"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Insufficienza renale prerenale da ipovolemia",
+   "explanation": "Prerenale: il tubulo funziona e trattiene sodio e acqua → Na⁺ urinario < 20 mEq/L, FENa < 1%, urine concentrate (peso specifico > 1.020, osmolalità > 500), rapporto azotemia/creatinina elevato. Nella necrosi tubulare acuta: Na⁺ urinario > 40, FENa > 2%, urine isostenuriche, cilindri granulosi «fangosi». Attenzione: i diuretici alterano la FENa (si usa la FEurea, < 35% nel prerenale).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-110",
+   "number": 110,
+   "question": "Un uomo di 70 kg ha ustioni a spessore parziale profondo sul 40% della superficie corporea. Secondo la formula di Parkland, quanti cristalloidi servono nelle prime 24 ore e come vanno distribuiti?",
+   "options": [
+    "Circa 2.800 mL nelle 24 ore, in infusione costante",
+    "Circa 5.600 mL nelle 24 ore, tutti nelle prime 4 ore",
+    "Circa 11.200 mL di albumina, in boli ogni 6 ore",
+    "Circa 22.400 mL nelle 24 ore, metà nelle prime 12 ore",
+    "Circa 11.200 mL nelle 24 ore, metà nelle prime 8"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Circa 11.200 mL nelle 24 ore, metà nelle prime 8",
+   "explanation": "Parkland: 4 mL × kg × % superficie ustionata (solo ustioni di 2° grado profondo e 3° grado) = 4 × 70 × 40 = 11.200 mL di Ringer lattato nelle 24 ore: metà nelle prime 8 ore dal momento dell'ustione (non dall'arrivo), il resto nelle 16 ore successive. La formula è solo un punto di partenza: si titola sulla diuresi (0,5 mL/kg/h nell'adulto, 1 mL/kg/h nel bambino).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Shock emorragico e ipovolemico",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-111",
+   "number": 111,
+   "question": "Quale dei seguenti parametri NON fa parte del punteggio ISTH per la coagulazione intravascolare disseminata conclamata?",
+   "options": [
+    "Conta piastrinica",
+    "Tempo di protrombina",
+    "aPTT",
+    "Fibrinogeno",
+    "D-dimero o prodotti di degradazione della fibrina"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "aPTT",
+   "explanation": "Punteggio ISTH per CID conclamata: piastrine (< 100.000 = 1, < 50.000 = 2), aumento di D-dimero/FDP (moderato 2, forte 3), prolungamento del PT (3–6 s = 1, > 6 s = 2), fibrinogeno < 100 mg/dL (1). ≥ 5 punti = CID conclamata. L'aPTT non rientra nel punteggio. Valori normali: PT 11–13 s (INR 0,8–1,2), fibrinogeno 200–400 mg/dL, D-dimero < 500 ng/mL.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-112",
+   "number": 112,
+   "question": "Un uomo di 58 anni in shock settico da peritonite sanguina dai punti di accesso venoso. Esami: piastrine 42.000/µL (ieri 160.000), PT-INR 2,1, aPTT 52 s, fibrinogeno 85 mg/dL, D-dimero 18.000 ng/mL FEU, schistociti rari allo striscio. Qual è la diagnosi più probabile?",
+   "options": [
+    "Porpora trombotica trombocitopenica",
+    "Piastrinopenia indotta da eparina di tipo II",
+    "Coagulopatia da insufficienza epatica isolata",
+    "Coagulopatia da diluizione dopo cristalloidi",
+    "Coagulazione intravascolare disseminata"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Coagulazione intravascolare disseminata",
+   "explanation": "Consumo di piastrine e fattori (PT e aPTT allungati, fibrinogeno basso) con fibrinolisi secondaria (D-dimero molto alto) in un paziente settico che sanguina: CID. Nella TTP la coagulazione è normale. Nell'insufficienza epatica il fattore VIII è normale o alto (prodotto anche dall'endotelio), nella CID è basso. Nella HIT di solito non si sanguina e le piastrine raramente scendono sotto 20.000.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-113",
+   "number": 113,
+   "question": "Una paziente con urosepsi e CID ha piastrine 35.000/µL, fibrinogeno 140 mg/dL, INR 1,6. Non ha sanguinamenti e non sono previste procedure invasive. Qual è la condotta corretta?",
+   "options": [
+    "Trattare la causa; niente trasfusioni profilattiche",
+    "Trasfondere piastrine per mantenere una conta sopra 100.000/µL",
+    "Somministrare plasma fresco congelato per normalizzare l'INR",
+    "Avviare acido tranexamico ad alte dosi",
+    "Somministrare complesso protrombinico per correggere l'INR"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Trattare la causa; niente trasfusioni profilattiche",
+   "explanation": "La terapia della CID è quella della causa (antibiotici, controllo della fonte). Emoderivati solo se c'è sanguinamento attivo o una procedura invasiva: piastrine se < 50.000 con sanguinamento o < 10.000–20.000 senza; plasma se PT/aPTT molto prolungati con sanguinamento; fibrinogeno se < 150 mg/dL con sanguinamento. L'acido tranexamico è controindicato nella CID da sepsi (prevale la trombosi).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-114",
+   "number": 114,
+   "question": "Una donna di 32 anni ha febbre a 38 °C, confusione intermittente e petecchie. Esami: piastrine 18.000/µL, Hb 8,1 g/dL, numerosi schistociti, LDH 1.400 U/L, aptoglobina indosabile, Coombs diretto negativo, PT-INR 1,1, fibrinogeno 310 mg/dL, creatinina 1,5 mg/dL. Qual è la diagnosi e la terapia urgente?",
+   "options": [
+    "CID da sepsi: plasma e antibiotici",
+    "Anemia emolitica autoimmune: steroidi ad alte dosi",
+    "Piastrinopenia immune: immunoglobuline e.v.",
+    "Sindrome emolitico-uremica tipica: solo terapia di supporto",
+    "Porpora trombotica trombocitopenica: plasmaferesi"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Porpora trombotica trombocitopenica: plasmaferesi",
+   "explanation": "Anemia emolitica microangiopatica (schistociti, LDH alta, aptoglobina indosabile, Coombs negativo) + piastrinopenia grave, con febbre e segni neurologici, coagulazione normale: TTP (deficit di ADAMTS13 < 10%). È un'emergenza: plasmaferesi urgente (anche prima del dosaggio di ADAMTS13), steroidi, caplacizumab. Le trasfusioni di piastrine vanno evitate se non c'è sanguinamento grave.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-115",
+   "number": 115,
+   "question": "Un uomo con polmonite pneumococcica peggiora in 3 giorni: opacità bilaterali alla radiografia, ecocardiogramma con funzione normale, PaO2 75 mmHg con FiO2 0,5 e PEEP 8 cmH2O. Come si classifica?",
+   "options": [
+    "ARDS lieve",
+    "ARDS grave",
+    "ARDS moderata",
+    "Edema polmonare cardiogeno",
+    "Non è ARDS, perché la causa è infettiva"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "ARDS moderata",
+   "explanation": "Criteri di Berlino: esordio entro 1 settimana, opacità bilaterali, edema non spiegato del tutto da scompenso o sovraccarico, P/F con PEEP ≥ 5 cmH2O. P/F = 75 / 0,5 = 150 → moderata (101–200). Lieve 201–300, grave ≤ 100. La polmonite è la causa più frequente di ARDS (diretta), la sepsi extrapolmonare la seconda (indiretta).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-116",
+   "number": 116,
+   "question": "Un uomo con ARDS è alto 180 cm e pesa 120 kg. Quale volume corrente iniziale è appropriato?",
+   "options": [
+    "Circa 840 mL (7 mL/kg di peso reale)",
+    "Circa 450 mL (6 mL/kg di peso ideale)",
+    "Circa 300 mL (4 mL/kg di peso ideale) in tutti i pazienti",
+    "Circa 600 mL (8 mL/kg di peso ideale)",
+    "Circa 1.200 mL (10 mL/kg di peso reale)"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Circa 450 mL (6 mL/kg di peso ideale)",
+   "explanation": "Il volume corrente si calcola sul peso ideale (predicted body weight), non su quello reale: uomo = 50 + 0,91 × (altezza in cm − 152,4) = 50 + 0,91 × 27,6 ≈ 75 kg; donna = 45,5 + 0,91 × (altezza − 152,4). 6 mL/kg × 75 = 450 mL, con pressione di plateau ≤ 30 cmH2O. I polmoni non crescono con l'obesità: usare il peso reale causa volutrauma.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-117",
+   "number": 117,
+   "question": "Una donna con ARDS da sepsi addominale è ventilata con 6 mL/kg di peso ideale, pressione di plateau 27 cmH2O, PEEP 12 cmH2O. Dopo 12 ore il rapporto P/F è 110. Quale intervento ha dimostrato di ridurre la mortalità in questa situazione?",
+   "options": [
+    "Pronazione per almeno 12 ore al giorno",
+    "Ventilazione oscillatoria ad alta frequenza",
+    "Manovre di reclutamento con PEEP incrementale fino a 35 cmH2O",
+    "Ossido nitrico inalatorio di routine",
+    "Aumento del volume corrente a 10 mL/kg per migliorare la PaO2"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Pronazione per almeno 12 ore al giorno",
+   "explanation": "Nell'ARDS moderata-grave (P/F < 150) la pronazione per 12–16 ore al giorno riduce la mortalità (studio PROSEVA). Le linee guida sconsigliano l'alta frequenza oscillatoria e le manovre di reclutamento incrementali aggressive; l'ossido nitrico migliora l'ossigenazione ma non la sopravvivenza. Altre opzioni nei casi refrattari: blocco neuromuscolare in boli, ECMO veno-venoso.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-118",
+   "number": 118,
+   "question": "Un uomo in shock settico aveva creatinina basale 1,0 mg/dL; dopo 48 ore è 2,3 mg/dL, con diuresi 0,6 mL/kg/h. In quale stadio KDIGO di danno renale acuto rientra?",
+   "options": [
+    "Nessun AKI, perché la diuresi è conservata",
+    "Stadio 1",
+    "Stadio 3",
+    "Stadio 2",
+    "Malattia renale cronica stadio 3b"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Stadio 2",
+   "explanation": "KDIGO: stadio 1 = creatinina 1,5–1,9 volte il basale o aumento ≥ 0,3 mg/dL in 48 ore, o diuresi < 0,5 mL/kg/h per 6–12 h; stadio 2 = 2,0–2,9 volte o diuresi < 0,5 per ≥ 12 h; stadio 3 = ≥ 3 volte, o creatinina ≥ 4 mg/dL, o dialisi, o diuresi < 0,3 per ≥ 24 h o anuria ≥ 12 h. Qui 2,3 volte = stadio 2; vale il criterio peggiore tra creatinina e diuresi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-119",
+   "number": 119,
+   "question": "Una paziente in shock settico è anurica da 18 ore. K⁺ 7,1 mEq/L con onde T appuntite nonostante calcio, insulina e glucosio, pH 7,08 con HCO3⁻ 10 mEq/L, crepitii diffusi con P/F in peggioramento dopo 9 litri di fluidi. Qual è la condotta corretta?",
+   "options": [
+    "Attendere altre 48 ore, perché la dialisi precoce non ha mostrato benefici",
+    "Somministrare furosemide ad alte dosi per convertire l'AKI in non oligurico",
+    "Bicarbonato ad alte dosi come unica terapia dell'acidosi e dell'iperkaliemia",
+    "Avviare terapia sostitutiva renale urgente",
+    "Dopamina a basse dosi per aumentare la diuresi"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Avviare terapia sostitutiva renale urgente",
+   "explanation": "Indicazioni urgenti alla dialisi («AEIOU»): Acidosi grave refrattaria, Elettroliti (iperkaliemia refrattaria con alterazioni ECG), Intossicazioni dializzabili, sovraccarico (Overload) refrattario, Uremia sintomatica (pericardite, encefalopatia). Qui ce ne sono tre. Le linee guida sconsigliano di iniziare la dialisi solo per aumento della creatinina o oliguria senza indicazioni assolute, ma qui le indicazioni ci sono. Furosemide e dopamina non migliorano l'esito dell'AKI.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-120",
+   "number": 120,
+   "question": "Quale delle seguenti misure è raccomandata nell'adulto con sepsi senza controindicazioni?",
+   "options": [
+    "Profilassi antifungina con fluconazolo in tutti i pazienti",
+    "Profilassi del tromboembolismo venoso con eparina a basso peso molecolare",
+    "Bicarbonato e.v. per correggere un'acidosi lattica con pH 7,25",
+    "Vitamina C ad alte dosi e.v.",
+    "Immunoglobuline e.v. come terapia aggiuntiva"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Profilassi del tromboembolismo venoso con eparina a basso peso molecolare",
+   "explanation": "Le linee guida raccomandano profilassi farmacologica del TEV (preferibilmente eparina a basso peso molecolare) salvo controindicazioni, e profilassi dell'ulcera da stress nei pazienti a rischio di sanguinamento. Sconsigliano: vitamina C, immunoglobuline e.v., bicarbonato per ipoperfusione con pH ≥ 7,2 (si può considerare con pH ≤ 7,2 e AKI), profilassi antifungina indiscriminata.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Complicanze: CID, ARDS, AKI e insufficienza multiorgano",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-121",
+   "number": 121,
+   "question": "Quale definizione corrisponde alla neutropenia febbrile?",
+   "options": [
+    "Globuli bianchi < 4.000/µL con febbre > 37,5 °C",
+    "Neutrofili < 1.500/µL con febbre ≥ 38,5 °C per almeno 24 ore",
+    "Linfociti < 1.000/µL con febbre di qualsiasi entità",
+    "Neutrofili < 1.000/µL con PCR > 10 mg/dL, anche senza febbre",
+    "Neutrofili < 500/µL e T ≥ 38,3 °C (o ≥ 38 °C per 1 ora)"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Neutrofili < 500/µL e T ≥ 38,3 °C (o ≥ 38 °C per 1 ora)",
+   "explanation": "Neutropenia febbrile (IDSA/ESMO): neutrofili < 500/µL (o < 1.000 con calo atteso sotto 500 nelle 48 ore) e temperatura singola ≥ 38,3 °C o ≥ 38 °C mantenuta per 1 ora. È un'emergenza: antibiotico entro 60 minuti. Neutrofili normali circa 1.800–7.500/µL; neutropenia lieve 1.000–1.500, moderata 500–1.000, grave < 500, profonda < 100.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-122",
+   "number": 122,
+   "question": "Un uomo di 52 anni con leucemia mieloide acuta, al decimo giorno dalla chemioterapia, ha neutrofili 100/µL, febbre a 39 °C, PA 82/45 mmHg nonostante i fluidi, CVC tunnellizzato con emergenza arrossata. Quale terapia empirica è più appropriata?",
+   "options": [
+    "Amoxicillina/clavulanato + ciprofloxacina per os a domicilio",
+    "β-lattamico antipseudomonas + vancomicina",
+    "Ceftriaxone in monoterapia",
+    "Fluconazolo e attesa delle emocolture prima degli antibiotici",
+    "Fattore di crescita granulocitario come unica terapia"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "β-lattamico antipseudomonas + vancomicina",
+   "explanation": "Neutropenia febbrile ad alto rischio con shock: β-lattamico antipseudomonas (cefepime, piperacillina/tazobactam o meropenem; nell'instabilità spesso si preferisce meropenem, eventualmente con aminoglicoside) + vancomicina per instabilità emodinamica e sospetta infezione da catetere. L'antifungino empirico si aggiunge se la febbre persiste dopo 4–7 giorni. Lo schema orale vale solo nei pazienti a basso rischio (score MASCC ≥ 21).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-123",
+   "number": 123,
+   "question": "Una paziente in chemioterapia per carcinoma mammario ha febbre a 38,6 °C. Emocromo: globuli bianchi 1.200/µL, neutrofili segmentati 30%, forme a banda 5%, linfociti 55%, monociti 10%. Quanto vale la conta assoluta dei neutrofili e come si classifica?",
+   "options": [
+    "420/µL: neutropenia grave",
+    "360/µL: neutropenia lieve",
+    "1.200/µL: nessuna neutropenia significativa",
+    "660/µL: neutropenia moderata",
+    "35/µL: neutropenia profonda"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "420/µL: neutropenia grave",
+   "explanation": "Conta assoluta dei neutrofili = GB × (% segmentati + % bande) = 1.200 × 0,35 = 420/µL: neutropenia grave (< 500). Le forme a banda vanno sempre incluse. Con febbre ≥ 38,3 °C è neutropenia febbrile.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-124",
+   "number": 124,
+   "question": "Un uomo di 45 anni, splenectomizzato 6 anni prima per trauma e mai vaccinato, sviluppa in 12 ore febbre, porpora diffusa, PA 70/40 mmHg e piastrine 30.000/µL. Qual è il patogeno più probabile?",
+   "options": [
+    "Staphylococcus epidermidis",
+    "Pseudomonas aeruginosa",
+    "Listeria monocytogenes",
+    "Streptococcus pneumoniae",
+    "Candida albicans"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Streptococcus pneumoniae",
+   "explanation": "Infezione fulminante post-splenectomia (OPSI): mortalità fino al 50%. Germi capsulati: Streptococcus pneumoniae (il più frequente), Haemophilus influenzae tipo b, Neisseria meningitidis; anche Capnocytophaga canimorsus dopo morso di cane. Terapia immediata: ceftriaxone ad alte dosi ± vancomicina. Prevenzione: vaccini (pneumococco, meningococco, Hib), antibiotico di riserva.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-125",
+   "number": 125,
+   "question": "In una donna sana al terzo trimestre di gravidanza, quale dei seguenti reperti NON è fisiologico e va considerato patologico?",
+   "options": [
+    "Creatinina 1,0 mg/dL",
+    "Globuli bianchi 13.000/µL",
+    "PaCO2 30 mmHg con pH 7,44",
+    "FC 95 bpm a riposo",
+    "Hb 11 g/dL"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Creatinina 1,0 mg/dL",
+   "explanation": "In gravidanza il filtrato glomerulare aumenta del 40–50%: la creatinina normale è circa 0,4–0,8 mg/dL, quindi 1,0 indica già una riduzione della funzione renale. Fisiologici: leucocitosi fino a 15.000/µL, alcalosi respiratoria compensata (PaCO2 28–32 mmHg, progesterone), aumento della FC di 10–20 bpm, anemia diluizionale (Hb ≥ 11 g/dL). Per questo i punteggi di sepsi per adulti funzionano male in gravidanza (si usano versioni ostetriche, come l'omqSOFA).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-126",
+   "number": 126,
+   "question": "Una donna al terzo giorno dopo taglio cesareo ha febbre a 39,2 °C, FC 118 bpm, PA 98/60 mmHg, utero dolente alla palpazione, lochiazioni maleodoranti. Ecografia senza ritenzione di materiale. Qual è la diagnosi più probabile e il trattamento?",
+   "options": [
+    "Mastite: flucloxacillina per os e prosecuzione dell'allattamento",
+    "Endometrite: clindamicina + gentamicina e.v.",
+    "Pielonefrite: ciprofloxacina per os",
+    "Tromboflebite pelvica settica: solo eparina",
+    "Febbre da riassorbimento: osservazione senza antibiotici"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Endometrite: clindamicina + gentamicina e.v.",
+   "explanation": "Endometrite post-partum (più frequente dopo cesareo): febbre, dolorabilità uterina, lochi maleodoranti. È polimicrobica (anaerobi, Gram negativi, streptococchi): clindamicina + gentamicina e.v. (alternative: piperacillina/tazobactam o ampicillina/sulbactam). Va ricordato lo Streptococcus pyogenes, causa di sepsi puerperale fulminante con shock tossico.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-127",
+   "number": 127,
+   "question": "Un uomo di 82 anni in terapia con bisoprololo ha polmonite. FC 72 bpm, PA 92/50 mmHg, T 37,4 °C, lattato 4,5 mmol/L, lieve confusione, diuresi ridotta. Come va interpretato il quadro?",
+   "options": [
+    "Instabilità improbabile, perché la FC è normale e il paziente è apiretico",
+    "Il lattato elevato è dovuto al β-bloccante e non ha significato",
+    "La confusione è attesa alla sua età e non entra nella valutazione",
+    "Il β-bloccante può mascherare la tachicardia: è ipoperfusione",
+    "Il quadro va rivalutato solo se la PAS scende sotto 80 mmHg"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Il β-bloccante può mascherare la tachicardia: è ipoperfusione",
+   "explanation": "I β-bloccanti impediscono la tachicardia compensatoria; l'anziano spesso non ha febbre. Lattato 4,5 mmol/L, alterazione mentale e oliguria sono segni chiari di ipoperfusione: sepsi grave, forse shock criptico. Il lattato va considerato patologico (il bisoprololo non lo aumenta, a differenza dei β-agonisti). Serve il bundle completo, con 30 mL/kg (lattato ≥ 4).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-128",
+   "number": 128,
+   "question": "Un uomo con cirrosi epatica e ascite ha febbre lieve, dolore addominale diffuso, confusione e creatinina in aumento. Paracentesi: neutrofili nel liquido ascitico 620/µL, proteine 0,8 g/dL, coltura in corso. Qual è la gestione corretta?",
+   "options": [
+    "Attendere la coltura del liquido prima di iniziare l'antibiotico",
+    "Laparotomia esplorativa urgente per peritonite secondaria",
+    "Cefalosporina di 3ª generazione e.v. + albumina",
+    "Paracentesi evacuativa di 8 litri senza albumina",
+    "Furosemide e spironolattone ad alte dosi"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Cefalosporina di 3ª generazione e.v. + albumina",
+   "explanation": "Peritonite batterica spontanea: neutrofili nel liquido ascitico ≥ 250/µL (normale < 250). Terapia: cefalosporina di 3ª generazione (cefotaxime o ceftriaxone) subito, senza attendere la coltura, + albumina 1,5 g/kg il primo giorno e 1 g/kg il terzo giorno, che riduce sindrome epatorenale e mortalità. Neutrofili molto alti, proteine > 1 g/dL, glucosio basso o germi multipli fanno pensare alla peritonite secondaria (TC).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-129",
+   "number": 129,
+   "question": "Un bambino di 2 anni con febbre e letargia ha FC 165 bpm, FR 45/min, PA 88/50 mmHg, riempimento capillare 4 secondi, estremità fredde. Come si interpretano i parametri?",
+   "options": [
+    "Normali per l'età: la febbre spiega tutti i valori",
+    "Normali, perché l'ipotensione non c'è",
+    "Solo la FR è alterata, il resto è fisiologico",
+    "Alterati, ma lo shock si diagnostica solo con PAS < 70 mmHg",
+    "Alterati per l'età: sospetto shock compensato"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Alterati per l'età: sospetto shock compensato",
+   "explanation": "Valori normali a 2 anni: FC circa 80–130 bpm, FR 20–30/min, PAS circa 90–105 mmHg (ipotensione se < 70 + 2 × età in anni = < 74). Qui ci sono tachicardia, tachipnea, CRT > 2 s ed estremità fredde con PA ancora normale: shock compensato. Nel bambino l'ipotensione è un segno tardivo (pre-arresto). Boli di fluidi da 10–20 mL/kg con rivalutazione dopo ciascuno.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-130",
+   "number": 130,
+   "question": "In un tossicodipendente per via endovenosa con febbre, emboli polmonari settici multipli e soffio sistolico che aumenta in inspirazione, quale è la diagnosi più probabile?",
+   "options": [
+    "Endocardite mitralica da Streptococcus viridans",
+    "Endocardite aortica da Enterococcus faecalis",
+    "Endocardite tricuspidale da Staphylococcus aureus",
+    "Polmonite da Pneumocystis jirovecii",
+    "Tubercolosi miliare"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Endocardite tricuspidale da Staphylococcus aureus",
+   "explanation": "Nei tossicodipendenti e.v. l'endocardite colpisce spesso la tricuspide; l'agente più frequente è Staphylococcus aureus (anche MRSA). Il soffio da insufficienza tricuspidale aumenta in inspirazione (segno di Rivero-Carvallo); i frammenti della vegetazione causano emboli polmonari settici multipli. Lo Streptococcus viridans colpisce di solito valvole sinistre già malate, dopo procedure dentarie.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Popolazioni speciali: neutropenia, asplenia, gravidanza, anziano, cirrosi, bambino",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-131",
+   "number": 131,
+   "question": "Da quali elementi è composta la pentade di Reynolds?",
+   "options": [
+    "Febbre, ittero, prurito, acolia fecale, urine ipercromiche",
+    "Triade di Charcot + ipotensione e confusione",
+    "Triade di Beck + polso paradosso e segno di Kussmaul",
+    "Febbre, dolore in fossa iliaca destra, vomito, leucocitosi, segno di Blumberg",
+    "Ittero, ascite, encefalopatia, ipoalbuminemia, INR allungato"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Triade di Charcot + ipotensione e confusione",
+   "explanation": "Triade di Charcot (colangite): febbre con brividi, ittero, dolore in ipocondrio destro. Pentade di Reynolds: Charcot + ipotensione (shock) + alterazione dello stato mentale, segno di colangite grave (Tokyo grado III). Bilirubina normale < 1,2 mg/dL; GGT e fosfatasi alcalina aumentano nella colestasi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-132",
+   "number": 132,
+   "question": "Una donna di 74 anni ha febbre con brividi, ittero e dolore in ipocondrio destro. PA 82/50 mmHg dopo fluidi, confusa. Bilirubina totale 6,2 mg/dL (prevalentemente diretta), GGT e fosfatasi alcalina elevate, coledoco dilatato a 12 mm con calcolo distale all'ecografia. Antibiotico già avviato. Qual è il passo successivo?",
+   "options": [
+    "Drenaggio biliare urgente con ERCP",
+    "Colecistectomia laparoscopica in urgenza come prima procedura",
+    "ERCP elettiva dopo 7 giorni di antibiotico",
+    "Colangio-RM e rivalutazione dopo 72 ore",
+    "Litotrissia extracorporea del calcolo coledocico"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Drenaggio biliare urgente con ERCP",
+   "explanation": "Colangite acuta grave (disfunzione cardiovascolare e neurologica): oltre all'antibiotico serve il drenaggio biliare urgente, di prima scelta con ERCP (papillosfinterotomia, estrazione del calcolo o stent); in alternativa drenaggio percutaneo transepatico. La colecistectomia si fa dopo, a quadro risolto. Ritardare il drenaggio aumenta la mortalità.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-133",
+   "number": 133,
+   "question": "Una ragazza di 19 anni, al quarto giorno di mestruazione, ha febbre a 40 °C, vomito, diarrea, eritroderma diffuso simile a una scottatura solare, iperemia congiuntivale, PA 75/40 mmHg, piastrine 85.000/µL, creatinina 2,4 mg/dL. Usa tamponi interni. Qual è la diagnosi e la gestione?",
+   "options": [
+    "Meningococcemia: ceftriaxone in monoterapia e isolamento respiratorio",
+    "Shock tossico stafilococcico: rimozione del tampone, clindamicina e antistafilococcico",
+    "Malattia di Kawasaki dell'adulto: immunoglobuline e.v. e aspirina",
+    "Sindrome di Stevens-Johnson: sospensione dei farmaci e steroidi ad alte dosi",
+    "Scarlattina complicata: amoxicillina per os per 10 giorni"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Shock tossico stafilococcico: rimozione del tampone, clindamicina e antistafilococcico",
+   "explanation": "Sindrome da shock tossico stafilococcica (tossina TSST-1, associata ai tamponi): febbre ≥ 38,9 °C, eritroderma diffuso con desquamazione palmo-plantare dopo 1–2 settimane, ipotensione, coinvolgimento di ≥ 3 organi. Le emocolture sono spesso negative. Terapia: rimozione della fonte (tampone), supporto, clindamicina + oxacillina/cefazolina (vancomicina se MRSA); immunoglobuline nei casi gravi.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-134",
+   "number": 134,
+   "question": "Perché nella sindrome da shock tossico (stafilococcica o streptococcica) si aggiunge clindamicina al β-lattamico?",
+   "options": [
+    "Perché ha attività battericida più rapida di qualsiasi β-lattamico",
+    "Perché copre i Gram negativi resistenti ai β-lattamici",
+    "Perché neutralizza le tossine già circolanti come un anticorpo",
+    "Perché riduce la nefrotossicità della vancomicina",
+    "Perché inibisce la sintesi proteica e quindi delle tossine"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Perché inibisce la sintesi proteica e quindi delle tossine",
+   "explanation": "La clindamicina inibisce la subunità 50S del ribosoma e blocca la sintesi delle tossine (effetto anti-tossina), indipendentemente dalla fase di crescita batterica («effetto inoculo» che limita i β-lattamici quando la carica è alta). Non neutralizza le tossine già prodotte: questo è il razionale delle immunoglobuline e.v. Anche il linezolid ha effetto anti-tossina.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-135",
+   "number": 135,
+   "question": "Un uomo diabetico di 58 anni, 2 giorni dopo una piccola ferita alla gamba, ha dolore intensissimo sproporzionato all'aspetto della cute, edema teso oltre il margine dell'eritema, bolle emorragiche, crepitio sottocutaneo, PA 80/45 mmHg. Qual è l'intervento che più influenza la sopravvivenza?",
+   "options": [
+    "Risonanza magnetica per confermare la diagnosi prima di intervenire",
+    "Terapia iperbarica come primo trattamento",
+    "Debridement chirurgico urgente",
+    "Antibiotico e.v. per 72 ore e poi rivalutazione chirurgica",
+    "Immunoglobuline e.v. come unica terapia aggiuntiva"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Debridement chirurgico urgente",
+   "explanation": "Fascite necrotizzante: dolore sproporzionato, edema oltre l'eritema, bolle, crepitio, necrosi, shock. La sopravvivenza dipende dal debridement chirurgico urgente ed esteso (ripetuto ogni 24–48 ore se serve), insieme ad antibiotici ad ampio spettro (es. piperacillina/tazobactam o carbapenemico + vancomicina + clindamicina). L'imaging non deve ritardare la chirurgia se la clinica è chiara.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-136",
+   "number": 136,
+   "question": "Quale dei seguenti parametri NON fa parte del punteggio LRINEC per il sospetto di fascite necrotizzante?",
+   "options": [
+    "PCR",
+    "Globuli bianchi",
+    "Sodio sierico",
+    "Glicemia",
+    "Lattato"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Lattato",
+   "explanation": "LRINEC (Laboratory Risk Indicator for Necrotizing Fasciitis): PCR, globuli bianchi, emoglobina, sodio, creatinina, glicemia. Punteggio ≥ 6 suggerisce fascite, ≥ 8 rischio alto. Il lattato non è nel punteggio. È poco sensibile: un LRINEC basso non esclude la fascite se la clinica è suggestiva.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-137",
+   "number": 137,
+   "question": "Un uomo di 62 anni ha febbre, cefalea intensa, rigidità nucale e confusione da 12 ore. Nessun deficit focale, nessun papilledema, non immunodepresso. Quale terapia empirica è corretta, da iniziare subito dopo le emocolture?",
+   "options": [
+    "Aciclovir e.v. in monoterapia",
+    "Ceftriaxone e.v. in monoterapia, senza steroidi",
+    "Desametasone, ceftriaxone, vancomicina e ampicillina",
+    "Meropenem e linezolid, con steroidi solo dopo l'esito dell'esame del liquor",
+    "Amoxicillina per os ad alte dosi e controllo dopo 24 ore"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Desametasone, ceftriaxone, vancomicina e ampicillina",
+   "explanation": "Meningite batterica comunitaria nell'adulto > 50 anni: ceftriaxone (o cefotaxime) + vancomicina (pneumococco resistente) + ampicillina (Listeria, oltre i 50 anni, negli immunodepressi, in gravidanza, negli alcolisti). Desametasone 10 mg e.v. ogni 6 ore per 4 giorni, iniziato prima o insieme alla prima dose di antibiotico: riduce mortalità e sordità nella meningite pneumococcica. Aciclovir si aggiunge se si sospetta encefalite erpetica.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-138",
+   "number": 138,
+   "question": "Un giovane con febbre e rigidità nucale ha questi valori del liquor: 2.500 cellule/µL con 90% neutrofili, proteine 250 mg/dL, glucosio 20 mg/dL (glicemia 110 mg/dL), liquor torbido. Qual è l'interpretazione?",
+   "options": [
+    "Liquor normale",
+    "Meningite virale",
+    "Meningite tubercolare",
+    "Meningite batterica",
+    "Emorragia subaracnoidea"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Meningite batterica",
+   "explanation": "Liquor normale: limpido, < 5 cellule/µL (linfociti), proteine 15–45 mg/dL, glucosio 45–80 mg/dL (rapporto liquor/siero circa 0,6). Batterica: torbido, cellule migliaia a prevalenza neutrofila, proteine > 100–200, glucosio < 40 o rapporto < 0,4 (qui 0,18). Virale: linfociti, proteine poco aumentate, glucosio normale. Tubercolare: linfociti, proteine molto alte, glucosio basso.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-139",
+   "number": 139,
+   "question": "Una donna di 45 anni con sospetta meningite batterica ha avuto una crisi convulsiva e presenta papilledema. Qual è la sequenza corretta?",
+   "options": [
+    "Emocolture e terapia empirica subito, poi TC prima della rachicentesi",
+    "Rachicentesi immediata, poi TC e antibiotico in base al liquor",
+    "TC, poi rachicentesi, poi antibiotico solo dopo l'esito del Gram",
+    "Risonanza magnetica e attesa del risultato prima di qualsiasi farmaco",
+    "Solo antiepilettici e osservazione fino alla risoluzione del papilledema"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Emocolture e terapia empirica subito, poi TC prima della rachicentesi",
+   "explanation": "TC prima della rachicentesi se: immunodepressione, storia di malattia del SNC, crisi convulsiva recente, papilledema, alterazione grave della coscienza, deficit focali. In questi casi l'antibiotico (con desametasone) non si ritarda: si prelevano le emocolture, si inizia subito la terapia e poi si esegue la TC. Le colture del liquor si negativizzano in poche ore, ma la sopravvivenza dipende dalla rapidità dell'antibiotico.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-140",
+   "number": 140,
+   "question": "Un paziente è ricoverato per meningite meningococcica. Chi deve ricevere la chemioprofilassi?",
+   "options": [
+    "Tutto il personale del reparto in cui è ricoverato",
+    "Tutti i pazienti del Pronto Soccorso presenti nelle stesse ore",
+    "I compagni di classe del fratello del paziente",
+    "Il medico che lo ha intubato senza mascherina",
+    "Nessuno, se il paziente è già in terapia antibiotica"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Il medico che lo ha intubato senza mascherina",
+   "explanation": "Profilassi per i contatti stretti nei 7 giorni prima dell'esordio: conviventi, partner, chi ha avuto contatto con le secrezioni orali (baci, rianimazione bocca a bocca, intubazione o aspirazione senza protezioni), compagni di asilo nido. Farmaci: ciprofloxacina 500 mg in dose unica, rifampicina per 2 giorni o ceftriaxone 250 mg i.m. (in gravidanza). Il personale sanitario senza esposizione diretta alle secrezioni non ne ha bisogno.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Infezioni che portano allo shock: colangite, shock tossico, fascite, meningite",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-141",
+   "number": 141,
+   "question": "Un uomo di 70 anni in shock settico da polmonite, in noradrenalina 0,2 µg/kg/min, sviluppa fibrillazione atriale di nuova insorgenza con FC 155 bpm. La PA scende a 70/40 mmHg, compaiono confusione e marezzatura. Qual è il trattamento immediato?",
+   "options": [
+    "Cardioversione elettrica sincronizzata",
+    "Amiodarone per os con dose di carico nei 7 giorni successivi",
+    "Metoprololo e.v. in boli ripetuti fino a FC < 110 bpm",
+    "Adenosina 6 mg e.v. in bolo rapido",
+    "Anticoagulazione e controllo della frequenza dopo 48 ore"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Cardioversione elettrica sincronizzata",
+   "explanation": "Tachiaritmia di nuova insorgenza con instabilità emodinamica (ipotensione, ipoperfusione, alterazione mentale): cardioversione elettrica sincronizzata immediata. Nel paziente stabile si usano amiodarone e.v. o, se la PA lo consente, β-bloccanti a breve durata (esmololo, landiololo). La FA di nuova insorgenza è frequente in sepsi (catecolamine, infiammazione, squilibri elettrolitici: correggere K⁺ e Mg²⁺).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-142",
+   "number": 142,
+   "question": "Una donna di 66 anni, ricoverata per sepsi urinaria, riceve eparina non frazionata dal ricovero. Al settimo giorno, con la sepsi in risoluzione, le piastrine scendono da 260.000 a 105.000/µL e compare una trombosi venosa profonda femorale. Nessun'altra causa evidente. Qual è la condotta corretta?",
+   "options": [
+    "Proseguire l'eparina, perché il calo è dovuto alla sepsi",
+    "Sospendere l'eparina e iniziare un anticoagulante non eparinico",
+    "Passare a eparina a basso peso molecolare a dose terapeutica",
+    "Trasfondere piastrine e proseguire l'eparina non frazionata",
+    "Sospendere ogni anticoagulante e iniziare warfarin da solo"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Sospendere l'eparina e iniziare un anticoagulante non eparinico",
+   "explanation": "Calo delle piastrine > 50% tra il 5° e il 10° giorno di eparina con trombosi nuova e nessun'altra causa: punteggio 4T alto per HIT di tipo II (anticorpi anti-PF4/eparina). Si sospende ogni eparina (anche a basso peso molecolare, che dà reazione crociata) e si inizia argatroban, bivalirudina o fondaparinux; poi dosaggio degli anticorpi. Niente warfarin finché le piastrine non tornano normali (necrosi cutanea); trasfusioni di piastrine solo se c'è sanguinamento.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-143",
+   "number": 143,
+   "question": "Un uomo di 78 anni, al decimo giorno di amoxicillina/clavulanato, ha diarrea, poi distensione addominale con scomparsa delle scariche, febbre, PA 78/45 mmHg in noradrenalina, globuli bianchi 38.000/µL, lattato 5 mmol/L, colon trasverso di 8 cm alla TC. Tossina del Clostridioides difficile positiva. Qual è la gestione corretta?",
+   "options": [
+    "Metronidazolo per os in monoterapia per 10 giorni",
+    "Loperamide e reidratazione e.v. per ridurre la perdita di liquidi intestinali",
+    "Trapianto di microbiota fecale come primo trattamento",
+    "Proseguire amoxicillina/clavulanato e aggiungere probiotici",
+    "Vancomicina per os e per clistere, metronidazolo e.v., consulenza chirurgica"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Vancomicina per os e per clistere, metronidazolo e.v., consulenza chirurgica",
+   "explanation": "Colite fulminante da C. difficile (ipotensione, ileo, megacolon): vancomicina 500 mg per os (o sondino) 4 volte al giorno, per clistere se c'è ileo, + metronidazolo e.v. 500 mg ogni 8 ore; consulenza chirurgica precoce (colectomia subtotale o ileostomia di lavaggio), soprattutto con GB > 25.000 e lattato > 5. Gli antimotilità sono controindicati. Sospendere l'antibiotico scatenante.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-144",
+   "number": 144,
+   "question": "Un uomo in shock settico da peritonite, in noradrenalina, ha PAM 68 mmHg, cute marezzata alle ginocchia, riempimento capillare 5 secondi, lattato 7 mmol/L e ScvO2 85%. Come si interpreta la ScvO2?",
+   "options": [
+    "Normale: conferma che la perfusione tissutale è adeguata e che si possono ridurre i vasopressori",
+    "Errore di misura: in sepsi la ScvO2 è sempre bassa",
+    "Alterata estrazione periferica: la ScvO2 alta non esclude l'ipoperfusione",
+    "Indica eccesso di ossigeno: va ridotta la FiO2 a 0,21",
+    "Indica intossicazione da monossido di carbonio"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Alterata estrazione periferica: la ScvO2 alta non esclude l'ipoperfusione",
+   "explanation": "In sepsi la ScvO2 può essere normale o alta (> 70–80%) nonostante l'ipoperfusione: microcircolo alterato con shunt, disfunzione mitocondriale che riduce l'estrazione di O2. Una ScvO2 alta con lattato alto e CRT allungato è un segnale di gravità, non di adeguatezza. Utile anche il gap venoso-arterioso di CO2 (normale < 6 mmHg): se alto, indica flusso insufficiente.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-145",
+   "number": 145,
+   "question": "Secondo i dati che hanno portato alla definizione Sepsi-3, qual è approssimativamente la mortalità ospedaliera della sepsi e dello shock settico?",
+   "options": [
+    "Sepsi circa 1%, shock settico circa 5%",
+    "Sepsi circa 30%, shock settico circa 90%",
+    "Sepsi e shock settico entrambe circa 20%",
+    "Sepsi circa 10%, shock settico oltre 40%",
+    "Sepsi circa 50%, shock settico circa 10%"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Sepsi circa 10%, shock settico oltre 40%",
+   "explanation": "Nei database usati per Sepsi-3, la mortalità ospedaliera era oltre il 10% per la sepsi e oltre il 40% per lo shock settico. Per questo la definizione di shock settico richiede sia vasopressori sia lattato > 2 mmol/L: identifica i pazienti a mortalità più alta. La sepsi resta una delle prime cause di morte nei pazienti ospedalizzati.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-146",
+   "number": 146,
+   "question": "Un uomo di 60 anni fumatore, rientrato da un albergo, ha polmonite con febbre a 40 °C, diarrea, confusione e bradicardia relativa. Na⁺ 126 mEq/L, LDH 650 U/L, transaminasi lievemente aumentate. Il Gram dell'espettorato mostra pochi germi. Qual è il patogeno più probabile e l'esame più rapido?",
+   "options": [
+    "Legionella pneumophila: antigene urinario",
+    "Streptococcus pneumoniae: emocoltura dopo 72 ore",
+    "Mycoplasma pneumoniae: crioagglutinine",
+    "Chlamydophila psittaci: sierologia su due prelievi a distanza",
+    "Pseudomonas aeruginosa: coltura dell'espettorato"
+   ],
+   "answer": "A",
+   "answer_index": 0,
+   "answer_text": "Legionella pneumophila: antigene urinario",
+   "explanation": "Legionella: polmonite grave con sintomi extrapolmonari (diarrea, confusione), bradicardia relativa, iponatriemia, LDH e transaminasi alte; Gram povero di germi; esposizione ad acqua contaminata (alberghi, impianti di climatizzazione). Esame rapido: antigene urinario (rileva solo il sierogruppo 1). Terapia: levofloxacina o azitromicina; i β-lattamici non sono efficaci (germe intracellulare).",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-147",
+   "number": 147,
+   "question": "Un uomo di 38 anni, rientrato da 10 giorni dal Burkina Faso senza profilassi, ha febbre, ittero, confusione, PA 85/50 mmHg, piastrine 40.000/µL, creatinina 3,1 mg/dL, glicemia 52 mg/dL. Allo striscio di sangue periferico parassitemia da Plasmodium falciparum dell'8%. Qual è il trattamento antimalarico di scelta?",
+   "options": [
+    "Clorochina per os",
+    "Primachina per os",
+    "Atovaquone/proguanil per os",
+    "Artesunato e.v.",
+    "Doxiciclina per os in monoterapia"
+   ],
+   "answer": "D",
+   "answer_index": 3,
+   "answer_text": "Artesunato e.v.",
+   "explanation": "Malaria grave da P. falciparum (parassitemia > 5% in area non endemica, ipotensione, alterazione mentale, AKI, ipoglicemia, ittero, piastrinopenia): artesunato e.v. (2,4 mg/kg a 0, 12, 24 ore, poi ogni 24 ore), superiore al chinino. Poi un ciclo completo per os di una terapia combinata con artemisinina. La clorochina è inefficace per le resistenze; la primachina serve contro gli ipnozoiti di P. vivax e P. ovale.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-148",
+   "number": 148,
+   "question": "Una donna di 45 anni con morbo di Basedow non trattato, dopo una polmonite, ha febbre a 40,5 °C, FA a 160 bpm, agitazione, vomito, ittero e scompenso. TSH < 0,01 mUI/L, FT4 4,8 ng/dL. Qual è la diagnosi?",
+   "options": [
+    "Shock settico isolato, con tiroide non coinvolta",
+    "Ipertermia maligna",
+    "Crisi tireotossica",
+    "Sindrome neurolettica maligna",
+    "Coma mixedematoso"
+   ],
+   "answer": "C",
+   "answer_index": 2,
+   "answer_text": "Crisi tireotossica",
+   "explanation": "Crisi tireotossica scatenata da infezione: ipertermia, tachiaritmia, agitazione, sintomi gastrointestinali ed epatici, scompenso; si valuta con il punteggio di Burch-Wartofsky. TSH normale circa 0,4–4 mUI/L, FT4 circa 0,8–1,8 ng/dL. Terapia: tionamidi (propiltiouracile o metimazolo), iodio almeno un'ora dopo la tionamide, β-bloccante (propranololo), idrocortisone, raffreddamento, trattamento della causa. Mimano la sepsi anche ipertermia maligna e sindrome neurolettica maligna, ma servono anestetici o neurolettici.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-149",
+   "number": 149,
+   "question": "Una donna con pielonefrite e vomito incoercibile da 3 giorni ha: pH 7,40, PaCO2 40 mmHg, HCO3⁻ 24 mEq/L, Na⁺ 140 mEq/L, Cl⁻ 90 mEq/L, lattato 6 mmol/L. Qual è l'interpretazione corretta?",
+   "options": [
+    "Equilibrio acido-base normale",
+    "Alcalosi metabolica isolata da vomito, con compenso respiratorio non ancora iniziato",
+    "Acidosi metabolica ad anion gap normale",
+    "Acidosi respiratoria con compenso metabolico completo",
+    "Acidosi metabolica ad AG aumentato con alcalosi metabolica"
+   ],
+   "answer": "E",
+   "answer_index": 4,
+   "answer_text": "Acidosi metabolica ad AG aumentato con alcalosi metabolica",
+   "explanation": "pH, PaCO2 e HCO3⁻ normali, ma l'anion gap è 140 − 90 − 24 = 26 (normale 8–12): c'è un'acidosi metabolica ad AG aumentato (lattato 6). Delta AG = 26 − 12 = 14; il bicarbonato atteso sarebbe circa 24 − 14 = 10, invece è 24: c'è anche un'alcalosi metabolica (vomito, perdita di HCl, cloro basso). Due disturbi opposti possono dare valori «normali»: calcolare sempre l'anion gap.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Caso clinico"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  },
+  {
+   "id": "INF-SEP-150",
+   "number": 150,
+   "question": "Quale indicazione nutrizionale è suggerita nell'adulto con sepsi o shock settico che può essere alimentato per via enterale?",
+   "options": [
+    "Nutrizione parenterale totale dal primo giorno in tutti i pazienti",
+    "Nutrizione enterale precoce, entro 72 ore",
+    "Digiuno completo fino alla sospensione dei vasopressori",
+    "Supplementazione di glutammina e.v. ad alte dosi",
+    "Nutrizione ipercalorica (> 40 kcal/kg/die) dal primo giorno"
+   ],
+   "answer": "B",
+   "answer_index": 1,
+   "answer_text": "Nutrizione enterale precoce, entro 72 ore",
+   "explanation": "Le linee guida suggeriscono di iniziare la nutrizione enterale precocemente (entro 72 ore) negli adulti con sepsi o shock settico che possono essere alimentati per via enterale; la nutrizione parenterale precoce non migliora l'esito. Sconsigliate glutammina, alte dosi di omega-3 e iperalimentazione nella fase acuta. La nutrizione enterale si può iniziare a basse dosi anche con vasopressori a dose stabile.",
+   "tags": [
+    "Malattie infettive",
+    "Sepsi e shock",
+    "Casi complessi misti e interpretazione degli esami",
+    "Nozione"
+   ],
+   "folder": "Malattie infettive/Sepsi e shock",
+   "topic": "Sepsi e shock",
+   "topic_number": 1
+  }
+ ]
+}
